@@ -10,6 +10,8 @@ const portrait=await sharp('assets/profile.png').resize(470,630,{fit:'cover'}).t
 const social=Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#101f2a"/><rect x="55" y="68" width="42" height="3" fill="#d6ad63"/><text x="55" y="144" fill="#d6ad63" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">MANAGEMENT · DATA · TECHNOLOGY</text><text x="55" y="260" fill="#ffffff" font-family="Arial,sans-serif" font-size="61">Behzad Erfanian</text><text x="55" y="355" fill="#d6ad63" font-family="Arial,sans-serif" font-size="34">From data to decisions.</text><text x="55" y="408" fill="#d6ad63" font-family="Arial,sans-serif" font-size="34">From decisions to transformation.</text><text x="55" y="560" fill="#b8c6ce" font-family="Arial,sans-serif" font-size="25">behzaderfanian.ir</text></svg>`);
 await sharp(social).composite([{input:portrait,left:730,top:0}]).jpeg({quality:88}).toFile('public/assets/social-card.jpg');
 await copyFile('CNAME','public/CNAME');
+await copyFile('node_modules/@fontsource/inter/LICENSE','public/assets/Inter-LICENSE.txt');
+await copyFile('node_modules/@fontsource/vazirmatn/LICENSE','public/assets/Vazirmatn-LICENSE.txt');
 await writeFile('public/.nojekyll','');
 await writeFile('public/robots.txt','User-agent: *\nAllow: /\n\nSitemap: https://behzaderfanian.ir/sitemap.xml\n');
 console.log('Optimized portraits, icons, social card and static hosting files prepared.');

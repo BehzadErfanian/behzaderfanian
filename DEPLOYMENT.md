@@ -6,6 +6,7 @@
 - Pages source: **Deploy from a branch**, `main`, `/ (root)` (observed 2026-12-03).
 - Custom domain: `behzaderfanian.ir`; **Enforce HTTPS** enabled.
 - Original production commit: `db5c450a8f78f069aa5df950571f24354a8ccdc1`.
+- Backup tag: `pre-v2-2026-12-03` points to the original production commit.
 - No DNS or Pages source change is needed for this release.
 
 ## Edit and preview

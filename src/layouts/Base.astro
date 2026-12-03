@@ -1,0 +1,76 @@
+---
+import '@fontsource/vazirmatn/arabic-400.css';
+import '@fontsource/vazirmatn/arabic-500.css';
+import '@fontsource/vazirmatn/arabic-700.css';
+import '@fontsource/inter/latin-400.css';
+import '@fontsource/inter/latin-500.css';
+import '@fontsource/inter/latin-600.css';
+import '../styles/global.css';
+import { origin, path, ui, whatsapp, type Lang } from '../data/site';
+interface Props { lang: Lang; title: string; description: string; slug?: string; noindex?: boolean; }
+const {lang, title, description, slug = '', noindex = false} = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'fa' ? 'en' : 'fa';
+const navSlugs = ['about', 'experience', 'services', 'projects', 'insights'];
+const canonical = origin + path(lang, slug);
+const person = {'@type':'Person', '@id':origin+'/#person', name:'Behzad Erfanian', alternateName:'بهزاد عرفانیان', url:origin, image:origin+'/assets/portrait-800.webp', sameAs:['https://www.linkedin.com/in/behzaderfanian/', 'https://github.com/BehzadErfanian'], knowsAbout:['Operations Management','Data Analytics','Software Engineering','Systems Integration','Business Intelligence']};
+const isArticle=slug.startsWith('insights/');
+const schema = isArticle ? {'@context':'https://schema.org','@type':'Article',headline:title,description,url:canonical,inLanguage:lang,author:person,image:origin+'/assets/social-card.jpg'} : { '@context':'https://schema.org', '@type':slug===''||slug==='about'||slug==='resume'?'ProfilePage':'WebPage', name:title, description, url:canonical, inLanguage:lang, ...(slug===''||slug==='about'||slug==='resume'?{mainEntity:person}:{about:person}) };
+---
+<!doctype html>
+<html lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101f2a" />
+    <title>{title} | {t.name}</title>
+    <meta name="description" content={description} />
+    <meta name="google-site-verification" content="15G0C5Z6X6Ght9O_Koz1nXc0DPHG475GnysdOceZ28Y" />
+    {noindex && <meta name="robots" content="noindex,follow" />}
+    {!noindex && <>
+      <link rel="canonical" href={canonical} />
+      <link rel="alternate" hreflang="fa" href={origin + path('fa', slug)} />
+      <link rel="alternate" hreflang="en" href={origin + path('en', slug)} />
+      <link rel="alternate" hreflang="x-default" href={origin + path('fa', slug)} />
+    </>}
+    <meta property="og:title" content={`${title} | ${t.name}`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={slug.startsWith('insights/') ? 'article' : 'website'} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={lang === 'fa' ? 'fa_IR' : 'en_US'} />
+    <meta property="og:locale:alternate" content={lang === 'fa' ? 'en_US' : 'fa_IR'} />
+    <meta property="og:image" content={`${origin}/assets/social-card.jpg`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Behzad Erfanian — Management, Data & Technology" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t.skip}</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href={path(lang)} class="brand" aria-label={`${t.name} · ${t.home}`}><span class="brand-mark" dir="ltr">BE<span>.</span></span><span class="brand-name">{t.name}<small>{lang === 'fa' ? 'مدیریت، داده و فناوری' : 'MANAGEMENT · DATA · TECHNOLOGY'}</small></span></a>
+        <nav class="desktop-nav" aria-label={lang === 'fa' ? 'ناوبری اصلی' : 'Main navigation'}>
+          {navSlugs.map((s,i) => <a href={path(lang,s)} aria-current={slug === s || slug.startsWith(s+'/') ? 'page' : undefined}>{t.nav[i]}</a>)}
+        </nav>
+        <div class="header-actions"><a class="language" href={path(other, noindex ? '' : slug)} lang={other} hreflang={other}>{t.language}</a><a class="button small header-cta" href={path(lang,'consulting')}>{t.consulting}</a>
+          <details class="mobile-menu"><summary role="button" aria-label={t.menu} aria-controls="mobile-navigation"><span></span><span></span><span></span></summary><nav id="mobile-navigation" aria-label={lang === 'fa' ? 'منوی موبایل' : 'Mobile navigation'}>{navSlugs.map((s,i)=><a href={path(lang,s)}>{t.nav[i]}</a>)}<a href={path(lang,'consulting')}>{t.consulting}</a></nav></details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer class="site-footer">
+      <div class="container footer-top"><div><a class="brand-mark" href={path(lang)} dir="ltr">BE<span>.</span></a><p>{t.footerLine}</p></div><div class="footer-links"><a href="https://www.linkedin.com/in/behzaderfanian/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/BehzadErfanian" target="_blank" rel="noopener noreferrer">GitHub</a><a href={whatsapp(lang)} target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
+      <div class="container footer-bottom"><span>© {new Date().getFullYear()} {t.name}. {t.rights}</span><div><a href={path(lang,'resume')}>{t.resume}</a><a href={path(lang,'privacy')}>{t.privacy}</a></div></div>
+    </footer>
+    <script>
+      const menu = document.querySelector<HTMLDetailsElement>('.mobile-menu');
+      document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && menu?.open) { menu.open = false; menu.querySelector('summary')?.focus(); } });
+      document.addEventListener('click', (event) => { if (menu?.open && event.target instanceof Node && !menu.contains(event.target)) menu.open = false; });
+    </script>
+  </body>
+</html>

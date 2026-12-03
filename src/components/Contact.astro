@@ -1,0 +1,5 @@
+---
+import { path, ui, type Lang } from '../data/site';
+const {lang} = Astro.props as {lang:Lang}; const t=ui[lang];
+---
+<section class="contact-band" id="contact"><div class="container contact-inner"><div><span class="eyebrow">{t.methodLabel}</span><h2>{t.ctaTitle}</h2><p>{t.ctaText}</p></div><div class="contact-action"><a class="button gold" href={path(lang,'consulting')}>{t.consulting}</a><small>{t.ctaNote}</small></div></div></section>

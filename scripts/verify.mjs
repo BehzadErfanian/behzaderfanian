@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import {readFile,readdir,stat} from 'node:fs/promises';
+import {resolve,dirname} from 'node:path';
+const root=resolve('dist');
+const files=[];
+async function walk(dir){for(const e of await readdir(dir,{withFileTypes:true})){const f=resolve(dir,e.name);if(e.isDirectory())await walk(f);else files.push(f);}}
+await walk(root);
+let pages=0,links=0;
+for(const file of files.filter(f=>f.endsWith('.html'))){
+ const html=await readFile(file,'utf8'); pages++;
+ const is404=file===resolve(root,'404.html'); const english=file.includes(`${resolve(root,'en')}`);
+ assert.match(html,new RegExp(`<html[^>]*lang="${english?'en':'fa'}"`),file+' language');
+ assert.match(html,new RegExp(`dir="${english?'ltr':'rtl'}"`),file+' direction');
+ assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1,file+' h1');
+ if(!is404){assert.match(html,/rel="canonical"/);assert.match(html,/hreflang="fa"/);assert.match(html,/hreflang="en"/);}
+ assert.doesNotMatch(html,/fonts\.googleapis|googletagmanager|google-analytics|localhost|TODO|Lorem ipsum/);
+ for(const m of html.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)){
+  const url=m[1].replaceAll('&amp;','&');
+  if(url.startsWith('https://wa.me/')){assert.equal(new URL(url).pathname,'/989126154385');assert.ok(new URL(url).searchParams.get('text')?.length);links++;continue;}
+  if(/^(https?:|mailto:|data:)/.test(url))continue;
+  const target=resolve(url.startsWith('/')?root:dirname(file),url.replace(/^\//,''));
+  let targetStat;try{targetStat=await stat(target);}catch{throw new Error(`Broken link ${url} in ${file}`);}
+  if(targetStat.isDirectory())await stat(resolve(target,'index.html'));
+  links++;
+ }
+ const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
+ if(canonical){const expected='https://behzaderfanian.ir'+(english?'/en/':'/');assert.ok(canonical.startsWith(expected));const alternate=html.match(new RegExp(`hreflang="${english?'fa':'en'}" href="([^"]+)"`))?.[1];assert.ok(alternate);const counterpart=resolve(root,new URL(alternate).pathname.replace(/^\//,''),'index.html');await stat(counterpart);}
+}
+assert.equal(pages,37,'36 bilingual pages plus 404');
+assert.equal((await readFile(resolve(root,'CNAME'),'utf8')).trim(),'behzaderfanian.ir');
+await stat(resolve(root,'.nojekyll'));
+await stat(resolve(root,'sitemap-index.xml'));
+const home=await readFile(resolve(root,'index.html'),'utf8');
+for(const anchor of ['home','about','expertise','work','contact']) assert.ok(home.includes(`id="${anchor}"`),'Legacy anchor '+anchor);
+console.log(`Verified ${pages} pages and ${links} asset/navigation links, language pairs, WhatsApp messages, domain and legacy anchors.`);

@@ -1,8 +1,19 @@
 # Behzad Erfanian
 
-### Software Engineering · Data & AI · Industrial & Retail Systems
+### Management · Data · Technology
 
-I build practical systems at the intersection of **software, data, hardware, and real-world operations**.
+**Personal Brand V2:** a bilingual Persian/English static website with WhatsApp-only consulting inquiries, built with Astro and published on the existing GitHub Pages custom domain.
+
+- فارسی: [behzaderfanian.ir](https://behzaderfanian.ir/)
+- English: [behzaderfanian.ir/en/](https://behzaderfanian.ir/en/)
+- Build: `npm ci` then `npm run build`
+- Check: `npm run check` and `npm run verify`
+- Publish preparation: `npm run release`; commit generated root output together with its source.
+- Hosting and rollback instructions: [DEPLOYMENT.md](DEPLOYMENT.md)
+
+The site includes professional experience, six consulting service pages, a documented public integration project, bilingual practical guides and printable profiles. No server, database or contact form is required. The existing custom domain and root-branch Pages publishing method are preserved.
+
+I work at the intersection of **management, data, software, hardware, and real-world operations**.
 
 My work spans production software, retail technology, data-driven systems, embedded/device integration, process automation, and engineering management. I focus on software that is maintainable, testable, and reliable in real operating environments.
 

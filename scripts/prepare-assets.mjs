@@ -1,0 +1,15 @@
+import sharp from 'sharp';
+import {mkdir,writeFile,copyFile} from 'node:fs/promises';
+await mkdir('public/assets',{recursive:true});
+for(const width of [480,800]) await sharp('assets/profile.png').resize(width,Math.round(width*1.2),{fit:'cover',position:'centre'}).webp({quality:85}).toFile(`public/assets/portrait-${width}.webp`);
+const mark = `<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180"><rect width="180" height="180" rx="28" fill="#101f2a"/><text x="22" y="116" font-family="Arial,sans-serif" font-weight="bold" font-size="78" fill="#ffffff">BE</text><circle cx="149" cy="110" r="7" fill="#d6ad63"/></svg>`;
+await writeFile('public/assets/mark.svg',mark);
+await sharp(Buffer.from(mark)).resize(32,32).png().toFile('public/assets/icon-32.png');
+await sharp(Buffer.from(mark)).png().toFile('public/assets/apple-touch-icon.png');
+const portrait=await sharp('assets/profile.png').resize(470,630,{fit:'cover'}).toBuffer();
+const social=Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#101f2a"/><rect x="55" y="68" width="42" height="3" fill="#d6ad63"/><text x="55" y="144" fill="#d6ad63" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">MANAGEMENT · DATA · TECHNOLOGY</text><text x="55" y="260" fill="#ffffff" font-family="Arial,sans-serif" font-size="61">Behzad Erfanian</text><text x="55" y="355" fill="#d6ad63" font-family="Arial,sans-serif" font-size="34">From data to decisions.</text><text x="55" y="408" fill="#d6ad63" font-family="Arial,sans-serif" font-size="34">From decisions to transformation.</text><text x="55" y="560" fill="#b8c6ce" font-family="Arial,sans-serif" font-size="25">behzaderfanian.ir</text></svg>`);
+await sharp(social).composite([{input:portrait,left:730,top:0}]).jpeg({quality:88}).toFile('public/assets/social-card.jpg');
+await copyFile('CNAME','public/CNAME');
+await writeFile('public/.nojekyll','');
+await writeFile('public/robots.txt','User-agent: *\nAllow: /\n\nSitemap: https://behzaderfanian.ir/sitemap.xml\n');
+console.log('Optimized portraits, icons, social card and static hosting files prepared.');

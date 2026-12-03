@@ -1,0 +1,39 @@
+{
+  "name": "behzad-erfanian-site",
+  "version": "2.0.0",
+  "description": "I build practical systems at the intersection of **software, data, hardware, and real-world operations**.",
+  "scripts": {
+    "dev": "node scripts/astro.mjs dev",
+    "build": "node scripts/prepare-assets.mjs && node scripts/astro.mjs build && node scripts/finalize-build.mjs",
+    "preview": "node scripts/astro.mjs preview",
+    "verify": "node scripts/verify.mjs",
+    "release": "npm run build && npm run verify && node scripts/release.mjs",
+    "check": "node scripts/astro.mjs check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BehzadErfanian/behzaderfanian.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/BehzadErfanian/behzaderfanian/issues"
+  },
+  "homepage": "https://github.com/BehzadErfanian/behzaderfanian#readme",
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/vazirmatn": "^5.3.0",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}

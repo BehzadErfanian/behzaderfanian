@@ -1,0 +1,5 @@
+---
+import { services, path, ui, type Lang } from '../data/site';
+const {lang} = Astro.props as {lang:Lang};
+---
+<div class="service-grid">{services.map(s=><a class="service-card" href={path(lang,`services/${s.slug}`)}><span class="card-tag" dir="ltr">{s.tag}</span><h3>{s[lang].title}</h3><p>{s[lang].summary}</p><span class="text-link">{ui[lang].more}<span class="link-plus" aria-hidden="true">+</span></span></a>)}</div>

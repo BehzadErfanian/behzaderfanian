@@ -1,6 +1,7 @@
 import sharp from 'sharp';
 import {mkdir,writeFile,copyFile} from 'node:fs/promises';
 await mkdir('public/assets',{recursive:true});
+await sharp('assets/personal-logo.png').resize({width:720,withoutEnlargement:true}).webp({quality:92,alphaQuality:100}).toFile('public/assets/personal-logo.webp');
 for(const width of [480,800]) await sharp('assets/profile.png').resize(width,Math.round(width*1.2),{fit:'cover',position:'centre'}).webp({quality:85}).toFile(`public/assets/portrait-${width}.webp`);
 const mark = `<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180"><rect width="180" height="180" rx="28" fill="#101f2a"/><text x="22" y="116" font-family="Arial,sans-serif" font-weight="bold" font-size="78" fill="#ffffff">BE</text><circle cx="149" cy="110" r="7" fill="#d6ad63"/></svg>`;
 await writeFile('public/assets/mark.svg',mark);

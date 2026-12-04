@@ -1,0 +1,43 @@
+---
+import {path,type Lang} from '../data/site';
+const {lang}=Astro.props as {lang:Lang};
+const fa=lang==='fa';
+const metrics=fa?[['حدود ۱۵۰ نفر','پرسنل سازمان'],['بیش از ۵۰ نفر','کاربران مستقیم CRM'],['بیش از ۲.۵ سال','بهره‌برداری تا دسامبر ۲۰۲۶'],['۶ کانال','ورود لید']]:[['~150','Employees in the organization'],['50+','Direct CRM users'],['2.5+ years','Operational use as of Dec 2026'],['6','Lead acquisition channels']];
+const gallery=[
+ {file:'lead-registration',width:2048,height:835,caption:fa?'فرم ثبت مخاطب و لید؛ نمونه واقعی از CRM ایده‌آل در نواخودرو':'Contact and lead registration form — actual Navakhodro Ideal CRM screen'},
+ {file:'follow-up-dashboard',width:2048,height:793,caption:fa?'کارتابل یادآوری و پیگیری مشتریان':'Customer follow-up and reminder workspace'},
+ {file:'sales-workflow',width:688,height:579,caption:fa?'فرم ثبت مذاکره و ارجاع در فرایند فروش (نمای برش‌خورده)':'Sales interaction and referral form (cropped view)'}
+];
+---
+<section>
+ <h2>{fa?'پروژه در یک نگاه':'Project at a glance'}</h2>
+ <ul class="check-list">{metrics.map(([value,label])=><li><strong>{value}</strong> — {label}</li>)}</ul>
+ <p>{fa?'شاخص‌های فوق بر اساس اطلاعات ارائه‌شده توسط صاحب پروژه است؛ تعداد کارکنان سازمان با تعداد کاربران مستقیم نرم‌افزار متفاوت است.':'These figures are reported by the project owner. The organization’s employee count and direct CRM user count are distinct.'}</p>
+</section>
+<section>
+ <h2>{fa?'طراحی فرایند، نه صرفاً نصب نرم‌افزار':'Process engineering, not merely software installation'}</h2>
+ <p>{fa?'ابتدا مسائل واقعی سازمان و نیازهای بازاریابی و فروش را بررسی کردم. سپس راهکار، فرم‌ها و گردش‌های کاری متناسب با ساختار نواخودرو را در بستر CRM ایده‌آل طراحی و پیاده‌سازی کردم. در این رویکرد، نرم‌افزار باید با نیاز سازمان تطبیق پیدا کند، نه اینکه سازمان صرفاً از فرایندهای پیش‌فرض نرم‌افزار پیروی کند.':'I started by identifying the organization’s actual sales and marketing challenges. I then designed and implemented the solution, forms and workflows in Ideal CRM around Navakhodro’s needs, rather than forcing the business to adopt a generic default process.'}</p>
+</section>
+<section>
+ <h2>{fa?'مدیریت لید و کمپین از شش کانال':'Lead and campaign management across six channels'}</h2>
+ <p>{fa?'لیدهای وب‌سایت، شبکه‌های اجتماعی، پیامک، تلفن، کارشوها و مراجعات حضوری به شوروم‌ها در یک فرایند مشترک ثبت و پیگیری می‌شدند. فرایندهای مدیریت کمپین و پیگیری مشتری از نخستین تماس تا فروش نهایی به‌صورت یکپارچه طراحی و خودکار شدند.':'Website, social media, SMS, telephone, automotive shows and showroom walk-ins were managed within a common lead process. Campaign management and customer follow-up were designed and automated as an integrated journey from first contact to completed sale.'}</p>
+ <div class="product-path" aria-label={fa?'مسیر مفهومی فروش و بازاریابی':'Conceptual sales and marketing flow'}>{(fa?['شش کانال جذب','ثبت و مدیریت لید','کمپین و پیگیری','نهایی شدن فروش','سهم مشارکت و پورسانت']:['Six lead channels','Lead capture & management','Campaigns & follow-up','Completed sale','Contribution & commission']).map(label=><span>{label}</span>)}</div>
+</section>
+<section>
+ <h2>{fa?'سهم مشارکت افراد و محاسبه پورسانت':'Individual contribution and commission calculation'}</h2>
+ <p>{fa?'برای هر مشتری، افراد دخیل در فرایند فروش و درصد سهم مشارکت آن‌ها در به نتیجه رسیدن فروش مشخص می‌شد. این اطلاعات مبنای محاسبه پورسانت قرار گرفت. بنابراین نتیجه فروش فقط به آخرین فرد درگیر منتسب نمی‌شد؛ مشارکت افراد در طول فرایند مبنای محاسبه بود.':'The system recorded which people contributed to a customer’s sales journey and their percentage share of the eventual sale. Commissions were calculated on this basis. Rather than assigning the entire result to the last person involved, the model took contributions across the process into account.'}</p>
+</section>
+<section>
+ <h2>{fa?'آموزش، استقرار و بهبود مستمر':'Training, rollout and continuous improvement'}</h2>
+ <p>{fa?'کار با ساخت فرایند پایان نیافت. آموزش کارکنان، همراهی در استفاده از سیستم، شناسایی مشکلات اجرایی و اصلاح مستمر گردش‌های کاری بخشی از پروژه بود. این تجربه نمونه‌ای از چرخه کامل شناسایی مسئله، طراحی راهکار، اجرا، آموزش و بهبود است.':'The work did not end with workflow configuration. Staff training, supporting operational adoption, identifying practical issues and repeatedly refining the workflows were part of the project. It demonstrates the complete cycle from problem identification and solution design to implementation, training and improvement.'}</p>
+</section>
+<section>
+ <h2>{fa?'گالری سیستم واقعی':'Actual system gallery'}</h2>
+ <p>{fa?'تصاویر واقعی پروژه با پوشاندن اطلاعات شخصی و داخلی؛ برای مشاهده در اندازه اصلی روی تصویر کلیک کنید.':'Actual project screenshots with personal and internal information covered. Select an image to view it at full size.'}</p>
+ {gallery.map(shot=>{const src='/assets/projects/navakhodro-crm/'+shot.file+'.webp';return <figure class="project-evidence"><a href={src}><img src={src} alt={shot.caption} width={shot.width} height={shot.height} loading="lazy" decoding="async"/></a><figcaption>{shot.caption}</figcaption></figure>;})}
+</section>
+<section>
+ <h2>{fa?'خدمات مشاوره مرتبط':'Related consulting services'}</h2>
+ <ul><li><a href={path(lang,'services/digital-transformation')}>{fa?'تحول دیجیتال و سیستم‌سازی':'Digital transformation and business systems'}</a></li><li><a href={path(lang,'services/data-driven-marketing')}>{fa?'بازاریابی داده‌محور و تحلیل رشد':'Data-driven marketing and growth analysis'}</a></li><li><a href={path(lang,'services/operations')}>{fa?'مدیریت و بهبود عملیات':'Operations and process improvement'}</a></li></ul>
+ <p><a href={path(lang,'projects/navakhodro-marketing')}>{fa?'تجربه مدیریت دیجیتال مارکتینگ نواخودرو':'Related Navakhodro digital marketing experience'}</a></p>
+</section>

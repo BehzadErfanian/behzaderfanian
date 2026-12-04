@@ -61,6 +61,47 @@ export const projects:Project[] = [
   {slug:'navexa',category:'software',tags:['Networking','Linux','Platform Engineering'],
     fa:{title:'Navexa؛ پلتفرم مدیریت دسترسی شبکه',summary:'پروژهٔ مستقل برای طراحی پلتفرم شبکه، مدیریت دستگاه و عملیات سرویس.',context:'یک سرویس شبکه به هماهنگی ارتباط، مدیریت دستگاه، مشاهدهٔ وضعیت و فرایند نگهداری نیاز دارد.',role:'طراحی و توسعهٔ پلتفرم و ابزارهای مدیریت و استقرار.',scope:['مدیریت کاربر و دستگاه و وضعیت سرویس','مؤلفه‌های شبکه و عملیات روی لینوکس','ابزارهای استقرار، نگهداری و بازیابی'],result:'تجربهٔ توسعهٔ پلتفرم در پیوند نرم‌افزار، شبکه و عملیات؛ پروژه در مرحلهٔ آزمایشی است.',status:'پروژهٔ مستقل؛ پیش‌آلفا'},
     en:{title:'Navexa — network access management platform',summary:'An independent project in networking, device management and service operations.',context:'A network service brings together connectivity, device lifecycle, observability and maintainable operations.',role:'Designing and developing the platform and its management and deployment tooling.',scope:['User/device management and service visibility','Networking components and Linux operations','Deployment, maintenance and recovery tooling'],result:'Platform engineering across software, networking and operations, currently at an experimental stage.',status:'Independent project; pre-alpha'}},
+  {
+    "slug": "navakhodro-crm",
+    "category": "business",
+    "tags": [
+      "CRM",
+      "BPM",
+      "Sales Automation",
+      "Lead Management"
+    ],
+    "linkedin": true,
+    "fa": {
+      "title": "نواخودرو؛ طراحی و استقرار سیستم یکپارچه فروش و بازاریابی",
+      "summary": "مهندسی و خودکارسازی فرایندهای فروش و بازاریابی در بستر CRM ایده‌آل، در سازمانی با حدود ۱۵۰ نفر پرسنل و بیش از ۵۰ کاربر مستقیم.",
+      "context": "ورود مشتری از کانال‌های مختلف و مشارکت چند نفر در چرخه فروش، نیازمند فرایندی مشترک، قابل پیگیری و متناسب با ساختار واقعی نواخودرو بود. هدف صرفاً نصب CRM نبود؛ مسئله طراحی و اجرای سیستم سازمانی متناسب با نیاز کسب‌وکار بود.",
+      "role": "شناسایی مسئله، تحلیل نیازمندی‌ها، طراحی راهکار و فرایندهای کسب‌وکار، سفارشی‌سازی فرم‌ها و گردش کار در CRM ایده‌آل، خودکارسازی فروش و بازاریابی، آموزش کاربران، استقرار و اصلاح مستمر فرایندها را بر عهده داشتم.",
+      "scope": [
+        "ثبت و مدیریت متمرکز لیدهای شش کانال جذب؛ وب‌سایت، شبکه‌های اجتماعی، پیامک، تلفن، کارشوها و مراجعات حضوری به شوروم‌ها",
+        "مدیریت کمپین‌ها و خودکارسازی گردش کار بازاریابی و فروش از اولین تماس تا نهایی شدن فروش",
+        "ثبت افراد دخیل در چرخه فروش، تعیین درصد سهم مشارکت و محاسبه پورسانت بر همان مبنا",
+        "طراحی و سفارشی‌سازی فرم‌ها و فرایندها در CRM ایده‌آل متناسب با ساختار نواخودرو",
+        "آموزش کاربران، استقرار و اصلاح مستمر فرایندها بر اساس تجربه عملیاتی"
+      ],
+      "result": "سیستم وارد چرخه عملیاتی نواخودرو شد؛ در سازمانی با حدود ۱۵۰ پرسنل، بیش از ۵۰ نفر کاربر مستقیم داشت و بنا بر گزارش صاحب پروژه، تا دسامبر ۲۰۲۶ بیش از دو سال و نیم در حال استفاده بوده است. این پروژه نمونه طراحی و اجرای فرایند سازمانی، از شناسایی مسئله تا آموزش و بهبود مستمر است.",
+      "status": "استقرار عملیاتی؛ بیش از ۲.۵ سال بهره‌برداری تا دسامبر ۲۰۲۶"
+    },
+    "en": {
+      "title": "Navakhodro — integrated sales and marketing process design & implementation",
+      "summary": "Business process engineering and sales and marketing automation on Ideal CRM for an organization of around 150 employees and more than 50 direct users.",
+      "context": "Leads arrived from multiple channels, and several people contributed to the sales journey. Navakhodro needed a common, traceable workflow suited to its actual business structure. The goal was not merely installing CRM software but designing and implementing an organization-specific business system.",
+      "role": "I led problem identification, requirements analysis, solution and business process design, customization of forms and workflows in Ideal CRM, sales and marketing automation, user training, rollout and ongoing process refinement.",
+      "scope": [
+        "Centralized lead management across six acquisition channels: website, social media, SMS, telephone, automotive shows and in-person showroom visits",
+        "Campaign management and marketing and sales workflow automation from first contact to completed sale",
+        "Tracking individual contributors, determining their percentage shares and calculating sales commissions accordingly",
+        "Customizing Ideal CRM forms and processes to Navakhodro's organizational needs",
+        "Training users, implementing the system and continuously refining processes based on operational feedback"
+      ],
+      "result": "The system entered operational use at Navakhodro. In an organization of around 150 employees, it served more than 50 direct users and, according to the project owner, remained in use for over two and a half years as of December 2026. It demonstrates an end-to-end approach to business process design, implementation, training and continuous improvement.",
+      "status": "Operational deployment; 2.5+ years of use as of December 2026"
+    }
+  },
   {slug:'navakhodro-marketing',category:'data',tags:['Digital Marketing','SEO','Campaigns'],linkedin:true,
     fa:{title:'نواخودرو؛ مدیریت دیجیتال مارکتینگ',summary:'هدایت وب‌سایت، SEO، تبلیغات آنلاین و تحلیل عملکرد بازاریابی.',context:'حضور دیجیتال یک کسب‌وکار خودرویی باید میان وب‌سایت، کمپین و شبکه‌های اجتماعی هماهنگ باشد و با شاخص‌های روشن بررسی شود.',role:'مدیر دیجیتال مارکتینگ نواخودرو شمال، اوت ۲۰۲۴ تا فوریهٔ ۲۰۲۶.',scope:['هدایت توسعه و بهینه‌سازی وب‌سایت','برنامه‌ریزی و بهینه‌سازی تبلیغات و SEO','هماهنگی شبکه‌های اجتماعی و تحلیل KPIها'],result:'تجربهٔ مدیریت اجرای بازاریابی و اتصال تصمیم‌های کمپین به داده و عملکرد.',status:'سابقهٔ حرفه‌ای؛ ۲۰۲۴–۲۰۲۶'},
     en:{title:'Navakhodro — digital marketing leadership',summary:'Leading website development, SEO, online advertising and marketing performance analysis.',context:'Automotive digital marketing needs coordinated websites, campaigns and social channels, examined through clear performance measures.',role:'Digital Marketing Manager at Navakhodro Shomal, August 2024 to February 2026.',scope:['Website development and optimization','Online campaign planning, optimization and SEO','Social media coordination and KPI analysis'],result:'Practical leadership of marketing execution, connecting campaign decisions with data and performance.',status:'Professional engagement; 2024–2026'}},

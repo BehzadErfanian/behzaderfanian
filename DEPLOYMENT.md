@@ -16,7 +16,7 @@ Use Node.js 24 or later. Run `npm ci`, then `npm run dev -- --host 127.0.0.1`.
 
 Content lives in `src/data/site.ts`, bilingual articles in `src/content/fa` and `src/content/en`, page presentation in `src/components/Page.astro`, and shared styles in `src/styles/global.css`. Keep translated slugs aligned. Do not edit generated root HTML directly.
 
-The expanded project catalog is in `src/data/portfolio.ts`; professional roles, education, courses and grouped skills are in `src/data/career.ts`. The 21 catalog entries include both individual projects and bodies of work; they are not a claim of 21 independently completed commercial deployments. Project categories can be filtered in the browser; the complete catalog remains visible without JavaScript.
+The expanded project catalog is in `src/data/portfolio.ts`; professional roles, education, courses and grouped skills are in `src/data/career.ts`. The 22 catalog entries include both individual projects and bodies of work; they are not a claim of 21 independently completed commercial deployments. Project categories can be filtered in the browser; the complete catalog remains visible without JavaScript.
 
 `npm run build` prepares optimized assets and builds static pages in `dist`. `npm run verify` checks generated routes, links, language pairs and WhatsApp message targets. `npm run release` builds, verifies and copies only generated output to the existing root publishing location. Commit the generated output with its source. `.release-files.json` tracks generated files so stale files can be removed safely on subsequent releases. Keep `.nojekyll` and `CNAME` in the publishing output.
 
@@ -48,3 +48,7 @@ After publish/restore, inspect the Pages run, HTTPS, both home pages, one servic
 ## Supplied certificates (4 December 2026)
 
 Reviewed the owner-supplied MBA Persian/English PDFs, Tehran data science PDF, T-SQL PDF, Mahan digital marketing PDF and six course images. Added T-SQL as the twentieth course; enriched seven existing entries with documented hours, dates and grades where applicable. The two MBA certificates are one program. Ministry wording is scoped to the specific course authorization or institution license stated in each document, not generalized accreditation. Raw scans containing identity data are not included in public assets or Git. Public pages and the printable resume carry professional metadata only.
+
+## Navakhodro CRM case study (December 2026)
+
+The project details and figures (approximately 150 employees, 50+ direct CRM users, 2.5+ years in operation as of December 2026, six lead channels) are owner-reported. The case study describes configuration and process engineering on Ideal CRM, not development of the CRM product itself. Only redacted, approved real screenshots may be added to `public/assets/projects/navakhodro-crm/`. The three expected files are `lead-registration.webp`, `follow-up-dashboard.webp` and `sales-workflow.webp`. The existing release process must be run locally after the assets are in place; do not merge source-only changes or publish incomplete generated output. No workflow or Pages settings changes are required.

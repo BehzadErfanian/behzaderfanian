@@ -4,7 +4,7 @@ import {path,type Lang} from '../data/site';
 import {careerLabels} from '../data/career';
 const {lang,featured=false} = Astro.props as {lang:Lang;featured?:boolean};
 const t=careerLabels[lang];
-const selection=featured?projects.filter(p=>['scale-product-design','sadr-scales','sadr-costing'].includes(p.slug)):projects;
+const selection=featured?projects.filter(p=>['scale-product-design','sadr-scales','sadr-costing','navakhodro-crm'].includes(p.slug)):projects;
 const Heading=featured?'h3':'h2';
 const marks:Record<string,string>={hardware:'PRODUCT / PCB / FW',software:'SOFTWARE / DEVICES',business:'SYSTEMS / OPERATIONS',labs:'SIMULATE / VALIDATE',data:'DATA / GROWTH',training:'TRAIN / ENABLE'};
 ---

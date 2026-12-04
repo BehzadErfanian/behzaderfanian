@@ -26,13 +26,23 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
  if(canonical){const expected='https://behzaderfanian.ir'+(english?'/en/':'/');assert.ok(canonical.startsWith(expected));const alternate=html.match(new RegExp(`hreflang="${english?'fa':'en'}" href="([^"]+)"`))?.[1];assert.ok(alternate);const counterpart=resolve(root,new URL(alternate).pathname.replace(/^\//,''),'index.html');await stat(counterpart);}
 }
-assert.equal(pages,85,'84 bilingual pages plus 404');
+assert.equal(pages,87,'86 bilingual pages plus 404');
 assert.equal((await readFile(resolve(root,'CNAME'),'utf8')).trim(),'behzaderfanian.ir');
 await stat(resolve(root,'.nojekyll'));
 await stat(resolve(root,'sitemap-index.xml'));
 const home=await readFile(resolve(root,'index.html'),'utf8');
 for(const anchor of ['home','about','expertise','work','contact']) assert.ok(home.includes(`id="${anchor}"`),'Legacy anchor '+anchor);
 for(const languageRoot of ['', 'en/']) {
+ const homePage=await readFile(resolve(root,languageRoot,'index.html'),'utf8');
+ assert.equal((homePage.match(/class="service-card"/g)||[]).length,6,'Six primary home services');
+ assert.ok(homePage.indexOf('id="expertise"')<homePage.indexOf('id="work"'),'Services before portfolio');
+ const serviceCatalog=await readFile(resolve(root,languageRoot,'services/index.html'),'utf8');
+ assert.equal((serviceCatalog.match(/class="service-card"/g)||[]).length,9,'Nine services, existing routes preserved');
+ const advisory=await readFile(resolve(root,languageRoot,'services/client-side-advisory/index.html'),'utf8');
+ assert.match(advisory,/۱۲ تا ۱۳ سال|12 to 13 years/,'Client-side experience');
+ assert.match(advisory,/https:\/\/wa\.me\//,'Advisory WhatsApp CTA');
+ const consulting=await readFile(resolve(root,languageRoot,'consulting/index.html'),'utf8');
+ assert.match(consulting,/services\/client-side-advisory\//,'Consulting link to advisory');
  const learning=await readFile(resolve(root,languageRoot,'learning/index.html'),'utf8');
  assert.equal((learning.match(/class="course-card"/g)||[]).length,20,'All 20 courses must be present');
  assert.equal((learning.match(/Listed as ongoing|در پروفایل: در حال تحصیل/g)||[]).length,1,'Only AI remains listed as ongoing');

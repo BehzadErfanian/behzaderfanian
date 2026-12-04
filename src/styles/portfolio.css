@@ -40,3 +40,5 @@ html[lang=fa] .resume-credential {
   text-align-last:start;
   text-justify:inter-word;
 }
+
+.personal-brand{display:inline-flex;align-items:center;flex-shrink:0;background:#fff;border-radius:4px;padding:6px 10px;width:210px}.personal-brand img{display:block;width:100%;height:auto}.footer-brand{width:250px;margin-bottom:20px}@media(max-width:1100px){.site-header .personal-brand{width:170px}}@media(max-width:760px){.site-header .personal-brand{width:155px;padding:5px 8px}.footer-brand{width:220px}}

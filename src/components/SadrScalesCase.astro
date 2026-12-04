@@ -6,8 +6,22 @@ const official = 'https://sadrgroup.ir/app/';
 const guide = 'https://sadrgroup.ir/downloads/docs/SadrScales_User_Guide_5.2.1_FA.pdf';
 const integration = 'https://github.com/BehzadErfanian/SadrScales-Integration';
 const image = '/assets/projects/sadr-scales/report-filters.webp';
+const gallery = [
+  {file:'scale-cards',width:589,height:257,caption:fa?'نمای کارتی وضعیت ترازوهای LSG و T-PLUS، نسخهٔ ۵.۱۱':'LSG and T-PLUS connection cards, version 5.11'},
+  {file:'item-catalog',width:1010,height:538,caption:fa?'فهرست کالاهای آزمایشی و ابزارهای ارسال و دریافت کالا، نسخهٔ ۵.۹':'Demo catalog and item transfer controls, version 5.9'},
+  {file:'invoice-detail',width:1262,height:448,caption:fa?'جزئیات اقلام فاکتور فروش آزمایشی، نسخهٔ ۵.۱۱':'Demo sales invoice line items, version 5.11'},
+];
 const caption = fa ? 'فیلتر گزارش بر اساس تاریخ، ترازو و کالا' : 'Report filters by date, scale and item';
 ---
+<section>
+  <h2>{fa ? 'مسیر توسعه از سال ۱۳۹۴' : 'Development since 1394 SH (2015–2016)'}</h2>
+  <p>{fa
+    ? 'توسعهٔ Sadr Scales در سال ۱۳۹۴ آغاز شد. تیم به‌تدریج مدل‌های بیشتری از ترازو را پشتیبانی کرد، امکانات نرم‌افزار را گسترش داد و نحوهٔ مدیریت اتصال هم‌زمان دستگاه‌ها را برای کار در شبکه‌های بزرگ‌تر بررسی و کنترل کرد.'
+    : 'Development of Sadr Scales began in 1394 SH (2015–2016). Over time, the team added support for more scale models, expanded software capabilities and tested how the application managed concurrent connections as scale networks grew.'}</p>
+  <p>{fa
+    ? 'در ادامه، تیم یک بازآرایی گسترده در ساختار کد انجام داد تا نگهداری نرم‌افزار و توسعهٔ قابلیت‌های بعدی آسان‌تر شود.'
+    : 'The team later carried out a major refactor to make the code easier to maintain and extend.'}</p>
+</section>
 <section>
   <h2>{fa ? 'از مدیریت ترازو تا گردش کار فروشگاه' : 'From scale management to store workflows'}</h2>
   <p>{fa
@@ -33,7 +47,15 @@ const caption = fa ? 'فیلتر گزارش بر اساس تاریخ، تراز�
     : 'Keeping catalog data consistent and following sales in one place simplifies operations and support across multiple scales. Refah, Hyperstar and Etka are retail environments where the company’s product is used.'}</p>
 </section>
 <section>
-  <h2>{fa ? 'نمای واقعی نرم‌افزار' : 'Software screenshot'}</h2>
+  <h2>{fa ? 'گالری نرم‌افزار' : 'Software gallery'}</h2>
+  <p>{fa ? 'نماهای راهنمای نرم‌افزار، با نشانی‌های شبکه و مبالغ پوشانده‌شده. برای دیدن هر تصویر در اندازهٔ اصلی، آن را باز کنید.' : 'Screenshots from the software guide with network addresses and monetary amounts covered. Open any image to view it at full size.'}</p>
+  {gallery.map(shot => {
+    const src = '/assets/projects/sadr-scales/' + shot.file + '.webp';
+    return <figure class="project-evidence">
+      <a href={src}><img src={src} alt={shot.caption} width={shot.width} height={shot.height} loading="lazy" decoding="async" /></a>
+      <figcaption>{shot.caption}</figcaption>
+    </figure>;
+  })}
   <figure class="project-evidence">
     <a href={image}><img src={image} alt={caption} width="295" height="290" loading="lazy" /></a>
     <figcaption>{caption}. <a href={guide}>{fa ? 'راهنمای رسمی توزین صدر، صفحهٔ ۱۱' : 'Official Tozin Sadr user guide, page 11'}</a></figcaption>

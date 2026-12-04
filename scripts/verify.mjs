@@ -26,7 +26,7 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
  if(canonical){const expected='https://behzaderfanian.ir'+(english?'/en/':'/');assert.ok(canonical.startsWith(expected));const alternate=html.match(new RegExp(`hreflang="${english?'fa':'en'}" href="([^"]+)"`))?.[1];assert.ok(alternate);const counterpart=resolve(root,new URL(alternate).pathname.replace(/^\//,''),'index.html');await stat(counterpart);}
 }
-assert.equal(pages,83,'82 bilingual pages plus 404');
+assert.equal(pages,85,'84 bilingual pages plus 404');
 assert.equal((await readFile(resolve(root,'CNAME'),'utf8')).trim(),'behzaderfanian.ir');
 await stat(resolve(root,'.nojekyll'));
 await stat(resolve(root,'sitemap-index.xml'));
@@ -40,9 +40,14 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(learning,/350|۳۵۰/);
  assert.match(learning,/300|۳۰۰/);
  const catalog=await readFile(resolve(root,languageRoot,'projects/index.html'),'utf8');
- assert.equal((catalog.match(/class="portfolio-card"/g)||[]).length,21,'Complete project catalog');
+ assert.equal((catalog.match(/class="portfolio-card"/g)||[]).length,22,'Complete project catalog');
  const experience=await readFile(resolve(root,languageRoot,'experience/index.html'),'utf8');
  assert.equal((experience.match(/class="career-entry"/g)||[]).length,7,'All seven roles must be present');
+ const crm=await readFile(resolve(root,languageRoot,'projects/navakhodro-crm/index.html'),'utf8');
+ assert.match(crm,/۵۰|50/,'CRM direct user count');
+ assert.match(crm,/۱۵۰|150/,'CRM organization size');
+ for(const image of ['lead-registration','follow-up-dashboard','sales-workflow']){assert.match(crm,new RegExp(image+'\\.webp'));await stat(resolve(root,'assets/projects/navakhodro-crm/'+image+'.webp'));}
+ assert.match(experience,/navakhodro-crm/,'CRM linked from career');
  await stat(resolve(root,languageRoot,'projects/electronics-firmware/index.html'));
  await stat(resolve(root,languageRoot,'projects/scale-product-design/index.html'));
 }

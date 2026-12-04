@@ -30,3 +30,13 @@
 .portfolio-card h2{font-size:1.25rem;margin:12px 0 15px;line-height:1.65}@media(max-width:760px){.portfolio-card h2{font-size:1.35rem}}
 
 .course-details{font-size:.85rem;line-height:1.9;color:var(--muted)}.credential-source{font-size:.73rem;color:var(--muted)}.course-card>div{flex-wrap:wrap;gap:10px}.resume-credential{display:block;color:var(--muted);margin-block:6px 14px}
+
+/* Keep Persian paragraph edges aligned; leave the final line at its natural start. */
+html[lang=fa] p:not([dir=ltr]),
+html[lang=fa] .prose li,
+html[lang=fa] .education-list small,
+html[lang=fa] .resume-credential {
+  text-align:justify;
+  text-align-last:start;
+  text-justify:inter-word;
+}

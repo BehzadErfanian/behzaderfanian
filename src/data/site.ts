@@ -123,7 +123,7 @@ Object.assign(ui.fa, {
   aboutBody:[
     'از سال ۲۰۱۱ در تحقیق و توسعهٔ توزین صدر فعالیت کرده‌ام: طراحی و بهبود محصول، طراحی PCB، برنامه‌نویسی میکروکنترلر و توسعهٔ نرم‌افزار شبکهٔ ترازو. این مسیر به مسئولیت‌های فناوری و تحلیل داده و سپس مدیریت ارشد عملیات رسیده است.',
     'در کنار پروژه‌های مهندسی، تجربهٔ تحلیل داده و مشاورهٔ بازاریابی داده‌محور، مدیریت دیجیتال مارکتینگ نواخودرو و تحلیل دادهٔ مصرف‌کننده در پیکاپک را دارم. برای من، مهندسی و مدیریت دو بخش از یک مسیر حل مسئله‌اند.',
-    'پایهٔ تحصیلی من الکترونیک و مهندسی نرم‌افزار است و مسیر یادگیری‌ام با MBA، کارشناسی ارشد هوش مصنوعی، دورهٔ جامع علم داده و آموزش‌های تخصصی ادامه پیدا کرده است. وضعیت جاری هر دورهٔ دانشگاهی را در صفحهٔ یادگیری مشخص کرده‌ام.',
+    'پایهٔ تحصیلی من الکترونیک و مهندسی نرم‌افزار است و مسیر یادگیری‌ام با MBA، کارشناسی ارشد هوش مصنوعی، دورهٔ جامع علم داده و آموزش‌های تخصصی ادامه پیدا کرده است. دورهٔ MBA اجرایی و دورهٔ جامع علم دادهٔ دانشگاه تهران را به پایان رسانده‌ام؛ جزئیات تحصیلات و گواهی‌ها در صفحهٔ یادگیری آمده است.',
     'در پروژه‌ها از شناخت نیاز و طراحی راهکار تا پیاده‌سازی، مستندسازی، آزمون و انتقال دانش مشارکت می‌کنم. توجه به شرایط واقعی تولید، استفاده و پشتیبانی، بخش مهمی از این نگاه است.',
   ],
   experienceTitle:'مسیر حرفه‌ای از تحقیق و توسعه تا رهبری اجرا',
@@ -147,7 +147,7 @@ Object.assign(ui.en, {
   aboutBody:[
     'My R&D work at Tozin Sadr began in 2011, spanning product design and improvement, PCB design, microcontroller programming and networked scale software. This developed into technology and data responsibilities, followed by executive operations leadership.',
     'Alongside engineering, I have worked in data analysis and data-driven marketing consulting, led digital marketing at Navakhodro, and analyzed consumer data at PikaPak. Engineering and management are connected parts of how I approach problems.',
-    'My educational foundation is electronics and software engineering. My learning path also includes MBA studies, a master’s program in AI, a comprehensive data science course and specialist training. The learning page makes the recorded status of ongoing studies clear.',
+    'My educational foundation is electronics and software engineering. My learning path also includes MBA studies, a master’s program in AI, a comprehensive data science course and specialist training. I have completed the executive MBA program and the University of Tehran comprehensive data science course; education and certificate details appear on the learning page.',
     'My project work connects needs analysis and design with implementation, documentation, validation and knowledge transfer. Real production, operating and support conditions are central to that perspective.',
   ],
   experienceTitle:'From R&D to technology and operations leadership',

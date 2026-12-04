@@ -7,6 +7,7 @@
 - Custom domain: `behzaderfanian.ir`; **Enforce HTTPS** enabled.
 - Original production commit: `db5c450a8f78f069aa5df950571f24354a8ccdc1`.
 - Backup tag: `pre-v2-2026-12-03` points to the original production commit.
+- Expansion rollback tag: `pre-portfolio-expansion-2026-12-04` retains the first V2 release before the full project/education expansion.
 - No DNS or Pages source change is needed for this release.
 
 ## Edit and preview
@@ -14,6 +15,8 @@
 Use Node.js 24 or later. Run `npm ci`, then `npm run dev -- --host 127.0.0.1`.
 
 Content lives in `src/data/site.ts`, bilingual articles in `src/content/fa` and `src/content/en`, page presentation in `src/components/Page.astro`, and shared styles in `src/styles/global.css`. Keep translated slugs aligned. Do not edit generated root HTML directly.
+
+The expanded project catalog is in `src/data/portfolio.ts`; professional roles, education, courses and grouped skills are in `src/data/career.ts`. The 21 catalog entries include both individual projects and bodies of work; they are not a claim of 21 independently completed commercial deployments. Project categories can be filtered in the browser; the complete catalog remains visible without JavaScript.
 
 `npm run build` prepares optimized assets and builds static pages in `dist`. `npm run verify` checks generated routes, links, language pairs and WhatsApp message targets. `npm run release` builds, verifies and copies only generated output to the existing root publishing location. Commit the generated output with its source. `.release-files.json` tracks generated files so stale files can be removed safely on subsequent releases. Keep `.nojekyll` and `CNAME` in the publishing output.
 
@@ -27,6 +30,14 @@ GitHub's branch-based Pages build publishes root files. The validation workflow 
 - WhatsApp uses the already-public site number. Configure it centrally in `src/data/site.ts`; keep visible contact text in sync.
 - No contact form, backend, database, cookies or analytics SDK. WhatsApp clicks cannot establish that a message was sent. Do not claim leads have been recorded.
 - New editorial guides are general practical guidance, not customer case studies or claims of measured results.
+
+## Expanded portfolio provenance
+
+The owner requested a complete project-focused profile including physical product design, PCB design and embedded programming, and explicitly requested GitHub and LinkedIn research. The LinkedIn profile, experience, five education entries, 19 course/certificate entries and skills were inspected through the owner's signed-in browser. Use the explicit role dates rather than conflicting older prose in the profile About section. Keep MBA, AI master's studies and the university data science course marked as ongoing, as listed on LinkedIn; do not describe them as completed degrees.
+
+GitHub READMEs were reviewed to distinguish products, internal tools, previews and development projects. Public pages summarize business purpose, role and scope only. Private source, protocol layouts, payment frames, credentials, configuration, production records and internal acceptance details are not part of the published content. The empty umbrella repository and the internal repository-management notes are not advertised as delivered projects. Legacy and current SDK work is grouped rather than counted as separate public products.
+
+The SDK image is the owner's public `SadrPosScaleSDK/docs/images/v0.1.5/07-floating-display.png` and is clearly labeled as a historical 0.1.5 screenshot. LinkedIn product-media captions were readable, but their images did not load; no substitute product or PCB photographs have been invented. Some old credential-image links on the profile point to files not present in this repository, so course entries link to the actual LinkedIn certifications section rather than nonexistent local images.
 
 ## Restore
 

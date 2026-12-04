@@ -1,5 +1,7 @@
 ---
-import { services, path, ui, type Lang } from '../data/site';
-const {lang} = Astro.props as {lang:Lang};
+import { services, primaryServiceSlugs, path, ui, type Lang } from '../data/site';
+const {lang, primaryOnly=false} = Astro.props as {lang:Lang;primaryOnly?:boolean};
+const primary=primaryServiceSlugs.flatMap(slug=>services.filter(s=>s.slug===slug));
+const selection=primaryOnly?primary:[...primary,...services.filter(s=>!primaryServiceSlugs.includes(s.slug))];
 ---
-<div class="service-grid">{services.map(s=><a class="service-card" href={path(lang,`services/${s.slug}`)}><span class="card-tag" dir="ltr">{s.tag}</span><h3>{s[lang].title}</h3><p>{s[lang].summary}</p><span class="text-link">{ui[lang].more}<span class="link-plus" aria-hidden="true">+</span></span></a>)}</div>
+<div class="service-grid">{selection.map(s=><a class="service-card" href={path(lang,`services/${s.slug}`)}><span class="card-tag" dir="ltr">{s.tag}</span><h3>{s[lang].title}</h3><p>{s[lang].summary}</p><span class="text-link">{ui[lang].more}<span class="link-plus" aria-hidden="true">+</span></span></a>)}</div>

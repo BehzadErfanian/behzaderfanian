@@ -155,19 +155,224 @@ Object.assign(ui.en, {
   footerLine:'Products, engineering, data and leadership. From idea to delivery.',
 });
 
+
+// Phase 1: advisory positioning. Preserve the established bilingual brand slogan and experience history.
+Object.assign(ui.fa, {
+  "role": "مشاوره مدیریت، سیستم‌سازی و فناوری",
+  "eyebrow": "مشاوره مبتنی بر تجربه اجرایی",
+  "intro": "به مدیران کسب‌وکارهای کوچک و متوسط کمک می‌کنم مسئله‌هایشان را بشناسند، فرایندها را سامان دهند، راهکار و پیمانکار مناسب انتخاب کنند و با اطمینان بیشتری مسیر اجرا را پیش ببرند.",
+  "heroNote": "تجربه عملی از کارشناسی و مهندسی تا مدیریت پروژه و عملیات سازمانی",
+  "practice": "از تجربه اجرایی تا مشاوره",
+  "practiceTitle": "تجربه یک مدیر اجرایی، در کنار کسب‌وکار شما.",
+  "practiceText": "سال‌ها در سطوح مختلف کسب‌وکار، از طراحی محصول و کار مهندسی تا مدیریت تیم، نرم‌افزار، داده، بازاریابی و عملیات کار کرده‌ام. امروز این تجربه را در اختیار مدیرانی می‌گذارم که می‌خواهند ساختارمندتر کار کنند، از وابستگی به افراد بکاهند یا برای یک تصمیم تخصصی همراهی باتجربه داشته باشند. برای شروع لازم نیست راهکار را بدانید.",
+  "domains": [
+    "شناخت مسئله",
+    "سیستم‌سازی",
+    "انتخاب راهکار و پیمانکار",
+    "بهبود عملکرد"
+  ],
+  "serviceIntro": "کسب‌وکار شما به چه کمکی نیاز دارد؟",
+  "serviceText": "از یک تصمیم یا مسئله مشخص تا آغاز سیستم‌سازی، متناسب با اندازه، منابع و مرحله رشد کسب‌وکار. لازم نیست یک پروژه بزرگ تعریف کنید.",
+  "servicePageTitle": "از مسئله کسب‌وکار تا راهکار قابل اجرا",
+  "servicePageText": "برای مدیران کسب‌وکارهای کوچک و متوسط؛ از شناخت ریشه مشکل و طراحی فرایند تا انتخاب پیمانکار، نرم‌افزار، بازاریابی و بهبود عملیات. همکاری می‌تواند محدود به یک تصمیم یا همراهی در یک پروژه باشد.",
+  "methodTitle": "از شناخت مسئله تا اجرای متناسب و بهبود",
+  "steps": [
+    [
+      "شناخت",
+      "وضعیت واقعی کسب‌وکار، افراد، اهداف و محدودیت‌ها را بررسی می‌کنیم."
+    ],
+    [
+      "عارضه‌یابی",
+      "مسئله، ریشه‌های احتمالی و اولویت‌های اقدام را روشن می‌کنیم."
+    ],
+    [
+      "طراحی",
+      "راهکار متناسب با اندازه، بودجه و ظرفیت سازمان را انتخاب و طراحی می‌کنیم."
+    ],
+    [
+      "همراهی در اجرا",
+      "طبق توافق، در اجرا مشارکت می‌کنم یا از سمت کارفرما بر کار تیم اجرایی نظارت می‌کنم."
+    ],
+    [
+      "آموزش",
+      "در صورت نیاز، کارکنان را برای استفاده و نگهداری مستقل از راهکار توانمند می‌کنیم."
+    ],
+    [
+      "بهبود",
+      "خروجی و نتایج قابل سنجش را بررسی و مسیر اصلاح را مشخص می‌کنیم."
+    ]
+  ],
+  "ctaTitle": "برای تصمیم‌های تخصصی کسب‌وکارتان تنها نباشید.",
+  "ctaText": "چه بخواهید سیستم‌سازی را شروع کنید، چه برای انتخاب نرم‌افزار، طراحی سایت یا یافتن ریشه یک مشکل به کمک نیاز داشته باشید، درباره همان مسئله صحبت کنیم.",
+  "fitText": "برای شروع، شناخت کامل مسئله یا تصمیم درباره ابزار لازم نیست. حتی یک سؤال مشخص، بررسی یک پیشنهاد پیمانکار یا انتخاب یک نرم‌افزار می‌تواند موضوع همکاری باشد. محدوده، هزینه و خروجی پس از بررسی و توافق مشخص می‌شود.",
+  "aboutTitle": "از تجربه اجرایی تا مشاوره کسب‌وکار",
+  "aboutIntro": "من بهزاد عرفانیان هستم؛ مدیر و مهندسی که مسائل کسب‌وکار را در عمل، از سطح کارشناسی و طراحی محصول تا مدیریت تیم، فناوری و عملیات تجربه کرده‌ام. تمرکز مشاوره‌ای من کمک به کسب‌وکارهای کوچک و متوسط برای حل مسئله و شروع سیستم‌سازی است.",
+  "principles": [
+    [
+      "مسئله پیش از ابزار",
+      "راهکار باید از نیاز واقعی، اندازه و منابع سازمان شروع شود؛ نه از فروش یک ابزار یا فناوری."
+    ],
+    [
+      "اجرا در کنار کارفرما",
+      "بنا بر نیاز، در طراحی راهکار، انتخاب پیمانکار، نظارت و آموزش همراه می‌شوم؛ لازم نیست خودم مجری باشم."
+    ],
+    [
+      "تصمیم مستند و بهبود",
+      "داده، معیار پذیرش، انتقال دانش و بازبینی نتایج را در محدوده همکاری در نظر می‌گیرم."
+    ]
+  ],
+  "consultingTitle": "یک مسئله یا تصمیم پیش رو دارید؟",
+  "consultingIntro": "حتی اگر نمی‌دانید ریشه مشکل کجاست یا صرفاً می‌خواهید یک پیمانکار برای طراحی سایت، خرید نرم‌افزار یا بازاریابی انتخاب کنید، می‌توانیم از همان موضوع شروع کنیم. لازم نیست مدیر فناوری یا تیم تخصصی تمام‌وقت داشته باشید.",
+  "before": [
+    "نام و حوزه فعالیت کسب‌وکار و در صورت تمایل اندازه مجموعه",
+    "مسئله، تصمیم یا پروژه‌ای که در پیش دارید",
+    "وضعیت فعلی و اقدام‌ها یا پیشنهادهای موجود",
+    "نتیجه مورد انتظار و محدودیت بودجه یا زمان، در صورت مشخص بودن"
+  ],
+  "afterText": "ابتدا مسئله و تناسب آن با حوزه تجربه من را بررسی می‌کنیم. سپس درباره نوع همراهی، اطلاعات لازم، خروجی، زمان و هزینه توافق می‌کنیم. ممکن است یک مشاوره موردی کافی باشد یا به طراحی فرایند، انتخاب راهکار، نظارت بر پیمانکار یا همراهی مستمر نیاز باشد. تصمیم نهایی و تعهدات پس از توافق شما مشخص می‌شوند.",
+  "footerLine": "مشاوره مبتنی بر تجربه اجرایی؛ مدیریت، داده و فناوری در خدمت کسب‌وکار."
+});
+Object.assign(ui.en, {
+  "role": "Management, Business Systems & Technology Advisory",
+  "eyebrow": "CONSULTING GROUNDED IN PRACTICAL EXPERIENCE",
+  "intro": "I help small and medium-sized businesses understand their challenges, organize processes, choose suitable solutions and suppliers, and move toward practical implementation.",
+  "heroNote": "Hands-on experience from engineering and specialist roles to project and operations leadership",
+  "practice": "From delivery experience to advisory",
+  "practiceTitle": "Executive experience, on your side.",
+  "practiceText": "I have worked across real business functions, from product design and engineering to team leadership, software, data, marketing and operations. Today I bring that experience to owners who want more structured operations, less dependence on individuals or experienced support with a specialist decision. You do not need to know the solution before we start.",
+  "domains": [
+    "Understand the problem",
+    "Build business systems",
+    "Choose solutions & suppliers",
+    "Improve performance"
+  ],
+  "serviceIntro": "Where does your business need support?",
+  "serviceText": "From a specific decision or challenge to getting started with business systems, shaped around your size, resources and stage of growth. You do not need a large project to get started.",
+  "servicePageTitle": "From business challenges to practical solutions",
+  "servicePageText": "For owners and managers of small and medium-sized businesses: identify the root of a problem, design processes, select suppliers or software, improve marketing and operations. Support can be limited to one decision or extend across a project.",
+  "methodTitle": "From understanding to practical delivery and improvement",
+  "steps": [
+    [
+      "Understand",
+      "Review the actual business situation, people, goals and constraints."
+    ],
+    [
+      "Diagnose",
+      "Clarify the problem, possible root causes and priorities for action."
+    ],
+    [
+      "Design",
+      "Select and design a solution suited to the organization's size, budget and capacity."
+    ],
+    [
+      "Support delivery",
+      "Within the agreed scope, contribute to implementation or oversee the delivery team on the client's side."
+    ],
+    [
+      "Enable",
+      "Where needed, help staff use and maintain the solution independently."
+    ],
+    [
+      "Improve",
+      "Review deliverables and measurable results, then identify refinements."
+    ]
+  ],
+  "ctaTitle": "Experienced support for your business decisions.",
+  "ctaText": "Whether you want to start systemizing your business, select software, commission a website or understand the root of a problem, let's start with that challenge.",
+  "fitText": "You do not need to know the full problem or choose a tool in advance. A specific question, supplier proposal or software decision can be enough. Scope, fees and deliverables are agreed after reviewing your needs.",
+  "aboutTitle": "From hands-on delivery to business advisory",
+  "aboutIntro": "I’m Behzad Erfanian, an engineer and manager who has experienced business challenges in practice, from specialist and product design roles to team, technology and operations leadership. My advisory focus is helping small and medium-sized businesses solve problems and begin building business systems.",
+  "principles": [
+    [
+      "Problem before tools",
+      "Solutions should start with the organization's real needs, size and resources, not with selling a particular tool."
+    ],
+    [
+      "On the client's side",
+      "Depending on the need, I can support solution design, supplier selection, oversight and training without having to be the delivery contractor."
+    ],
+    [
+      "Evidence and improvement",
+      "Within the agreed scope, I consider data, acceptance criteria, knowledge transfer and review of outcomes."
+    ]
+  ],
+  "consultingTitle": "A business challenge or decision ahead?",
+  "consultingIntro": "Even if you do not know the root cause yet, or simply need to choose a website developer, software provider or marketing partner, we can begin there. You do not need a full-time technology manager or specialist team.",
+  "before": [
+    "Your business name, activity and, if you wish, organization size",
+    "The problem, decision or project ahead",
+    "Current situation and any previous actions or proposals",
+    "Expected outcome and any known budget or time constraints"
+  ],
+  "afterText": "We first review the issue and how it fits my experience. Then we agree on the type of support, information needed, deliverables, timing and fees. A focused consultation may be enough, or the work may involve process design, solution selection, contractor oversight or ongoing advisory. Final decisions and commitments are agreed with you.",
+  "footerLine": "Practical experience behind business advisory — management, data and technology."
+});
+ui.fa.aboutBody.push(...["در حدود ۱۲ تا ۱۳ سال همکاری با پیمانکاران، تأمین‌کنندگان و متخصصان بیرونی در توزین صدر، تجربه خرید و تأمین، طراحی، فناوری، بازاریابی و جذب نیرو را از سمت کارفرما به دست آورده‌ام. می‌توانم در انتخاب راهکار، بررسی پیشنهادها، مذاکره و نظارت بر اجرا همراه مدیر باشم؛ حتی اگر اجرای پروژه را تیم دیگری بر عهده داشته باشد.","برای کسب‌وکارهای کوچک، راهکار همیشه خرید نرم‌افزار یا اجرای یک پروژه بزرگ نیست. گاهی روشن کردن یک مسئولیت، اصلاح یک فرایند یا ارزیابی یک پیشنهاد کافی است. هدف من کمک به تصمیم و اجرای متناسب با منابع و شرایط واقعی کسب‌وکار است."]);
+ui.en.aboutBody.push(...["Over roughly 12 to 13 years of working with contractors, suppliers and external specialists at Tozin Sadr, I have gained client-side experience across procurement, design, technology, marketing and recruitment. I can help owners assess solutions and proposals, negotiate and oversee delivery even when another team carries out the work.","For a small business, the answer is not always buying software or commissioning a large project. Clarifying a responsibility, improving a process or reviewing a proposal may be enough. My aim is to support decisions and delivery that fit the business's actual resources and circumstances."]);
+
 export const services = [
+  {"slug":"client-side-advisory","tag":"CLIENT-SIDE ADVISORY","fa":{"title":"انتخاب پیمانکار و نمایندگی تخصصی کارفرما","summary":"برای طراحی سایت، انتخاب نرم‌افزار یا خدمات تخصصی، در سمت شما می‌مانم؛ از نیازسنجی و مذاکره تا نظارت بر اجرا و تحویل.","problems":["می‌دانید به وب‌سایت، نرم‌افزار، CRM یا خدمات بازاریابی نیاز دارید، اما نمی‌دانید با چه تیمی قرارداد ببندید.","پیشنهادهای پیمانکاران متفاوت‌اند و مقایسه کیفیت، محدوده و هزینه برایتان دشوار است.","برای مذاکره، ارزیابی خروجی یا پیگیری پروژه به یک همراه تخصصی در سمت کارفرما نیاز دارید."],"approach":"ابتدا نیاز و بودجه را روشن می‌کنیم. در محدوده تخصص و اختیار توافق‌شده، تیم‌های مناسب را شناسایی یا معرفی می‌کنم، پیشنهادها را بررسی می‌کنم و از سمت کارفرما در مذاکره و نظارت بر پیشرفت، کیفیت و تحویل مشارکت می‌کنم. لزوماً مجری پروژه نیستم؛ تصمیم نهایی و امضای قرارداد با شماست.","outputs":["شرح نیازمندی و محدوده کار متناسب با پروژه","ارزیابی و مقایسه فنی، مالی و اجرایی پیشنهادها و معیارهای انتخاب","همراهی در مذاکره و بررسی اجرایی محدوده و معیار پذیرش","گزارش پیشرفت، بررسی خروجی و چک‌لیست تحویل در صورت توافق"]},"en":{"title":"Supplier selection & client-side project advisory","summary":"For a website, software or specialist service, I work on your side, from requirements and negotiation to delivery oversight and handover.","problems":["You know you need a website, software, CRM or marketing support but are unsure which team to contract.","Supplier proposals differ and comparing quality, scope and costs is difficult.","You need experienced client-side support with negotiations, deliverable reviews or project follow-up."],"approach":"We clarify requirements and budget first. Within my expertise and agreed authority, I can identify or introduce suitable teams, review proposals, and support negotiations and oversight of progress, quality and handover on your side. I do not have to be the delivery contractor; final decisions and contract signing remain with you.","outputs":["Requirements brief and scope suited to the project","Technical, commercial and delivery proposal comparison and selection criteria","Negotiation support and operational review of scope and acceptance criteria","Progress reporting, deliverable review and handover checklist if agreed"]}},
   { slug: 'operations', tag: 'OPERATIONS', fa: {title:'مدیریت و بهبود عملیات', summary:'شفافیت در فرایندها، برنامه‌ریزی و پیگیری عملکرد تولید و عملیات.', problems:['اولویت‌های عملیاتی روشن نیست یا پیگیری نمی‌شود.', 'بین برنامه‌ریزی، ظرفیت و اجرای روزانه فاصله وجود دارد.', 'گلوگاه‌ها و اتلاف‌های فرایند نیاز به بررسی دارند.'], approach:'وضعیت موجود و جریان کار را بررسی می‌کنیم، نقاط بحرانی را مشخص می‌کنیم و اقدامات بهبود را با مسئول و شاخص پیگیری تعریف می‌کنیم.', outputs:['نقشهٔ فرایند و فهرست مسائل اولویت‌دار', 'چارچوب پیگیری عملکرد و اقدامات اصلاحی', 'پیشنهاد استانداردسازی روش‌های کاری']}, en:{title:'Operations & process improvement', summary:'Clearer processes, planning and performance follow-up across production and operations.', problems:['Operational priorities are unclear or hard to follow through.', 'Planning, capacity and daily execution are disconnected.', 'Bottlenecks and process waste need closer examination.'], approach:'Review the current flow of work, identify critical constraints and define improvements with owners and measures for follow-up.', outputs:['Process map and prioritized issues', 'Performance follow-up and action framework', 'Recommendations for standard working practices']}},
   { slug: 'data-bi', tag: 'DATA & BI', fa:{title:'تحلیل داده و هوش تجاری', summary:'تبدیل داده‌های پراکنده به شاخص‌ها و گزارش‌های قابل استفاده برای مدیریت.', problems:['گزارش‌ها زیادند، اما تصمیم بعدی روشن نیست.', 'تعریف شاخص‌ها بین تیم‌ها متفاوت است.', 'داده‌ها پراکنده‌اند یا کیفیت آن‌ها مشخص نیست.'], approach:'از تصمیم‌های مهم شروع می‌کنیم، شاخص و منبع داده را تعریف می‌کنیم و ساختار گزارش یا داشبورد را متناسب با استفادهٔ واقعی طراحی می‌کنیم.', outputs:['چارچوب KPI و تعریف شاخص‌ها', 'ارزیابی منابع و کیفیت داده', 'طرح داشبورد و گزارش مدیریتی']}, en:{title:'Data analytics & business intelligence', summary:'Turn fragmented data into metrics and reporting that managers can use.', problems:['There are many reports but the next action is unclear.', 'Teams use different definitions of the same metric.', 'Data is fragmented or its quality is uncertain.'], approach:'Start with the decisions that matter, define metrics and sources, then design reporting or dashboards around actual use.', outputs:['KPI framework and metric definitions', 'Data source and quality assessment', 'Dashboard and management reporting design']}},
-  { slug: 'software-integration', tag: 'SOFTWARE', fa:{title:'نرم‌افزار و یکپارچه‌سازی', summary:'پیوند نرم‌افزار، داده و تجهیزات در محیط‌های صنعتی و فروشگاهی.', problems:['سیستم‌ها اطلاعات را دوباره و جداگانه ثبت می‌کنند.', 'ارتباط نرم‌افزار و تجهیزات به راهکار قابل اتکا نیاز دارد.', 'مستندات و مرز مسئولیت سیستم‌ها روشن نیست.'], approach:'نیاز عملیاتی، جریان داده و مرز مسئولیت سیستم‌ها را مشخص می‌کنیم؛ سپس قرارداد ارتباط، مسیر خطا و روش آزمون را طراحی می‌کنیم.', outputs:['تحلیل نیاز و طرح معماری ارتباط', 'قرارداد داده و مستندات یکپارچه‌سازی', 'برنامهٔ آزمون و راهنمای بهره‌برداری']}, en:{title:'Software & systems integration', summary:'Connect software, data and devices in industrial and retail environments.', problems:['Systems repeatedly capture the same information.', 'Software/device communication needs a reliable approach.', 'Documentation and system ownership boundaries are unclear.'], approach:'Clarify the operating need, data flow and system responsibilities, then define integration contracts, failure handling and validation.', outputs:['Requirements and integration architecture', 'Data contracts and developer documentation', 'Test plan and operating guidance']}},
+  {"slug":"software-integration","tag":"SOFTWARE","fa":{"title":"راهکارهای نرم‌افزاری و یکپارچه‌سازی","summary":"از انتخاب نرم‌افزار آماده تا سفارشی‌سازی، توسعه اختصاصی و اتصال سیستم‌ها؛ متناسب با نیاز.","problems":["نمی‌دانید نرم‌افزار آماده مناسب است یا توسعه اختصاصی لازم دارید.","داده‌ها بین نرم‌افزارها دوباره ثبت می‌شوند یا سیستم‌ها با هم ارتباط ندارند.","نیازمندی، محدوده و معیار تحویل نرم‌افزار روشن نیست."],"approach":"ابتدا مسئله و گزینه‌های آماده را بررسی می‌کنیم. در صورت نیاز، محدوده سفارشی‌سازی، توسعه یا یکپارچه‌سازی و معیارهای پذیرش را طراحی می‌کنیم؛ اجرا یا نظارت بر اجرا مطابق توافق و تخصص انجام می‌شود.","outputs":["تحلیل نیاز و مقایسه گزینه‌های آماده و اختصاصی","طرح جریان داده، محدوده توسعه یا یکپارچه‌سازی","معیار پذیرش، برنامه آزمون و راهنمای بهره‌برداری"]},"en":{"title":"Software solutions & systems integration","summary":"From selecting existing software to customization, bespoke development and integration, according to need.","problems":["You are unsure whether an existing application or custom development is appropriate.","Data is captured repeatedly or systems do not communicate.","Software requirements, scope and acceptance criteria are unclear."],"approach":"Assess the problem and existing options first. Where needed, define customization, development or integration scope and acceptance criteria. Delivery or oversight is agreed according to expertise and capacity.","outputs":["Needs analysis and comparison of existing and custom options","Data flow and development or integration scope","Acceptance criteria, test plan and operating guidance"]}},
   { slug: 'ai-automation', tag: 'AI & AUTOMATION', fa:{title:'هوش مصنوعی و اتوماسیون', summary:'انتخاب کاربردهای عملی AI و خودکارسازی متناسب با فرایند کسب‌وکار.', problems:['ایده‌های AI زیادند، اما اولویت اقتصادی روشن نیست.', 'کارهای تکراری زمان تیم را مصرف می‌کنند.', 'نیاز به بررسی امکان اجرا پیش از سرمایه‌گذاری وجود دارد.'], approach:'فرایند و نیاز را بررسی می‌کنیم، کاربردها را از نظر ارزش و امکان اجرا اولویت‌بندی می‌کنیم و برای گزینهٔ منتخب مسیر ارزیابی یا نمونهٔ اولیه تعریف می‌کنیم.', outputs:['فهرست کاربردها و اولویت‌بندی', 'طرح ارزیابی یا نمونهٔ اولیه', 'معیار سنجش کیفیت و الزامات نظارت انسانی']}, en:{title:'AI & workflow automation', summary:'Identify practical AI applications and automation that fit the business process.', problems:['AI ideas are plentiful but their business priority is unclear.', 'Repetitive work consumes team capacity.', 'Feasibility needs to be examined before a larger investment.'], approach:'Review the process and need, prioritize applications by value and feasibility, and define an evaluation or prototype for the selected option.', outputs:['Prioritized application opportunities', 'Evaluation or prototype plan', 'Quality criteria and human oversight requirements']}},
-  { slug: 'digital-transformation', tag: 'TRANSFORMATION', fa:{title:'تحول دیجیتال و سیستم‌سازی', summary:'نقشهٔ راهی که نیاز کسب‌وکار را به فرایند، فناوری و اجرا وصل کند.', problems:['ابزارهای مختلف بدون یک مسیر مشترک انتخاب شده‌اند.', 'فرایندها به افراد وابسته‌اند و استاندارد کافی ندارند.', 'پروژه‌های فناوری به اولویت‌های کسب‌وکار متصل نیستند.'], approach:'وضعیت فرایندها و سیستم‌ها را مرور می‌کنیم، فاصله با نیازهای کسب‌وکار را مشخص می‌کنیم و نقشهٔ راه مرحله‌ای با توجه به ظرفیت اجرا می‌سازیم.', outputs:['ارزیابی وضعیت موجود', 'نقشهٔ راه و ترتیب اجرای اقدامات', 'پیشنهاد فرایندها، مسئولیت‌ها و مستندات']}, en:{title:'Digital transformation & business systems', summary:'A roadmap connecting business needs to processes, technology and execution.', problems:['Tools have been chosen without a common direction.', 'Processes depend on individuals and lack standards.', 'Technology initiatives are disconnected from business priorities.'], approach:'Review processes and systems, identify gaps against business needs, and shape a staged roadmap around delivery capacity.', outputs:['Current-state assessment', 'Roadmap and implementation priorities', 'Process, ownership and documentation recommendations']}},
+  {"slug":"digital-transformation","tag":"TRANSFORMATION","fa":{"title":"عارضه‌یابی و سیستم‌سازی سازمانی","summary":"شناخت ریشه مشکلات و طراحی فرایند، ساختار و مسئولیت‌ها برای شروع سیستم‌سازی.","problems":["کارها به حضور مدیر یا چند نفر وابسته است.","مسئولیت‌ها و روش انجام کار روشن نیست.","می‌دانید مشکلی وجود دارد اما ریشه یا اولویت آن را نمی‌دانید."],"approach":"از شناخت وضع موجود، گفتگو با افراد و بررسی فرایندها شروع می‌کنیم؛ گلوگاه‌ها و اولویت‌ها را مشخص می‌کنیم و متناسب با اندازه و ظرفیت سازمان، ساختار، مسئولیت، گردش کار و مسیر استقرار و آموزش را پیشنهاد می‌دهیم.","outputs":["ارزیابی وضع موجود و فهرست مسائل اولویت‌دار","نقشه فرایندها، نقش‌ها و مسئولیت‌ها","نقشه راه مرحله‌ای سیستم‌سازی، شاخص‌ها و آموزش"]},"en":{"title":"Business diagnosis & process design","summary":"Identify root problems and design processes, structure and responsibilities to begin building business systems.","problems":["Work depends on the owner or a few individuals.","Responsibilities and working methods are unclear.","You know there is a problem but not its root cause or priority."],"approach":"Start with the current situation, conversations with people and process review. Identify bottlenecks and priorities, then propose structure, responsibilities, workflows, rollout and training suited to the organization's size and capacity.","outputs":["Current-state assessment and prioritized issues","Process maps, roles and responsibilities","Staged business systems roadmap, metrics and training"]}},
   { slug: 'training', tag: 'TRAINING', fa:{title:'آموزش و توانمندسازی تیم', summary:'یادگیری کاربردی در داده، ابزارهای مدیریتی و استفادهٔ مسئولانه از AI.', problems:['تیم برای استفاده از گزارش‌ها یا ابزارها نیاز به آموزش دارد.', 'زبان مشترک میان تیم فنی و مدیریت شکل نگرفته است.', 'انتقال دانش باید با مسئله‌های واقعی سازمان همراه شود.'], approach:'نیاز و سطح فعلی مخاطبان را مشخص می‌کنیم و محتوای آموزشی و تمرین‌ها را متناسب با مسئله و ابزارهای مورد استفاده طراحی می‌کنیم.', outputs:['طرح آموزشی متناسب با مخاطب', 'کارگاه و تمرین‌های کاربردی', 'راهنما و پیشنهاد مسیر ادامهٔ یادگیری']}, en:{title:'Team training & enablement', summary:'Practical learning in data, management tools and responsible AI use.', problems:['The team needs support to use reporting or new tools.', 'Technical and management teams lack a shared language.', 'Knowledge transfer needs to connect with real work.'], approach:'Clarify learning needs and participants’ starting point, then tailor content and exercises to the organization’s questions and tools.', outputs:['Audience-specific learning plan', 'Practical workshops and exercises', 'Guidance for continued learning']}},
 ];
 
 services.push(
   {slug:'product-electronics',tag:'PRODUCT & ELECTRONICS',fa:{title:'توسعهٔ محصول و سیستم‌های الکترونیکی',summary:'بررسی مسیر توسعهٔ محصول در پیوند نیاز کاربر، الکترونیک، فریمور و نرم‌افزار.',problems:['محصول به هماهنگی سخت‌افزار، برنامهٔ دستگاه و نرم‌افزار نیاز دارد.','میان ایدهٔ محصول و شرایط تولید و پشتیبانی فاصله وجود دارد.','تیم برای تعریف محدوده و اولویت‌های تحقیق و توسعه به همراهی نیاز دارد.'],approach:'کاربرد محصول، الزامات و محدودیت‌ها را روشن می‌کنیم و مسیر طراحی، نمونه‌سازی و ارزیابی را متناسب با دامنهٔ همکاری تعریف می‌کنیم.',outputs:['تعریف نیاز و محدودهٔ فنی محصول','برنامهٔ طراحی و توسعهٔ برد، فریمور یا نرم‌افزار مرتبط','معیارهای ارزیابی، مستندات و انتقال دانش']},en:{title:'Product & electronic systems development',summary:'Connect user needs, electronics, firmware and software in the product development process.',problems:['Hardware, firmware and application software need a coordinated approach.','The product idea needs to fit production and support conditions.','The team needs help clarifying R&D scope and priorities.'],approach:'Clarify use cases, requirements and constraints, then define design, prototyping and evaluation work within an agreed scope.',outputs:['Product requirements and technical scope','An electronics, firmware or related software development plan','Evaluation criteria, documentation and knowledge transfer']}},
-  {slug:'data-driven-marketing',tag:'MARKETING & GROWTH',fa:{title:'بازاریابی داده‌محور و تحلیل رشد',summary:'پیوند وب‌سایت، کمپین، شناخت مشتری و شاخص‌های عملکرد بازاریابی.',problems:['کانال‌های بازاریابی بدون تصویر مشترک از عملکرد پیش می‌روند.','دادهٔ وب‌سایت و کمپین به تصمیم مشخص تبدیل نمی‌شود.','برای شناخت مشتری، SEO یا ارزیابی تبلیغات به مسیر روشن نیاز است.'],approach:'هدف کسب‌وکار و وضعیت کانال‌ها را بررسی می‌کنیم، شاخص‌ها را تعریف می‌کنیم و اقدامات وب‌سایت، محتوا و کمپین را با امکان سنجش نتیجه اولویت‌بندی می‌کنیم.',outputs:['ارزیابی کانال‌ها و چارچوب سنجش عملکرد','پیشنهاد استراتژی وب‌سایت، SEO و کمپین','طرح گزارش و مسیر بهبود مبتنی بر داده']},en:{title:'Data-driven marketing & growth analysis',summary:'Connect websites, campaigns, customer insight and marketing performance measures.',problems:['Marketing channels lack a shared performance picture.','Website and campaign data is not tied to clear decisions.','Customer insight, SEO or advertising needs a structured approach.'],approach:'Review business objectives and channels, define useful metrics, and prioritize website, content and campaign work with a way to evaluate the results.',outputs:['Channel review and measurement framework','Website, SEO and campaign recommendations','Reporting and a data-informed improvement plan']}}
+  {"slug":"data-driven-marketing","tag":"MARKETING & GROWTH","fa":{"title":"سیستم‌سازی فروش، بازاریابی و CRM","summary":"از جذب و ثبت لید تا پیگیری فروش، مدیریت کمپین و ارزیابی عملکرد بازاریابی.","problems":["مشتریان از چند کانال وارد می‌شوند اما پیگیری منظم نیست.","CRM دارید یا قصد خرید دارید ولی فرایند فروش روشن نیست.","هزینه کمپین، سهم کانال‌ها و عملکرد فروش به‌درستی قابل پیگیری نیست."],"approach":"مسیر مشتری و کانال‌های جذب را بررسی می‌کنیم، فرایند ثبت، ارجاع و پیگیری لید و فروش را تعریف می‌کنیم و متناسب با نیاز، برای انتخاب یا استقرار CRM و سنجش عملکرد برنامه می‌ریزیم. وب‌سایت، SEO و کمپین در همین مسیر ارزیابی می‌شوند.","outputs":["نقشه مسیر مشتری و گردش کار فروش و بازاریابی","نیازمندی‌ها و برنامه انتخاب یا استقرار CRM","چارچوب سنجش کانال‌ها، کمپین و عملکرد فروش"]},"en":{"title":"Sales, marketing systems & CRM","summary":"Connect lead capture, sales follow-up, campaign management and marketing performance.","problems":["Customers arrive through several channels but follow-up is inconsistent.","You have or plan to buy CRM but sales processes are unclear.","Campaign spending, channel contributions and sales performance are hard to track."],"approach":"Review the customer journey and acquisition channels, define lead capture, assignment and sales follow-up, and plan CRM selection or rollout and performance measurement according to need. Website, SEO and campaigns are assessed within that journey.","outputs":["Customer journey and sales and marketing workflow","CRM requirements and selection or rollout plan","Channel, campaign and sales measurement framework"]}}
 );
+
+
+export const primaryServiceSlugs = ['digital-transformation','client-side-advisory','data-driven-marketing','software-integration','data-bi','operations'];
+export const advisoryDetail = {
+  "fa": {
+    "heading": "مثال: کسب‌وکار شما به وب‌سایت نیاز دارد",
+    "example": "به جای اینکه بدون شناخت نیاز با اولین تیم طراحی سایت قرارداد ببندید، می‌توانیم هدف سایت، امکانات ضروری، بودجه و معیار تحویل را روشن کنیم. سپس تیم‌های مناسب را بررسی کنیم، در مذاکره و تعیین محدوده همکاری همراه شما باشم و پس از انتخاب تیم، بر پیشرفت و تحویل فنی نظارت کنم. قرارداد و اجرای سایت می‌تواند مستقیماً با همان تیم باشد.",
+    "experience": "پشتوانه این خدمت حدود ۱۲ تا ۱۳ سال تجربه همکاری با پیمانکاران و تأمین‌کنندگان در توزین صدر، در زمینه خرید و تأمین، طراحی، فناوری، بازاریابی و جذب متخصص است.",
+    "independence": "معیار ارزیابی منافع کارفرماست. هر ارتباط یا منفعت مالی احتمالی با پیمانکار باید شفاف باشد. بررسی حقوقی تخصصی قرارداد در صورت نیاز با متخصص حقوقی انجام می‌شود.",
+    "applications": "این همراهی برای انتخاب CRM و نرم‌افزار مالی، توسعه نرم‌افزار، آژانس بازاریابی، اتوماسیون، داشبورد، خرید تخصصی و ارزیابی نیروهای متخصص نیز در محدوده تجربه قابل بررسی است."
+  },
+  "en": {
+    "heading": "Example: your business needs a website",
+    "example": "Rather than signing with the first website team before clarifying the need, we can define the website's purpose, essential features, budget and acceptance criteria. I can help assess suitable teams, support negotiation and scope definition, and oversee progress and technical handover once a team is selected. The website contract and implementation can be directly with that team.",
+    "experience": "This service draws on roughly 12 to 13 years of working with contractors and suppliers at Tozin Sadr, across procurement, design, technology, marketing and specialist recruitment.",
+    "independence": "Evaluation is guided by the client's interests. Any relationship or financial interest involving a supplier should be disclosed. Specialist legal review of contracts is handled by a legal professional where needed.",
+    "applications": "Similar support can be considered, within my experience, for CRM and accounting software selection, software development, marketing agencies, automation, dashboards, specialist purchasing and technical recruitment assessments."
+  }
+};
+export const engagementModes = {
+  "fa": [
+    [
+      "مشاوره موردی",
+      "بررسی یک تصمیم، پیشنهاد پیمانکار یا مسئله مشخص."
+    ],
+    [
+      "طراحی و راهبری پروژه",
+      "عارضه‌یابی، طراحی فرایند یا راهکار، انتخاب تیم و نظارت در محدوده توافق."
+    ],
+    [
+      "همراهی مستمر مدیر",
+      "همراهی دوره‌ای برای تصمیم‌ها و اولویت‌های اجرایی، متناسب با نیاز و توافق."
+    ]
+  ],
+  "en": [
+    [
+      "Focused consultation",
+      "Review one specific decision, supplier proposal or challenge."
+    ],
+    [
+      "Project design & oversight",
+      "Diagnosis, process or solution design, team selection and oversight within an agreed scope."
+    ],
+    [
+      "Ongoing advisory",
+      "Periodic support for management decisions and delivery priorities, tailored to agreed needs."
+    ]
+  ]
+};
 
 export const articleInfo = [
   {slug:'kpi-before-dashboard', category:{fa:'داده و تصمیم',en:'DATA & DECISIONS'}, fa:{title:'پیش از ساخت داشبورد، تصمیم را مشخص کنید',summary:'چهار پرسش برای اینکه گزارش مدیریتی به یک ابزار تصمیم‌گیری تبدیل شود.'},en:{title:'Define the decision before building the dashboard',summary:'Four questions that connect management reporting to a useful decision.'}},

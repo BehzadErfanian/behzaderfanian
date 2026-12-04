@@ -10,8 +10,9 @@
 - Check: `npm run check` and `npm run verify`
 - Publish preparation: `npm run release`; commit generated root output together with its source.
 - Hosting and rollback instructions: [DEPLOYMENT.md](DEPLOYMENT.md)
+- Content strategy and implementation roadmap: [ROADMAP.md](ROADMAP.md)
 
-The site includes 22 projects and areas of practical experience across product design, electronics, firmware, software, business systems, engineering labs, data, marketing and training. Seven professional roles, five education entries and 20 courses/certificates are presented from the owner's LinkedIn profile, alongside eight consulting services, bilingual guides and a printable profile. No server, database or contact form is required. The existing custom domain and root-branch Pages publishing method are preserved.
+The site includes 22 projects and areas of practical experience across product design, electronics, firmware, software, business systems, engineering labs, data, marketing and training. Seven professional roles, five education entries and 20 courses/certificates are presented from the owner's LinkedIn profile, alongside nine consulting services, bilingual guides and a printable profile. No server, database or contact form is required. The existing custom domain and root-branch Pages publishing method are preserved.
 
 I work at the intersection of **management, data, software, hardware, and real-world operations**.
 

@@ -26,7 +26,7 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
  if(canonical){const expected='https://behzaderfanian.ir'+(english?'/en/':'/');assert.ok(canonical.startsWith(expected));const alternate=html.match(new RegExp(`hreflang="${english?'fa':'en'}" href="([^"]+)"`))?.[1];assert.ok(alternate);const counterpart=resolve(root,new URL(alternate).pathname.replace(/^\//,''),'index.html');await stat(counterpart);}
 }
-assert.equal(pages,87,'86 bilingual pages plus 404');
+assert.equal(pages,99,'98 bilingual pages plus 404');
 assert.equal((await readFile(resolve(root,'CNAME'),'utf8')).trim(),'behzaderfanian.ir');
 await stat(resolve(root,'.nojekyll'));
 await stat(resolve(root,'sitemap-index.xml'));
@@ -50,7 +50,26 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(learning,/350|۳۵۰/);
  assert.match(learning,/300|۳۰۰/);
  const catalog=await readFile(resolve(root,languageRoot,'projects/index.html'),'utf8');
- assert.equal((catalog.match(/class="portfolio-card"/g)||[]).length,22,'Complete project catalog');
+ assert.equal((catalog.match(/class="portfolio-card"/g)||[]).length,2,'Two featured case studies');
+ assert.equal((homePage.match(/class="portfolio-card"/g)||[]).length,2,'Two featured cases on home');
+ assert.equal((catalog.match(/data-experience-area=/g)||[]).length,6,'Six experience areas');
+ assert.equal((homePage.match(/data-experience-area=/g)||[]).length,6,'Six experience areas on home');
+ const expectedProjects=["scale-product-design","electronics-firmware","sadr-scales","sadr-pos-scale-sdk","sadr-pos-scale","sadr-scales-integration","sadr-costing","sadr-production","sadr-retail-platform","sadr-scale-simulator","sadr-pos-integration-lab","sadr-scale-file-lab","pos-protocol-lab","sadr-license-manager","sadr-scale-manager","sadr-rfid-checkout","navexa","navakhodro-crm","navakhodro-marketing","pikapak-analytics","business-analytics-okr","technical-training"];
+ const seen=[];
+ for(const id of ["business-systems","product-engineering","software-technology","operations","data-marketing","training-enablement"]){
+  const route='projects/areas/'+id+'/';
+  const areaPage=await readFile(resolve(root,languageRoot,route,'index.html'),'utf8');
+  assert.ok(catalog.includes('/'+languageRoot+route),'Area linked from catalog '+id);
+  assert.ok(homePage.includes('/'+languageRoot+route),'Area linked from home '+id);
+  assert.match(areaPage,/https:\/\/wa\.me\//,'Area consulting CTA');
+  for(const match of areaPage.matchAll(/data-area-project="([^"]+)"/g)){
+   const projectSlug=match[1];seen.push(projectSlug);
+   assert.ok(areaPage.includes('/'+languageRoot+'projects/'+projectSlug+'/'),'Original project linked '+projectSlug);
+   const detail=await readFile(resolve(root,languageRoot,'projects/'+projectSlug,'index.html'),'utf8');
+   assert.ok(detail.includes('/'+languageRoot+route),'Original project linked back to area '+projectSlug);
+  }
+ }
+ assert.deepEqual(seen.sort(),expectedProjects.sort(),'All 22 original projects assigned exactly once');
  const experience=await readFile(resolve(root,languageRoot,'experience/index.html'),'utf8');
  assert.equal((experience.match(/class="career-entry"/g)||[]).length,7,'All seven roles must be present');
  const crm=await readFile(resolve(root,languageRoot,'projects/navakhodro-crm/index.html'),'utf8');

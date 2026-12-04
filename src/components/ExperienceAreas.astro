@@ -1,0 +1,15 @@
+---
+import {experienceAreas} from '../data/experience-areas';
+import {path,type Lang} from '../data/site';
+const {lang,compact=false}=Astro.props as {lang:Lang;compact?:boolean};
+const fa=lang==='fa';
+---
+<section class:list={['experience-areas',{'experience-areas-compact':compact}]} aria-labelledby="experience-areas-heading">
+ <h2 id="experience-areas-heading">{fa?'حوزه‌های تجربه حرفه‌ای':'Areas of professional experience'}</h2>
+ {!compact && <p class="source-note">{fa?'تجربیات مرتبط در شش حوزه گردآوری شده‌اند. در هر حوزه می‌توانید نمونه‌ها، نقش، خروجی و جزئیات پروژه‌ها را بررسی کنید.':'Related work is organized into six areas. Explore examples, responsibilities, outputs and project details within each area.'}</p>}
+ <div class="experience-area-grid">
+  {experienceAreas.map(area=><a class="experience-area-card" data-experience-area={area.id} href={path(lang,'projects/areas/'+area.id)}>
+   <span class="card-tag" dir="ltr">{area.mark}</span><h3>{area[lang].title}</h3><p>{area[lang].summary}</p><span class="text-link">{fa?'بررسی تجربه‌ها':'Explore experience'}<span class="link-plus" aria-hidden="true">+</span></span>
+  </a>)}
+ </div>
+</section>

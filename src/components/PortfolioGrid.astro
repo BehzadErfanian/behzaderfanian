@@ -1,17 +1,18 @@
 ---
 import {projects,categories} from '../data/portfolio';
+import {featuredCaseSlugs} from '../data/experience-areas';
 import {path,type Lang} from '../data/site';
 import {careerLabels} from '../data/career';
 const {lang,featured=false} = Astro.props as {lang:Lang;featured?:boolean};
 const t=careerLabels[lang];
-const selection=featured?projects.filter(p=>['scale-product-design','sadr-scales','sadr-costing','navakhodro-crm'].includes(p.slug)):projects;
+const selection=featured?featuredCaseSlugs.flatMap(slug=>projects.filter(p=>p.slug===slug)):projects;
 const Heading=featured?'h3':'h2';
 const marks:Record<string,string>={hardware:'PRODUCT / PCB / FW',software:'SOFTWARE / DEVICES',business:'SYSTEMS / OPERATIONS',labs:'SIMULATE / VALIDATE',data:'DATA / GROWTH',training:'TRAIN / ENABLE'};
 ---
 <div class="portfolio-browser" data-portfolio>
   {!featured && <div class="portfolio-filters" role="group" aria-label={lang==='fa'?'انتخاب حوزهٔ پروژه':'Filter projects by discipline'}><button type="button" class="filter-button" data-filter="all" aria-pressed="true">{t.all} <span>{projects.length.toLocaleString(lang)}</span></button>{categories.map(c=><button type="button" class="filter-button" data-filter={c.id} aria-pressed="false">{c[lang]} <span>{projects.filter(p=>p.category===c.id).length.toLocaleString(lang)}</span></button>)}</div>}
   {!featured && <p class="portfolio-count" role="status" aria-live="polite" data-count-template={lang==='fa'?'نمایش {count} پروژه و حوزهٔ اجرایی':'Showing {count} projects and areas of work'}>{lang==='fa'?`نمایش ${projects.length.toLocaleString('fa')} پروژه و حوزهٔ اجرایی`:`Showing ${projects.length} projects and areas of work`}</p>}
-  <div class="portfolio-grid">{selection.map(p=><article class="portfolio-card" data-category={p.category}><a href={path(lang,'projects/'+p.slug)}><div class:list={['project-cover','cover-'+p.category]} aria-hidden="true"><span class="cover-kicker" dir="ltr">{marks[p.category]}</span><div class="cover-lines"><i></i><i></i><i></i><b dir="ltr">{p.category==='hardware'?'BE.':p.tags[0]}</b></div><span>{categories.find(c=>c.id===p.category)?.[lang]}</span></div><div class="portfolio-card-body"><span class="project-status">{p[lang].status}</span><Heading>{p[lang].title}</Heading><p>{p[lang].summary}</p><span class="text-link">{t.viewProject}<span class="link-plus" aria-hidden="true">+</span></span></div></a></article>)}</div>
+  <div class:list={['portfolio-grid',{'featured-case-grid':featured}]}>{selection.map(p=><article class="portfolio-card" data-category={p.category}><a href={path(lang,'projects/'+p.slug)}><div class:list={['project-cover','cover-'+p.category]} aria-hidden="true"><span class="cover-kicker" dir="ltr">{marks[p.category]}</span><div class="cover-lines"><i></i><i></i><i></i><b dir="ltr">{p.category==='hardware'?'BE.':p.tags[0]}</b></div><span>{categories.find(c=>c.id===p.category)?.[lang]}</span></div><div class="portfolio-card-body"><span class="project-status">{p[lang].status}</span><Heading>{p[lang].title}</Heading><p>{p[lang].summary}</p><span class="text-link">{t.viewProject}<span class="link-plus" aria-hidden="true">+</span></span></div></a></article>)}</div>
 </div>
 <script>
   document.querySelectorAll<HTMLElement>('[data-portfolio]').forEach(browser=>{

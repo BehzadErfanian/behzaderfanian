@@ -1,0 +1,228 @@
+// Public portfolio taxonomy; original project slugs remain stable.
+export const featuredCaseSlugs = ['navakhodro-crm','sadr-scales'];
+export const experienceAreas = [
+  {
+    "id": "business-systems",
+    "mark": "BUSINESS SYSTEMS",
+    "fa": {
+      "title": "مدیریت و سیستم‌سازی سازمانی",
+      "summary": "از شناخت مسئله و طراحی گردش کار تا استقرار CRM، مدیریت پیمانکاران و همراهی مدیران.",
+      "intro": "در نقش‌های مهندسی، فناوری و مدیریت عملیات، و در تجربه مدیریت بازاریابی نواخودرو، با طراحی سیستم‌های متناسب با نیاز واقعی سازمان سروکار داشته‌ام. مسئله فقط انتخاب ابزار نیست؛ نقش‌ها، فرایندها، آموزش و امکان اجرا باید با هم دیده شوند.",
+      "value": "برای کسب‌وکار کوچک، این تجربه در شناخت مشکلات، شفاف کردن مسئولیت‌ها، طراحی فرایند و انتخاب راهکار یا پیمانکار متناسب با منابع سازمان کاربرد دارد."
+    },
+    "en": {
+      "title": "Management & business systems",
+      "summary": "From problem diagnosis and workflow design to CRM implementation, vendor management and owner advisory.",
+      "intro": "Across engineering, technology and operations roles, and in marketing management at Navakhodro, I have worked on business systems shaped around real organizational needs. The task goes beyond selecting tools: responsibilities, processes, training and delivery must fit together.",
+      "value": "For small businesses, this experience supports problem diagnosis, clearer responsibilities, process design and the selection of solutions or contractors appropriate to available resources."
+    },
+    "notes": [
+      {
+        "fa": {
+          "title": "تجربه سمت کارفرما",
+          "text": "حدود ۱۲ تا ۱۳ سال همکاری با پیمانکاران، تأمین‌کنندگان و متخصصان در توزین صدر؛ از خرید و تأمین تا طراحی، فناوری، بازاریابی و جذب نیرو. این تجربه پشتوانه خدمت انتخاب پیمانکار و نمایندگی تخصصی کارفرماست."
+        },
+        "en": {
+          "title": "Client-side experience",
+          "text": "Roughly 12 to 13 years working with contractors, suppliers and specialists at Tozin Sadr, across procurement, design, technology, marketing and recruitment. This experience underpins client-side project advisory and supplier selection."
+        }
+      }
+    ],
+    "groups": [
+      {
+        "fa": "نمونه عملی استقرار سیستم",
+        "en": "Practical system implementation",
+        "slugs": [
+          "navakhodro-crm"
+        ]
+      }
+    ],
+    "services": [
+      "digital-transformation",
+      "client-side-advisory",
+      "data-driven-marketing"
+    ]
+  },
+  {
+    "id": "product-engineering",
+    "mark": "PRODUCT & ENGINEERING",
+    "fa": {
+      "title": "طراحی محصول و مهندسی",
+      "summary": "توسعه محصول صنعتی، طراحی الکترونیک، فریمور و مدیریت پروژه‌های چندرشته‌ای.",
+      "intro": "مسیر تحقیق و توسعه در توزین صدر شامل طراحی و بهبود محصولات ترازو، الکترونیک، نرم‌افزار تعبیه‌شده و ارتباط با سیستم‌های فروشگاهی بوده است. ارزش این تجربه در پیوند نیاز کاربر با طراحی، نمونه‌سازی، تولید و پشتیبانی است.",
+      "value": "این تجربه برای تعریف نیازمندی، مدیریت پروژه فنی، هماهنگی متخصصان، ارزیابی پیشنهادها و تبدیل یک ایده به محصول قابل استفاده مفید است؛ محدود به سفارش طراحی ترازو نیست."
+    },
+    "en": {
+      "title": "Product design & engineering",
+      "summary": "Industrial product development, electronics, firmware and multidisciplinary project delivery.",
+      "intro": "R&D work at Tozin Sadr has involved scale product design and improvement, electronics, embedded software and retail system connectivity. The practical value is connecting user requirements with design, prototyping, production and support.",
+      "value": "This background supports requirements definition, technical project management, specialist coordination, proposal evaluation and turning ideas into usable products; it is not limited to commissioning scale designs."
+    },
+    "notes": [],
+    "groups": [
+      {
+        "fa": "تجربیات طراحی و توسعه",
+        "en": "Design & development experience",
+        "slugs": [
+          "scale-product-design",
+          "electronics-firmware"
+        ]
+      }
+    ],
+    "services": [
+      "product-electronics",
+      "client-side-advisory"
+    ]
+  },
+  {
+    "id": "software-technology",
+    "mark": "SOFTWARE & TECHNOLOGY",
+    "fa": {
+      "title": "نرم‌افزار و سیستم‌های سازمانی",
+      "summary": "نرم‌افزارهای صنعتی و فروشگاهی، SDK، یکپارچه‌سازی و ابزارهای فنی و آزمایش.",
+      "intro": "تجربه توسعه نرم‌افزار در محیط واقعی کسب‌وکار، از ارتباط با دستگاه تا سیستم‌های سازمانی، مستندات توسعه‌دهنده و آزمون قابلیت اطمینان را در بر می‌گیرد. نمونه‌های این حوزه شامل محصولات، ابزارهای داخلی، آزمایشگاه و پروژه‌های در حال توسعه هستند.",
+      "value": "کمک به تشخیص اینکه نرم‌افزار آماده کافی است یا سفارشی‌سازی و توسعه لازم است، تعریف نیازمندی، یکپارچه‌سازی، ارزیابی خروجی پیمانکار و توجه به نگهداری و آزمون."
+    },
+    "en": {
+      "title": "Software & business technology",
+      "summary": "Industrial and retail software, SDKs, integration, engineering and testing tools.",
+      "intro": "Real-world software development spans device connectivity, business applications, developer documentation and reliability testing. Examples include products, internal tools, laboratories and work in development.",
+      "value": "Support for assessing whether existing software is sufficient, defining requirements, deciding on customization or development, integrating systems and reviewing supplier deliverables with maintainability and testing in mind."
+    },
+    "notes": [],
+    "groups": [
+      {
+        "fa": "محصولات نرم‌افزاری و یکپارچه‌سازی",
+        "en": "Software products & integration",
+        "slugs": [
+          "sadr-scales",
+          "sadr-scales-integration",
+          "sadr-pos-scale",
+          "sadr-pos-scale-sdk",
+          "sadr-retail-platform",
+          "sadr-rfid-checkout"
+        ]
+      },
+      {
+        "fa": "ابزارهای فنی و زیرساخت",
+        "en": "Engineering tools & infrastructure",
+        "slugs": [
+          "sadr-scale-manager",
+          "sadr-license-manager",
+          "navexa"
+        ]
+      },
+      {
+        "fa": "شبیه‌سازی و آزمایشگاه‌های مهندسی",
+        "en": "Simulation & engineering laboratories",
+        "slugs": [
+          "sadr-scale-simulator",
+          "sadr-pos-integration-lab",
+          "sadr-scale-file-lab",
+          "pos-protocol-lab"
+        ]
+      }
+    ],
+    "services": [
+      "software-integration",
+      "client-side-advisory",
+      "ai-automation"
+    ]
+  },
+  {
+    "id": "operations",
+    "mark": "OPERATIONS",
+    "fa": {
+      "title": "مدیریت تولید و عملیات",
+      "summary": "مدیریت جریان کار، تولید، انبار، تأمین، کیفیت، هزینه و سیستم‌های پشتیبان عملیات.",
+      "intro": "در مسئولیت‌های اجرایی توزین صدر، مدیریت و هماهنگی واحدهای عملیاتی، برنامه‌ریزی و پیگیری عملکرد در کنار توسعه سیستم‌های پشتیبان کسب‌وکار قرار داشته‌اند. تجربه نرم‌افزارهای تولید و بهای تمام‌شده نیز در همین زمینه معرفی می‌شود.",
+      "value": "برای مدیر یک مجموعه تولیدی، این نگاه می‌تواند به شناخت گلوگاه‌ها، اولویت‌بندی بهبودها، روشن کردن جریان مواد و اطلاعات و تعریف نیازهای گزارش‌گیری و نرم‌افزار کمک کند."
+    },
+    "en": {
+      "title": "Manufacturing & operations",
+      "summary": "Workflow, production, warehousing, procurement, quality, costing and supporting systems.",
+      "intro": "Executive responsibilities at Tozin Sadr have combined coordination of operational functions, planning and performance follow-up with work on business support systems. Production and costing software experience is presented in that context.",
+      "value": "For manufacturing owners, this perspective can support bottleneck diagnosis, improvement priorities, material and information flow, and clearer reporting and software requirements."
+    },
+    "notes": [],
+    "groups": [
+      {
+        "fa": "سیستم‌های پشتیبان عملیات",
+        "en": "Operations support systems",
+        "slugs": [
+          "sadr-costing",
+          "sadr-production"
+        ]
+      }
+    ],
+    "services": [
+      "operations",
+      "digital-transformation",
+      "data-bi"
+    ]
+  },
+  {
+    "id": "data-marketing",
+    "mark": "DATA & GROWTH",
+    "fa": {
+      "title": "داده، بازاریابی و رشد",
+      "summary": "تحلیل رفتار مشتری، مدیریت دیجیتال مارکتینگ، داشبورد و شاخص‌های عملکرد.",
+      "intro": "در نواخودرو، پیکاپک و پروژه‌های مستقل، تجربه مدیریت دیجیتال مارکتینگ، تحلیل مخاطب، تحلیل داده و تعریف شاخص‌های عملکرد را در پیوند با تصمیم‌های کسب‌وکار دنبال کرده‌ام.",
+      "value": "تبدیل داده‌های پراکنده به پرسش، شاخص و اقدام؛ کمک به فهم عملکرد کانال‌های جذب، مشتریان، کمپین‌ها و گزارش‌های مدیریتی."
+    },
+    "en": {
+      "title": "Data, marketing & growth",
+      "summary": "Customer analytics, digital marketing leadership, dashboards and performance metrics.",
+      "intro": "At Navakhodro, PikaPak and in independent engagements, digital marketing management, audience analysis, data analytics and performance measures have been connected to business decisions.",
+      "value": "Turn fragmented data into clear questions, metrics and actions, and help managers understand acquisition channels, customers, campaigns and management reporting."
+    },
+    "notes": [],
+    "groups": [
+      {
+        "fa": "تجربیات بازاریابی و تحلیل",
+        "en": "Marketing & analytical experience",
+        "slugs": [
+          "navakhodro-marketing",
+          "pikapak-analytics",
+          "business-analytics-okr"
+        ]
+      }
+    ],
+    "services": [
+      "data-driven-marketing",
+      "data-bi",
+      "ai-automation"
+    ]
+  },
+  {
+    "id": "training-enablement",
+    "mark": "TRAINING & ENABLEMENT",
+    "fa": {
+      "title": "آموزش و توانمندسازی",
+      "summary": "انتقال دانش فنی، آموزش کاربران و کمک به استفاده مستقل از سیستم‌ها.",
+      "intro": "آموزش نمایندگان و کاربران در کنار توسعه محصول و استقرار سیستم‌های سازمانی، بخشی از تجربه اجرایی من بوده است. در پروژه CRM نواخودرو، آموزش و اصلاح مستمر فرایندها بخشی از مسیر استقرار بود.",
+      "value": "کمک به تیم‌ها برای استفاده از ابزارها، فهم مسئولیت‌ها و نگهداری فرایندها پس از تحویل؛ آموزش متناسب با مسئله واقعی و سطح مخاطبان."
+    },
+    "en": {
+      "title": "Training & team enablement",
+      "summary": "Technical knowledge transfer, user training and independent use of business systems.",
+      "intro": "Training representatives and users alongside product development and business system deployment has been part of my delivery experience. At Navakhodro, training and iterative refinement were integral to CRM rollout.",
+      "value": "Help teams use tools, understand responsibilities and maintain workflows after handover, with learning shaped around real problems and participants' starting points."
+    },
+    "notes": [],
+    "groups": [
+      {
+        "fa": "نمونه‌های انتقال دانش",
+        "en": "Knowledge transfer examples",
+        "slugs": [
+          "technical-training"
+        ]
+      }
+    ],
+    "services": [
+      "training",
+      "digital-transformation"
+    ]
+  }
+];
+export const areaForProject = (slug:string) => experienceAreas.find(area=>area.groups.some(group=>group.slugs.includes(slug)));

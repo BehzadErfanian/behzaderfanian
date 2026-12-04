@@ -1,16 +1,19 @@
 ---
 import {categories,projects,projectSource,type Project} from '../data/portfolio';
+import {areaForProject} from '../data/experience-areas';
 import SadrScalesCase from './SadrScalesCase.astro';
 import NavakhodroCrmCase from './NavakhodroCrmCase.astro';
 import {careerLabels} from '../data/career';
 import {path,whatsapp,type Lang} from '../data/site';
 const {lang,project:p} = Astro.props as {lang:Lang;project:Project};
 const t=careerLabels[lang],c=p[lang];
-const related=projects.filter(other=>other.slug!==p.slug&&other.category===p.category).slice(0,3);
+const area=areaForProject(p.slug);
+const related=projects.filter(other=>other.slug!==p.slug&&(area?area.groups.some(group=>group.slugs.includes(other.slug)):other.category===p.category)).slice(0,3);
 const source=projectSource(p);
 ---
 <div class="page-intro"><span class="eyebrow">{categories.find(cat=>cat.id===p.category)?.[lang]}</span><h1>{c.title}</h1><p class="lead">{c.summary}</p><span class="project-status standalone-status">{c.status}</span><div class="tags" dir="ltr">{p.tags.map(tag=><span>{tag}</span>)}</div></div>
 {p.category==='hardware' && <div class="product-path" aria-label={lang==='fa'?'پیوند مراحل طراحی محصول':'Connected stages of product development'}>{(lang==='fa'?['نیاز و کاربرد','طراحی محصول','برد و فریمور','نرم‌افزار و ارتباط','تولید و پشتیبانی']:['Need & use','Product design','PCB & firmware','Software & connectivity','Production & support']).map(label=><span>{label}</span>)}</div>}
 <div class="project-detail-grid"><div class="prose"><h2>{t.context}</h2><p>{c.context}</p><h2>{t.scope}</h2><ul>{c.scope.map(item=><li>{item}</li>)}</ul><h2>{t.result}</h2><p>{c.result}</p>{p.slug==='sadr-scales' && <SadrScalesCase lang={lang}/>} {p.slug==='navakhodro-crm' && <NavakhodroCrmCase lang={lang}/>} {p.image && <figure class="project-evidence"><img src={p.image} alt={p.imageCaption?.[lang]||c.title} width="358" height="193" loading="lazy"/><figcaption>{p.imageCaption?.[lang]}</figcaption></figure>}</div><aside class="project-role">{p.slug==='scale-product-design' && <img class="project-portrait" src="/assets/engineering-portrait.webp" width="880" height="880" alt={lang==='fa'?'پرترهٔ بهزاد عرفانیان':'Portrait of Behzad Erfanian'} loading="lazy" />}<span class="eyebrow">{t.role}</span><p>{c.role}</p><div class="project-status-block"><strong>{t.workStatus}</strong><p>{c.status}</p></div>{source && <a class="text-link" href={source} target="_blank" rel="noopener noreferrer">{p.publicUrl?(lang==='fa'?'کد و مستندات عمومی':'Public code & documentation'):t.source}<span class="link-plus" aria-hidden="true">+</span></a>}<a class="button gold" href={whatsapp(lang,c.title)} data-whatsapp={p.slug} target="_blank" rel="noopener noreferrer">{lang==='fa'?'گفتگو دربارهٔ تجربهٔ مرتبط':'Discuss related experience'}</a><small>{lang==='fa'?'پیام آماده در واتس‌اپ باز می‌شود؛ ارسال آن با شماست.':'WhatsApp opens a draft. You choose when to send it.'}</small></aside></div>
 {related.length>0 && <section class="subsection related-projects"><h2>{t.related}</h2><div>{related.map(other=><a href={path(lang,'projects/'+other.slug)}><h3>{other[lang].title}</h3><p>{other[lang].summary}</p></a>)}</div></section>}
+{area && <div><a class="text-link portfolio-back" href={path(lang,'projects/areas/'+area.id)}>{lang==='fa'?'حوزه تجربه: ':'Experience area: '}{area[lang].title}<span class="link-plus" aria-hidden="true">+</span></a></div>}
 <a class="text-link portfolio-back" href={path(lang,'projects')}>{lang==='fa'?'همهٔ پروژه‌ها و حوزه‌های اجرایی':'All projects & practical experience'}<span class="link-plus" aria-hidden="true">+</span></a>

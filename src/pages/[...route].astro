@@ -1,8 +1,9 @@
 ---
 import Page from '../components/Page.astro';
 import {services,articleInfo} from '../data/site';
+import {projects} from '../data/portfolio';
 export function getStaticPaths() {
-  const slugs=['','about','experience','services','projects','projects/sadr-scales-integration','insights','consulting','privacy','resume',...services.map(s=>'services/'+s.slug),...articleInfo.map(a=>'insights/'+a.slug)];
+  const slugs=['','about','experience','services','projects','insights','consulting','privacy','resume','learning',...projects.map(p=>'projects/'+p.slug),...services.map(s=>'services/'+s.slug),...articleInfo.map(a=>'insights/'+a.slug)];
   return (['fa','en'] as const).flatMap(lang=>slugs.map(slug=>({params:{route:(lang==='en'?'en/':'')+slug || undefined},props:{lang,slug}})));
 }
 const {lang,slug}=Astro.props;

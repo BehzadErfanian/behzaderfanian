@@ -106,6 +106,55 @@ export const ui = {
   },
 };
 
+Object.assign(ui.fa, {
+  role:'طراحی محصول، فناوری و مدیریت اجرا',
+  nav:['دربارهٔ من','تجربه‌ها','خدمات','پروژه‌ها','بینش‌ها','یادگیری'],
+  eyebrow:'محصول · مهندسی · داده · مدیریت',
+  hero:['از ایده تا محصول،','از داده تا تصمیم.'],
+  intro:'از طراحی ترازو، برد الکترونیکی و فریمور تا توسعهٔ نرم‌افزار، تحلیل داده و مدیریت عملیات؛ فناوری را به نیاز واقعی کسب‌وکار وصل می‌کنم.',
+  heroNote:'طراحی محصول · الکترونیک و فریمور · نرم‌افزار · داده و مدیریت',
+  domains:['محصول و الکترونیک','نرم‌افزار و یکپارچه‌سازی','داده و بازاریابی','مدیریت و اجرای پروژه'],
+  practice:'از طراحی تا اجرا',practiceTitle:'یک نگاه پیوسته به محصول و کسب‌وکار.',
+  practiceText:'مسیر حرفه‌ای من از تحقیق و توسعهٔ ترازو، طراحی برد و برنامه‌نویسی میکروکنترلر تا نرم‌افزارهای فروشگاهی، سیستم‌های سازمانی و مدیریت عملیات ادامه دارد. تحلیل داده و بازاریابی هم بخشی از همین مسیرند: شناخت مسئله، ساخت راهکار و همراهی با اجرا.',
+  projectTitle:'پروژه‌هایی در مرز محصول، فناوری و کسب‌وکار',
+  projectText:'از محصول فیزیکی و الکترونیک تا نرم‌افزار، سیستم‌های سازمانی، ابزارهای آزمایش و پروژه‌های داده و بازاریابی. این مجموعه هم پروژه‌های مشخص و هم حوزه‌های اجرایی مستمر را نشان می‌دهد؛ وضعیت هر مورد در معرفی آن آمده است.',
+  aboutTitle:'محصول می‌سازم، سیستم توسعه می‌دهم و اجرای کار را دنبال می‌کنم.',
+  aboutIntro:'من بهزاد عرفانیان هستم؛ مدیر و مهندس با تجربهٔ طراحی محصول ترازو، برد الکترونیکی و فریمور، توسعهٔ نرم‌افزار، تحلیل داده و مدیریت عملیات و بازاریابی.',
+  aboutBody:[
+    'از سال ۲۰۱۱ در تحقیق و توسعهٔ توزین صدر فعالیت کرده‌ام: طراحی و بهبود محصول، طراحی PCB، برنامه‌نویسی میکروکنترلر و توسعهٔ نرم‌افزار شبکهٔ ترازو. این مسیر به مسئولیت‌های فناوری و تحلیل داده و سپس مدیریت ارشد عملیات رسیده است.',
+    'در کنار پروژه‌های مهندسی، تجربهٔ تحلیل داده و مشاورهٔ بازاریابی داده‌محور، مدیریت دیجیتال مارکتینگ نواخودرو و تحلیل دادهٔ مصرف‌کننده در پیکاپک را دارم. برای من، مهندسی و مدیریت دو بخش از یک مسیر حل مسئله‌اند.',
+    'پایهٔ تحصیلی من الکترونیک و مهندسی نرم‌افزار است و مسیر یادگیری‌ام با MBA، کارشناسی ارشد هوش مصنوعی، دورهٔ جامع علم داده و آموزش‌های تخصصی ادامه پیدا کرده است. وضعیت جاری هر دورهٔ دانشگاهی را در صفحهٔ یادگیری مشخص کرده‌ام.',
+    'در پروژه‌ها از شناخت نیاز و طراحی راهکار تا پیاده‌سازی، مستندسازی، آزمون و انتقال دانش مشارکت می‌کنم. توجه به شرایط واقعی تولید، استفاده و پشتیبانی، بخش مهمی از این نگاه است.',
+  ],
+  experienceTitle:'مسیر حرفه‌ای از تحقیق و توسعه تا رهبری اجرا',
+  experienceIntro:'نقش‌های مهندسی، داده، بازاریابی و مدیریت در مسیر من به هم متصل بوده‌اند. این سوابق با تاریخ و مسئولیت‌های ثبت‌شده در لینکدین ارائه می‌شوند.',
+  footerLine:'محصول، مهندسی، داده و مدیریت؛ از ایده تا اجرا.',
+});
+Object.assign(ui.en, {
+  role:'Product, Technology & Operations Leadership',
+  nav:['About','Experience','Services','Projects','Insights','Learning'],
+  eyebrow:'PRODUCT · ENGINEERING · DATA · LEADERSHIP',
+  hero:['From ideas to products.','From data to decisions.'],
+  intro:'I connect technology with real business needs, from scale product design, electronics and firmware to software, data analysis and operations leadership.',
+  heroNote:'Product design · Electronics & firmware · Software · Data & management',
+  domains:['Product & electronics','Software & integration','Data & marketing','Project delivery & operations'],
+  practice:'From design to delivery',practiceTitle:'A connected view of products and business.',
+  practiceText:'My work spans scale R&D, PCB design and microcontroller programming, retail software, business systems and operations leadership. Data and marketing are part of the same journey: understand the problem, build a solution and work through delivery.',
+  projectTitle:'Projects connecting products, technology and business',
+  projectText:'Physical products and electronics, software, business systems, engineering laboratories, data and marketing work. This portfolio includes specific projects and continuing areas of practice, with the status of each made explicit.',
+  aboutTitle:'I build products, develop systems and follow through on delivery.',
+  aboutIntro:'I’m Behzad Erfanian, an engineer and leader with experience in scale product design, PCBs and firmware, software development, data analysis, operations and marketing.',
+  aboutBody:[
+    'My R&D work at Tozin Sadr began in 2011, spanning product design and improvement, PCB design, microcontroller programming and networked scale software. This developed into technology and data responsibilities, followed by executive operations leadership.',
+    'Alongside engineering, I have worked in data analysis and data-driven marketing consulting, led digital marketing at Navakhodro, and analyzed consumer data at PikaPak. Engineering and management are connected parts of how I approach problems.',
+    'My educational foundation is electronics and software engineering. My learning path also includes MBA studies, a master’s program in AI, a comprehensive data science course and specialist training. The learning page makes the recorded status of ongoing studies clear.',
+    'My project work connects needs analysis and design with implementation, documentation, validation and knowledge transfer. Real production, operating and support conditions are central to that perspective.',
+  ],
+  experienceTitle:'From R&D to technology and operations leadership',
+  experienceIntro:'Engineering, data, marketing and management roles connect throughout my professional journey. These entries reflect the dates and responsibilities recorded on LinkedIn.',
+  footerLine:'Products, engineering, data and leadership. From idea to delivery.',
+});
+
 export const services = [
   { slug: 'operations', tag: 'OPERATIONS', fa: {title:'مدیریت و بهبود عملیات', summary:'شفافیت در فرایندها، برنامه‌ریزی و پیگیری عملکرد تولید و عملیات.', problems:['اولویت‌های عملیاتی روشن نیست یا پیگیری نمی‌شود.', 'بین برنامه‌ریزی، ظرفیت و اجرای روزانه فاصله وجود دارد.', 'گلوگاه‌ها و اتلاف‌های فرایند نیاز به بررسی دارند.'], approach:'وضعیت موجود و جریان کار را بررسی می‌کنیم، نقاط بحرانی را مشخص می‌کنیم و اقدامات بهبود را با مسئول و شاخص پیگیری تعریف می‌کنیم.', outputs:['نقشهٔ فرایند و فهرست مسائل اولویت‌دار', 'چارچوب پیگیری عملکرد و اقدامات اصلاحی', 'پیشنهاد استانداردسازی روش‌های کاری']}, en:{title:'Operations & process improvement', summary:'Clearer processes, planning and performance follow-up across production and operations.', problems:['Operational priorities are unclear or hard to follow through.', 'Planning, capacity and daily execution are disconnected.', 'Bottlenecks and process waste need closer examination.'], approach:'Review the current flow of work, identify critical constraints and define improvements with owners and measures for follow-up.', outputs:['Process map and prioritized issues', 'Performance follow-up and action framework', 'Recommendations for standard working practices']}},
   { slug: 'data-bi', tag: 'DATA & BI', fa:{title:'تحلیل داده و هوش تجاری', summary:'تبدیل داده‌های پراکنده به شاخص‌ها و گزارش‌های قابل استفاده برای مدیریت.', problems:['گزارش‌ها زیادند، اما تصمیم بعدی روشن نیست.', 'تعریف شاخص‌ها بین تیم‌ها متفاوت است.', 'داده‌ها پراکنده‌اند یا کیفیت آن‌ها مشخص نیست.'], approach:'از تصمیم‌های مهم شروع می‌کنیم، شاخص و منبع داده را تعریف می‌کنیم و ساختار گزارش یا داشبورد را متناسب با استفادهٔ واقعی طراحی می‌کنیم.', outputs:['چارچوب KPI و تعریف شاخص‌ها', 'ارزیابی منابع و کیفیت داده', 'طرح داشبورد و گزارش مدیریتی']}, en:{title:'Data analytics & business intelligence', summary:'Turn fragmented data into metrics and reporting that managers can use.', problems:['There are many reports but the next action is unclear.', 'Teams use different definitions of the same metric.', 'Data is fragmented or its quality is uncertain.'], approach:'Start with the decisions that matter, define metrics and sources, then design reporting or dashboards around actual use.', outputs:['KPI framework and metric definitions', 'Data source and quality assessment', 'Dashboard and management reporting design']}},
@@ -114,6 +163,11 @@ export const services = [
   { slug: 'digital-transformation', tag: 'TRANSFORMATION', fa:{title:'تحول دیجیتال و سیستم‌سازی', summary:'نقشهٔ راهی که نیاز کسب‌وکار را به فرایند، فناوری و اجرا وصل کند.', problems:['ابزارهای مختلف بدون یک مسیر مشترک انتخاب شده‌اند.', 'فرایندها به افراد وابسته‌اند و استاندارد کافی ندارند.', 'پروژه‌های فناوری به اولویت‌های کسب‌وکار متصل نیستند.'], approach:'وضعیت فرایندها و سیستم‌ها را مرور می‌کنیم، فاصله با نیازهای کسب‌وکار را مشخص می‌کنیم و نقشهٔ راه مرحله‌ای با توجه به ظرفیت اجرا می‌سازیم.', outputs:['ارزیابی وضعیت موجود', 'نقشهٔ راه و ترتیب اجرای اقدامات', 'پیشنهاد فرایندها، مسئولیت‌ها و مستندات']}, en:{title:'Digital transformation & business systems', summary:'A roadmap connecting business needs to processes, technology and execution.', problems:['Tools have been chosen without a common direction.', 'Processes depend on individuals and lack standards.', 'Technology initiatives are disconnected from business priorities.'], approach:'Review processes and systems, identify gaps against business needs, and shape a staged roadmap around delivery capacity.', outputs:['Current-state assessment', 'Roadmap and implementation priorities', 'Process, ownership and documentation recommendations']}},
   { slug: 'training', tag: 'TRAINING', fa:{title:'آموزش و توانمندسازی تیم', summary:'یادگیری کاربردی در داده، ابزارهای مدیریتی و استفادهٔ مسئولانه از AI.', problems:['تیم برای استفاده از گزارش‌ها یا ابزارها نیاز به آموزش دارد.', 'زبان مشترک میان تیم فنی و مدیریت شکل نگرفته است.', 'انتقال دانش باید با مسئله‌های واقعی سازمان همراه شود.'], approach:'نیاز و سطح فعلی مخاطبان را مشخص می‌کنیم و محتوای آموزشی و تمرین‌ها را متناسب با مسئله و ابزارهای مورد استفاده طراحی می‌کنیم.', outputs:['طرح آموزشی متناسب با مخاطب', 'کارگاه و تمرین‌های کاربردی', 'راهنما و پیشنهاد مسیر ادامهٔ یادگیری']}, en:{title:'Team training & enablement', summary:'Practical learning in data, management tools and responsible AI use.', problems:['The team needs support to use reporting or new tools.', 'Technical and management teams lack a shared language.', 'Knowledge transfer needs to connect with real work.'], approach:'Clarify learning needs and participants’ starting point, then tailor content and exercises to the organization’s questions and tools.', outputs:['Audience-specific learning plan', 'Practical workshops and exercises', 'Guidance for continued learning']}},
 ];
+
+services.push(
+  {slug:'product-electronics',tag:'PRODUCT & ELECTRONICS',fa:{title:'توسعهٔ محصول و سیستم‌های الکترونیکی',summary:'بررسی مسیر توسعهٔ محصول در پیوند نیاز کاربر، الکترونیک، فریمور و نرم‌افزار.',problems:['محصول به هماهنگی سخت‌افزار، برنامهٔ دستگاه و نرم‌افزار نیاز دارد.','میان ایدهٔ محصول و شرایط تولید و پشتیبانی فاصله وجود دارد.','تیم برای تعریف محدوده و اولویت‌های تحقیق و توسعه به همراهی نیاز دارد.'],approach:'کاربرد محصول، الزامات و محدودیت‌ها را روشن می‌کنیم و مسیر طراحی، نمونه‌سازی و ارزیابی را متناسب با دامنهٔ همکاری تعریف می‌کنیم.',outputs:['تعریف نیاز و محدودهٔ فنی محصول','برنامهٔ طراحی و توسعهٔ برد، فریمور یا نرم‌افزار مرتبط','معیارهای ارزیابی، مستندات و انتقال دانش']},en:{title:'Product & electronic systems development',summary:'Connect user needs, electronics, firmware and software in the product development process.',problems:['Hardware, firmware and application software need a coordinated approach.','The product idea needs to fit production and support conditions.','The team needs help clarifying R&D scope and priorities.'],approach:'Clarify use cases, requirements and constraints, then define design, prototyping and evaluation work within an agreed scope.',outputs:['Product requirements and technical scope','An electronics, firmware or related software development plan','Evaluation criteria, documentation and knowledge transfer']}},
+  {slug:'data-driven-marketing',tag:'MARKETING & GROWTH',fa:{title:'بازاریابی داده‌محور و تحلیل رشد',summary:'پیوند وب‌سایت، کمپین، شناخت مشتری و شاخص‌های عملکرد بازاریابی.',problems:['کانال‌های بازاریابی بدون تصویر مشترک از عملکرد پیش می‌روند.','دادهٔ وب‌سایت و کمپین به تصمیم مشخص تبدیل نمی‌شود.','برای شناخت مشتری، SEO یا ارزیابی تبلیغات به مسیر روشن نیاز است.'],approach:'هدف کسب‌وکار و وضعیت کانال‌ها را بررسی می‌کنیم، شاخص‌ها را تعریف می‌کنیم و اقدامات وب‌سایت، محتوا و کمپین را با امکان سنجش نتیجه اولویت‌بندی می‌کنیم.',outputs:['ارزیابی کانال‌ها و چارچوب سنجش عملکرد','پیشنهاد استراتژی وب‌سایت، SEO و کمپین','طرح گزارش و مسیر بهبود مبتنی بر داده']},en:{title:'Data-driven marketing & growth analysis',summary:'Connect websites, campaigns, customer insight and marketing performance measures.',problems:['Marketing channels lack a shared performance picture.','Website and campaign data is not tied to clear decisions.','Customer insight, SEO or advertising needs a structured approach.'],approach:'Review business objectives and channels, define useful metrics, and prioritize website, content and campaign work with a way to evaluate the results.',outputs:['Channel review and measurement framework','Website, SEO and campaign recommendations','Reporting and a data-informed improvement plan']}}
+);
 
 export const articleInfo = [
   {slug:'kpi-before-dashboard', category:{fa:'داده و تصمیم',en:'DATA & DECISIONS'}, fa:{title:'پیش از ساخت داشبورد، تصمیم را مشخص کنید',summary:'چهار پرسش برای اینکه گزارش مدیریتی به یک ابزار تصمیم‌گیری تبدیل شود.'},en:{title:'Define the decision before building the dashboard',summary:'Four questions that connect management reporting to a useful decision.'}},

@@ -11,7 +11,7 @@
 - Publish preparation: `npm run release`; commit generated root output together with its source.
 - Hosting and rollback instructions: [DEPLOYMENT.md](DEPLOYMENT.md)
 
-The site includes professional experience, six consulting service pages, a documented public integration project, bilingual practical guides and printable profiles. No server, database or contact form is required. The existing custom domain and root-branch Pages publishing method are preserved.
+The site includes 21 projects and areas of practical experience across product design, electronics, firmware, software, business systems, engineering labs, data, marketing and training. Seven professional roles, five education entries and 19 courses/certificates are presented from the owner's LinkedIn profile, alongside eight consulting services, bilingual guides and a printable profile. No server, database or contact form is required. The existing custom domain and root-branch Pages publishing method are preserved.
 
 I work at the intersection of **management, data, software, hardware, and real-world operations**.
 

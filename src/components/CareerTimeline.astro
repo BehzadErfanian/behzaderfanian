@@ -1,0 +1,9 @@
+---
+import {roles,careerLabels,linkedin} from '../data/career';
+import {path,type Lang} from '../data/site';
+import {projects} from '../data/portfolio';
+const {lang,compact=false}=Astro.props as {lang:Lang;compact?:boolean};
+const selection=compact?roles.slice(0,3):roles;
+---
+<div class:list={['career-timeline',{'compact-timeline':compact}]}>{selection.map(role=><section class="career-entry"><div class="career-period"><span>{role.date[lang]}</span><strong>{role.org[lang]}</strong></div><div><h3>{role.title[lang]}</h3><p>{role.summary[lang]}</p>{!compact && <div class="career-project-links">{role.projects.map(slug=><a href={path(lang,'projects/'+slug)}>{projects.find(p=>p.slug===slug)?.[lang].title}</a>)}</div>}</div></section>)}</div>
+{!compact && <p class="source-note">{careerLabels[lang].timelineNote} <a href={linkedin+'details/experience/'} target="_blank" rel="noopener noreferrer">{careerLabels[lang].source}</a></p>}

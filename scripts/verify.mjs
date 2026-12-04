@@ -26,10 +26,20 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
  if(canonical){const expected='https://behzaderfanian.ir'+(english?'/en/':'/');assert.ok(canonical.startsWith(expected));const alternate=html.match(new RegExp(`hreflang="${english?'fa':'en'}" href="([^"]+)"`))?.[1];assert.ok(alternate);const counterpart=resolve(root,new URL(alternate).pathname.replace(/^\//,''),'index.html');await stat(counterpart);}
 }
-assert.equal(pages,37,'36 bilingual pages plus 404');
+assert.equal(pages,83,'82 bilingual pages plus 404');
 assert.equal((await readFile(resolve(root,'CNAME'),'utf8')).trim(),'behzaderfanian.ir');
 await stat(resolve(root,'.nojekyll'));
 await stat(resolve(root,'sitemap-index.xml'));
 const home=await readFile(resolve(root,'index.html'),'utf8');
 for(const anchor of ['home','about','expertise','work','contact']) assert.ok(home.includes(`id="${anchor}"`),'Legacy anchor '+anchor);
+for(const languageRoot of ['', 'en/']) {
+ const learning=await readFile(resolve(root,languageRoot,'learning/index.html'),'utf8');
+ assert.equal((learning.match(/class="course-card"/g)||[]).length,19,'All 19 courses must be present');
+ const catalog=await readFile(resolve(root,languageRoot,'projects/index.html'),'utf8');
+ assert.equal((catalog.match(/class="portfolio-card"/g)||[]).length,21,'Complete project catalog');
+ const experience=await readFile(resolve(root,languageRoot,'experience/index.html'),'utf8');
+ assert.equal((experience.match(/class="career-entry"/g)||[]).length,7,'All seven roles must be present');
+ await stat(resolve(root,languageRoot,'projects/electronics-firmware/index.html'));
+ await stat(resolve(root,languageRoot,'projects/scale-product-design/index.html'));
+}
 console.log(`Verified ${pages} pages and ${links} asset/navigation links, language pairs, WhatsApp messages, domain and legacy anchors.`);

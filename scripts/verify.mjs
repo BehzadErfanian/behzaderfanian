@@ -34,7 +34,11 @@ const home=await readFile(resolve(root,'index.html'),'utf8');
 for(const anchor of ['home','about','expertise','work','contact']) assert.ok(home.includes(`id="${anchor}"`),'Legacy anchor '+anchor);
 for(const languageRoot of ['', 'en/']) {
  const learning=await readFile(resolve(root,languageRoot,'learning/index.html'),'utf8');
- assert.equal((learning.match(/class="course-card"/g)||[]).length,19,'All 19 courses must be present');
+ assert.equal((learning.match(/class="course-card"/g)||[]).length,20,'All 20 courses must be present');
+ assert.equal((learning.match(/Listed as ongoing|در پروفایل: در حال تحصیل/g)||[]).length,1,'Only AI remains listed as ongoing');
+ assert.match(learning,/T-SQL Programming 2022/);
+ assert.match(learning,/350|۳۵۰/);
+ assert.match(learning,/300|۳۰۰/);
  const catalog=await readFile(resolve(root,languageRoot,'projects/index.html'),'utf8');
  assert.equal((catalog.match(/class="portfolio-card"/g)||[]).length,21,'Complete project catalog');
  const experience=await readFile(resolve(root,languageRoot,'experience/index.html'),'utf8');

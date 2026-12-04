@@ -1,0 +1,49 @@
+---
+import type {Lang} from '../data/site';
+const {lang} = Astro.props as {lang: Lang};
+const fa = lang === 'fa';
+const official = 'https://sadrgroup.ir/app/';
+const guide = 'https://sadrgroup.ir/downloads/docs/SadrScales_User_Guide_5.2.1_FA.pdf';
+const integration = 'https://github.com/BehzadErfanian/SadrScales-Integration';
+const image = '/assets/projects/sadr-scales/report-filters.webp';
+const caption = fa ? 'فیلتر گزارش بر اساس تاریخ، ترازو و کالا' : 'Report filters by date, scale and item';
+---
+<section>
+  <h2>{fa ? 'از مدیریت ترازو تا گردش کار فروشگاه' : 'From scale management to store workflows'}</h2>
+  <p>{fa
+    ? 'Sadr Scales برای مدیریت ترازوهای فروشگاهی صدر در یک نقطه توسعه یافت. اپراتور ترازوها را تعریف می‌کند، وضعیت اتصال و پیشرفت عملیات را در نمای فهرستی یا کارتی می‌بیند و، بسته به مدل، اطلاعات کالا و کلیدهای سریع را می‌فرستد یا فروش را دریافت می‌کند. مستندات رسمی نسخهٔ ۵.۲.۱ برای خانواده‌های PLUS و LSG نمونه نشان می‌دهد.'
+    : 'Sadr Scales was developed to manage Sadr retail scales from one place. Operators register scales, see connection status and operation progress in list or card views, and send catalogs and hotkeys or collect sales, depending on the model. The official 5.2.1 guide includes examples from the PLUS and LSG families.'}</p>
+  <p>{fa
+    ? 'مدیریت کالا شامل تعریف و ویرایش، دریافت و ارسال و ورود و خروج Excel است. گزارش‌ها بر اساس روز، ترازو یا کالا تهیه می‌شوند و امکان چاپ یا ذخیره در Excel را دارند. وضعیت عملیات به تیم پشتیبانی کمک می‌کند اتصال دستگاه، انتقال داده و نتیجهٔ عملیات را دنبال کند.'
+    : 'Catalog management covers creating and editing items, sending and receiving records, and Excel import and export. Reports can be grouped by day, scale or item and printed or exported to Excel. Operation status helps support teams follow device connectivity, transfers and their results.'}</p>
+</section>
+<section>
+  <h2>{fa ? 'اتصال به سامانه‌های فروشگاهی و سازمانی' : 'Integration with retail and business systems'}</h2>
+  <p>{fa
+    ? 'SadrScales-Integration پروژهٔ جداگانهٔ اتصال توسعه‌دهندگان است. قرارداد مستند SQL و SDK سی‌شارپ برای تبادل کالا، خواندن وضعیت ترازو، دریافت فروش و گزارش‌گیری در اختیار تیم‌های نرم‌افزاری قرار می‌گیرند. نرم‌افزار فروشگاهی، حسابداری یا ERP می‌تواند از این مسیر برای یکپارچه‌سازی متناسب با گردش کار خودش استفاده کند. Sadr Retail Platform پروژهٔ مستقلی برای تجربهٔ فروش لمسی و صندوق است و در مرحلهٔ توسعه و ارزیابی معرفی می‌شود.'
+    : 'SadrScales-Integration is the separate developer integration project. Its documented SQL contract and C# SDK support catalog exchange, scale status, sales retrieval and reporting. POS, accounting and ERP teams can use this interface to build an integration suited to their workflows. Sadr Retail Platform is a separate touch checkout project currently described as in development and evaluation.'}</p>
+</section>
+<section>
+  <h2>{fa ? 'استفاده در فروشگاه‌ها' : 'Use in retail operations'}</h2>
+  <p>{fa
+    ? 'بر اساس اطلاعات ارائه‌شده توسط بهزاد عرفانیان، این محصولِ توزین صدر در فروشگاه‌های زنجیره‌ای رفاه، هایپراستار، اتکا و دیگر فروشگاه‌ها و هایپرمارکت‌های ایران استفاده می‌شود. این مجموعه‌ها محیط استفادهٔ محصول شرکت‌اند.'
+    : 'According to Behzad Erfanian, Tozin Sadr’s software is used in Iranian retail operations including Refah, Hyperstar, Etka and other stores and hypermarkets. These organizations are deployment environments for the company product.'}</p>
+  <p>{fa
+    ? 'هماهنگ نگه‌داشتن اطلاعات کالا و پیگیری فروش از یک نقطه، کار اپراتور و پشتیبانی را در فروشگاه‌هایی که چند ترازو دارند ساده‌تر می‌کند. رفاه، هایپراستار و اتکا از محیط‌های استفاده از محصول شرکت هستند.'
+    : 'Keeping catalog data consistent and following sales in one place simplifies operations and support across multiple scales. Refah, Hyperstar and Etka are retail environments where the company’s product is used.'}</p>
+</section>
+<section>
+  <h2>{fa ? 'نمای واقعی نرم‌افزار' : 'Software screenshot'}</h2>
+  <figure class="project-evidence">
+    <a href={image}><img src={image} alt={caption} width="295" height="290" loading="lazy" /></a>
+    <figcaption>{caption}. <a href={guide}>{fa ? 'راهنمای رسمی توزین صدر، صفحهٔ ۱۱' : 'Official Tozin Sadr user guide, page 11'}</a></figcaption>
+  </figure>
+</section>
+<section>
+  <h2>{fa ? 'منابع و مستندات' : 'Sources and documentation'}</h2>
+  <ul>
+    <li><a href={official}>{fa ? 'مرکز دانلود رسمی Sadr Scales' : 'Official Sadr Scales download center'}</a></li>
+    <li><a href={guide}>{fa ? 'راهنمای کاربری فارسی نسخهٔ ۵.۲.۱' : 'Version 5.2.1 user guide (Persian)'}</a></li>
+    <li><a href={integration}>{fa ? 'مخزن عمومی و مستندات توسعه‌دهندگان' : 'Public integration repository and developer docs'}</a></li>
+  </ul>
+</section>

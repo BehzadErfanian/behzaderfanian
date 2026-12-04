@@ -1,6 +1,51 @@
 // Public portfolio taxonomy; original project slugs remain stable.
-export const featuredCaseSlugs = ['navakhodro-crm','sadr-scales'];
+export const featuredCaseSlugs = ['scale-product-design','sadr-scales','navakhodro-crm'];
 export const experienceAreas = [
+  {
+    "id": "consulting-experience",
+    "mark": "ADVISORY EXPERIENCE",
+    "fa": {
+      "title": "تجربیات مشاوره کسب‌وکار",
+      "summary": "سابقه مشاوره بازاریابی، دیجیتال مارکتینگ و تحلیل داده در کسب‌وکارهای چند صنعت.",
+      "intro": "در کنار مسئولیت‌های اجرایی و مدیریتی، در پروژه‌های مشاوره‌ای کسب‌وکارهایی از صنایع مختلف فعالیت کرده‌ام؛ از خودرو و فروش لوازم آرایشی تا حوزه ساختمان و فروش کاغذ و لیبل. دامنه کلی این همکاری‌ها مشاوره بازاریابی، دیجیتال مارکتینگ و تحلیل داده بوده است.",
+      "value": "تجربه مواجهه با کسب‌وکارهای متفاوت به من کمک می‌کند راهکار را براساس بازار، نوع مشتری، منابع و شرایط واقعی هر مجموعه بررسی کنم، نه یک نسخه یکسان برای همه."
+    },
+    "en": {
+      "title": "Business consulting experience",
+      "summary": "Marketing advisory, digital marketing and data analysis experience across multiple industries.",
+      "intro": "Alongside my operational and management responsibilities, I have worked in consulting engagements across different industries, including automotive, cosmetics retail, construction, and paper and label sales. The overall scope of these engagements has included marketing advisory, digital marketing and data analysis.",
+      "value": "Working with different businesses helps me assess solutions in light of each organization's market, customers, resources and operating conditions, rather than applying one standard answer to every business."
+    },
+    "notes": [
+      {
+        "fa": {
+          "title": "صنایع و حوزه‌های همکاری",
+          "text": "خودرو؛ فروش لوازم آرایشی؛ ساختمان؛ فروش کاغذ و لیبل؛ و سایر کسب‌وکارها. این فهرست بیانگر حوزه‌های تجربه مشاوره‌ای است، نه تعداد مشتریان یا ادعای نتیجه کمی در هر صنعت."
+        },
+        "en": {
+          "title": "Industries and sectors",
+          "text": "Automotive; cosmetics retail; construction; paper and label sales; and other businesses. These are areas of consulting experience, not a count of clients or a claim of quantified results in each industry."
+        }
+      },
+      {
+        "fa": {
+          "title": "دامنه کلی فعالیت مشاوره‌ای",
+          "text": "مشاوره بازاریابی و دیجیتال مارکتینگ و تحلیل داده؛ جزئیات همکاری‌ها بر اساس مسئله، نقش و مستندات قابل انتشار تکمیل می‌شوند."
+        },
+        "en": {
+          "title": "Overall advisory scope",
+          "text": "Marketing and digital marketing advisory and data analysis; engagement details are described according to the challenge, role and evidence that can be shared."
+        }
+      }
+    ],
+    "groups": [],
+    "services": [
+      "data-driven-marketing",
+      "data-bi",
+      "digital-transformation",
+      "client-side-advisory"
+    ]
+  },
   {
     "id": "business-systems",
     "mark": "BUSINESS SYSTEMS",

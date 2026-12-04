@@ -26,7 +26,7 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
  if(canonical){const expected='https://behzaderfanian.ir'+(english?'/en/':'/');assert.ok(canonical.startsWith(expected));const alternate=html.match(new RegExp(`hreflang="${english?'fa':'en'}" href="([^"]+)"`))?.[1];assert.ok(alternate);const counterpart=resolve(root,new URL(alternate).pathname.replace(/^\//,''),'index.html');await stat(counterpart);}
 }
-assert.equal(pages,99,'98 bilingual pages plus 404');
+assert.equal(pages,101,'100 bilingual pages plus 404');
 assert.equal((await readFile(resolve(root,'CNAME'),'utf8')).trim(),'behzaderfanian.ir');
 await stat(resolve(root,'.nojekyll'));
 await stat(resolve(root,'sitemap-index.xml'));
@@ -50,13 +50,13 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(learning,/350|۳۵۰/);
  assert.match(learning,/300|۳۰۰/);
  const catalog=await readFile(resolve(root,languageRoot,'projects/index.html'),'utf8');
- assert.equal((catalog.match(/class="portfolio-card"/g)||[]).length,2,'Two featured case studies');
- assert.equal((homePage.match(/class="portfolio-card"/g)||[]).length,2,'Two featured cases on home');
- assert.equal((catalog.match(/data-experience-area=/g)||[]).length,6,'Six experience areas');
- assert.equal((homePage.match(/data-experience-area=/g)||[]).length,6,'Six experience areas on home');
+ assert.equal((catalog.match(/class="portfolio-card"/g)||[]).length,3,'Three featured case studies');
+ assert.equal((homePage.match(/class="portfolio-card"/g)||[]).length,3,'Three featured cases on home');
+ assert.equal((catalog.match(/data-experience-area=/g)||[]).length,7,'Seven experience areas');
+ assert.equal((homePage.match(/data-experience-area=/g)||[]).length,7,'Seven experience areas on home');
  const expectedProjects=["scale-product-design","electronics-firmware","sadr-scales","sadr-pos-scale-sdk","sadr-pos-scale","sadr-scales-integration","sadr-costing","sadr-production","sadr-retail-platform","sadr-scale-simulator","sadr-pos-integration-lab","sadr-scale-file-lab","pos-protocol-lab","sadr-license-manager","sadr-scale-manager","sadr-rfid-checkout","navexa","navakhodro-crm","navakhodro-marketing","pikapak-analytics","business-analytics-okr","technical-training"];
  const seen=[];
- for(const id of ["business-systems","product-engineering","software-technology","operations","data-marketing","training-enablement"]){
+ for(const id of ["consulting-experience","business-systems","product-engineering","software-technology","operations","data-marketing","training-enablement"]){
   const route='projects/areas/'+id+'/';
   const areaPage=await readFile(resolve(root,languageRoot,route,'index.html'),'utf8');
   assert.ok(catalog.includes('/'+languageRoot+route),'Area linked from catalog '+id);
@@ -70,6 +70,16 @@ for(const languageRoot of ['', 'en/']) {
   }
  }
  assert.deepEqual(seen.sort(),expectedProjects.sort(),'All 22 original projects assigned exactly once');
+ for(const featured of ['scale-product-design','sadr-scales','navakhodro-crm']){
+  const href='/'+languageRoot+'projects/'+featured+'/';
+  assert.ok(homePage.includes(href),'Featured project linked on home: '+featured);
+  assert.ok(catalog.includes(href),'Featured project linked in catalog: '+featured);
+ }
+ const consultingArea=await readFile(resolve(root,languageRoot,'projects/areas/consulting-experience/index.html'),'utf8');
+ assert.match(consultingArea,/لوازم آرایشی|cosmetics retail/i);
+ assert.match(consultingArea,/کاغذ و لیبل|paper and label sales/i);
+ assert.match(consultingArea,/ساختمان|construction/i);
+ assert.ok(consulting.includes('/'+languageRoot+'projects/areas/consulting-experience/'),'Consulting track record linked from consulting page');
  const experience=await readFile(resolve(root,languageRoot,'experience/index.html'),'utf8');
  assert.equal((experience.match(/class="career-entry"/g)||[]).length,7,'All seven roles must be present');
  const crm=await readFile(resolve(root,languageRoot,'projects/navakhodro-crm/index.html'),'utf8');

@@ -1,4 +1,11 @@
 import assert from 'node:assert/strict';
+import {buildConsultingMessage} from '../src/data/consulting-message.mjs';
+for(const [template,values] of [['سلام\nنام من:\nکسب‌وکار / سازمان:\nخلاصهٔ مسئله:\nزمان مناسب برای ارتباط:',['علی','شرکت & همکاران','خط اول\nخط دوم + ۱۰۰٪','شنبه']],['Hello\nMy name:\nBusiness / organization:\nThe challenge:\nA suitable time to connect:',[' Jane ','A & B','Line 1\nLine 2 + 100%','']]]){
+ const filled=buildConsultingMessage(template,values);
+ for(const value of values.filter(v=>v.trim())) assert.ok(filled.includes(value.trim()));
+ const url=new URL('https://wa.me/989126154385');url.searchParams.set('text',filled);assert.equal(url.searchParams.get('text'),filled);
+ assert.equal(buildConsultingMessage(template,['','','','']),template,'Empty inquiry retains default template');
+}
 import {readFile,readdir,stat} from 'node:fs/promises';
 import {resolve,dirname,relative,sep} from 'node:path';
 const root=resolve('dist');
@@ -70,6 +77,15 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(advisory,/https:\/\/wa\.me\//,'Advisory WhatsApp CTA');
  const consulting=await readFile(resolve(root,languageRoot,'consulting/index.html'),'utf8');
  assert.match(consulting,/services\/client-side-advisory\//,'Consulting link to advisory');
+ assert.match(consulting,/<form[^>]*id="consulting-message-form"[^>]*action="https:\/\/wa\.me\/989126154385"[^>]*method="get"[^>]*target="_blank"/,'WhatsApp-only form destination');
+ for(const id of ['consulting-name','consulting-business','consulting-challenge','consulting-time']){
+  assert.match(consulting,new RegExp('<label[^>]*for="'+id+'"'));
+  assert.match(consulting,new RegExp('<(?:input|textarea)[^>]*id="'+id+'"[^>]*data-consulting-field'));
+ }
+ assert.match(consulting,/<textarea[^>]*id="consulting-challenge"/);
+ assert.equal((consulting.match(/name="text"/g)||[]).length,1,'Only message text submitted');
+ assert.match(consulting,/<button[^>]*type="submit"[^>]*data-whatsapp="consulting"/);
+
  const learning=await readFile(resolve(root,languageRoot,'learning/index.html'),'utf8');
  assert.equal((learning.match(/class="course-card"/g)||[]).length,20,'All 20 courses must be present');
  assert.equal((learning.match(/Listed as ongoing|در پروفایل: در حال تحصیل/g)||[]).length,1,'Only AI remains listed as ongoing');

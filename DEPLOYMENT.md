@@ -77,3 +77,7 @@ Phase 6 public descriptions were expanded from repository README and relevant st
 4. Confirm Pages deployment and HTTPS on both language home pages; check sitemap.xml and 404. Measure Lighthouse/Core Web Vitals on the deployed site; investigate real issues rather than claiming an unmeasured score.
 5. In the owner's existing Search Console property, check verification, submit or recheck https://behzaderfanian.ir/sitemap.xml, inspect representative FA/EN URLs and monitor indexing. Verification metadata is present but property status and indexed coverage are not established from source. No Analytics SDK or tracking is added without a separate owner decision; WhatsApp remains the sole contact flow.
 6. Mark the initial release accepted only after these checks. Keep future content and optimization in ROADMAP rather than creating speculative projects.
+
+### WhatsApp inquiry form
+
+The bilingual inquiry form uses browser-only editable controls and a submit-time message builder. Its sole submitted field is the prepared `text` to the existing WhatsApp number. No account, backend, persistence, analytics or automatic chat send. Without JavaScript the disabled form has a separate working direct WhatsApp link. Acceptance: type Persian/English, multiline text and special characters; continue to WhatsApp and check the draft, without sending it. Check keyboard navigation and mobile. Review privacy wording; WhatsApp receives the prepared text when the user chooses to continue, even before they send a chat message.

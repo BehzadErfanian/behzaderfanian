@@ -1,0 +1,183 @@
+---
+import {path,type Lang} from '../data/site';
+const {lang}=Astro.props as {lang:Lang};
+const fa=lang==='fa';
+const stages=[
+  {
+    "fa": {
+      "h": "شناخت بازار و مستندسازی نیازمندی‌ها",
+      "p": "ابتدا شخصاً نیاز صنوف مختلف، کارکرد مورد انتظار و شیوه استفاده مشتری از ترازو را بررسی و مستند می‌کردم. این مستند مبنای تعریف محصول و تصمیم‌های مهندسی بود."
+    },
+    "en": {
+      "h": "Market discovery and requirements",
+      "p": "I personally investigated and documented the requirements of different retail segments, expected functions and customer usage. The requirements informed product definition and engineering decisions."
+    }
+  },
+  {
+    "fa": {
+      "h": "بنچمارک رقبا و تعریف محصول",
+      "p": "محصولات برندهای داخلی و خارجی را از جنبه سخت‌افزار، نرم‌افزار، امکانات و شیوه عملکرد مقایسه می‌کردم. نیاز بازار و این بررسی‌ها مبنای تعیین قابلیت‌ها و طراحی جریان نرم‌افزار محصول بودند."
+    },
+    "en": {
+      "h": "Competitive benchmarking and product definition",
+      "p": "I compared domestic and international competitors across hardware, software, features and operation. Market requirements and benchmarking informed the product capabilities and software flow."
+    }
+  },
+  {
+    "fa": {
+      "h": "طراحی صنعتی، قالب و نمونه‌سازی",
+      "p": "با طراح محصول برای طراحی بدنه و قالب همکاری می‌کردم و با قالب‌ساز مسیر ساخت، آزمون نمونه اولیه، عیب‌یابی و اصلاح طراحی را تا رسیدن به محصول قابل تولید دنبال می‌کردیم."
+    },
+    "en": {
+      "h": "Industrial design, tooling and prototyping",
+      "p": "I collaborated with the product designer on the enclosure and tooling, and worked with the mold maker through manufacturing, prototype testing, troubleshooting and iteration toward a manufacturable product."
+    }
+  },
+  {
+    "fa": {
+      "h": "الکترونیک و طراحی برد",
+      "p": "الزامات سخت‌افزار براساس نیاز بازار تعریف و با تیم تحقیق و توسعه پیاده‌سازی می‌شد. طراحی برخی بردهای PCB از جمله بردهای رابط کانکتورها و نمایشگر را نیز شخصاً انجام داده‌ام."
+    },
+    "en": {
+      "h": "Electronics and PCB design",
+      "p": "Hardware requirements were defined around market needs and implemented with R&D. I also personally designed selected PCBs, including connector interface and display boards."
+    }
+  },
+  {
+    "fa": {
+      "h": "طراحی منطق نرم‌افزار و توسعه فریمور",
+      "p": "قابلیت‌ها، جریان کار و منطق عملکرد نرم‌افزار را با تکیه بر نیازسنجی و بنچمارک تعریف می‌کردم و با همکاران به اجرا می‌رساندیم. بخش‌هایی از فریمور مانند نمایشگر، LCD، پرینتر و شبکه را نیز خودم برنامه‌نویسی کرده‌ام."
+    },
+    "en": {
+      "h": "Software behavior and firmware development",
+      "p": "I defined the software capabilities, workflows and behavior based on research and benchmarking, and implemented them collaboratively with colleagues. I personally programmed selected firmware components for displays, LCDs, printers and networking."
+    }
+  },
+  {
+    "fa": {
+      "h": "آزمون، عیب‌یابی و مکانیزاسیون تست",
+      "p": "آزمون و رفع ایراد نمونه‌ها به صورت تکرارشونده انجام می‌شد. برای مکانیزه کردن آزمون در فرایند تولید، ابزارهای اختصاصی تست شبکه، کارتخوان، بارکدخوان و دیگر عملکردهای محصول را طراحی و برنامه‌نویسی کردم؛ این ابزارها آزمون‌های مربوط را نرم‌افزاری و استاندارد می‌کنند."
+    },
+    "en": {
+      "h": "Validation, debugging and test automation",
+      "p": "Prototype testing and troubleshooting were iterative. I designed and programmed dedicated production-test tools for networking, payment terminals, barcode readers and other product functions, mechanizing and standardizing the relevant checks."
+    }
+  },
+  {
+    "fa": {
+      "h": "مهندسی تولید و انتقال به تولید انبوه",
+      "p": "طراحی ایستگاه‌های تولید و تدوین دستورالعمل انجام کار را بر عهده داشتم و کارکنان را آموزش دادم تا محصول به تولید انبوه برسد. هدف این بود که روش انجام کار از دانش فردی به دستورالعمل و فرایند قابل اجرا تبدیل شود."
+    },
+    "en": {
+      "h": "Production engineering and ramp-up",
+      "p": "I designed production stations, prepared work instructions and trained staff as the products transitioned to mass production. The aim was to translate individual know-how into executable, standardized work."
+    }
+  }
+];
+const roles=[
+  {
+    "fa": [
+      "مدیریت محصول",
+      "نیازسنجی، بنچمارک، تعریف قابلیت و منطق عملکرد؛ انجام مستقیم"
+    ],
+    "en": [
+      "Product management",
+      "Hands-on research, benchmarking, product definition and behavior design"
+    ]
+  },
+  {
+    "fa": [
+      "مدیریت پروژه",
+      "هماهنگی و همکاری با طراح صنعتی، قالب‌ساز، تیم تحقیق و توسعه و تولید"
+    ],
+    "en": [
+      "Project management",
+      "Coordination and collaboration with industrial designers, mold makers, R&D and production"
+    ]
+  },
+  {
+    "fa": [
+      "مهندسی و آزمون",
+      "طراحی مستقیم برخی بردها، بخش‌هایی از فریمور و ابزارهای تست؛ توسعه گروهی سایر بخش‌ها"
+    ],
+    "en": [
+      "Engineering and validation",
+      "Hands-on selected PCB, firmware and test-tool development; collaborative work on other components"
+    ]
+  },
+  {
+    "fa": [
+      "مهندسی تولید",
+      "طراحی ایستگاه، دستورالعمل، آموزش و انتقال به تولید انبوه"
+    ],
+    "en": [
+      "Production engineering",
+      "Station design, work instructions, training and mass-production transition"
+    ]
+  }
+];
+const models=[
+  {
+    "slug": "70-vista-pl",
+    "file": "vista-70-plus",
+    "name": "Vista 70 Plus",
+    "fa": "پاسخ به نیاز وزن‌کشی با ظرفیت و ابعاد بزرگ‌تر، به‌ویژه در صنوف میوه و پروتئین.",
+    "en": "Higher-capacity weighing with a larger platform, particularly for produce and protein retailers.",
+    "url": "https://sadrgroup.ir/product/70-vista-pl/"
+  },
+  {
+    "slug": "lsg-19",
+    "file": "lsg-19",
+    "name": "LSG 19",
+    "fa": "ترازوی فروشگاهی آویز برای محیط‌هایی مانند پروتئینی و ماهی‌فروشی، با چاپگر داخلی.",
+    "en": "A hanging retail scale with an integrated printer for environments such as butcher and fish shops.",
+    "url": "https://sadrgroup.ir/product/lsg-19/"
+  },
+  {
+    "slug": "t-plus",
+    "file": "t-plus",
+    "name": "T Plus",
+    "fa": "ترازوی فروشگاهی چاپگردار با امکانات ارتباطی و اتصال به نرم‌افزارهای فروشگاهی.",
+    "en": "A receipt-printing retail scale with connectivity and retail software integration.",
+    "url": "https://sadrgroup.ir/product/t-plus/"
+  },
+  {
+    "slug": "lsg-24-d",
+    "file": "lsg-24d",
+    "name": "LSG 24D",
+    "fa": "ترازوی لیبل‌پرینتر با امکان چاپ هم‌زمان لیبل و رسید، برای کاربردهای حرفه‌ای فروشگاهی.",
+    "en": "A retail label-printing scale supporting simultaneous label and receipt printing.",
+    "url": "https://sadrgroup.ir/product/lsg-24-d/"
+  },
+  {
+    "slug": "kara-2000",
+    "file": "kara-2000",
+    "name": "Kara 2000",
+    "fa": "یکی از محصولات توسعه‌یافته توزین صدر در همین چرخه نیازسنجی، مهندسی، آزمون و تولید.",
+    "en": "Another Tozin Sadr product developed through the same requirements, engineering, testing and production lifecycle.",
+    "url": "https://sadrgroup.ir/product/kara-2000/"
+  }
+];
+---
+<section class="scale-product-gallery-section">
+ <h2>{fa?'پنج نمونه از محصولات توسعه‌یافته':'Five examples of developed products'}</h2>
+ <p>{fa?'این پنج مدل از محصولات واقعی توزین صدر هستند که چرخه شرح‌داده‌شده را طی کرده‌اند. تصاویر محصول از صفحات رسمی توزین صدر و متعلق به همان شرکت‌اند.':'These five actual Tozin Sadr products went through the development lifecycle described here. Product photographs are sourced from Tozin Sadr’s official product pages and belong to the company.'}</p>
+ <div class="scale-product-gallery">
+ {models.map(model=><figure class="scale-model" data-product-model={model.file}><a class="scale-model-photo" href={model.url} target="_blank" rel="noopener noreferrer"><img src={'/assets/projects/scale-product-design/'+model.file+'.webp'} alt={model.name} loading="lazy" decoding="async" width="800" height="800"/></a><figcaption><h3 dir="ltr">{model.name}</h3><p>{model[lang]}</p><a href={model.url} class="text-link" target="_blank" rel="noopener noreferrer">{fa?'صفحه رسمی محصول در توزین صدر':'Official Tozin Sadr product page'}<span class="link-plus" aria-hidden="true">+</span></a></figcaption></figure>)}
+ </div>
+</section>
+<section>
+ <h2>{fa?'چرخه توسعه؛ از نیاز بازار تا تولید انبوه':'Development lifecycle: market needs to mass production'}</h2>
+ <div class="scale-development-steps">{stages.map((stage,i)=><article><span class="scale-step-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span><div><h3>{stage[lang].h}</h3><p>{stage[lang].p}</p></div></article>)}</div>
+</section>
+<section>
+ <h2>{fa?'نقش من و همکاری تیمی':'My role and team contributions'}</h2>
+ <div class="scale-role-grid">{roles.map(role=><article><h3>{role[lang][0]}</h3><p>{role[lang][1]}</p></article>)}</div>
+ <p>{fa?'محصول نهایی نتیجه کار جمعی شرکت و متخصصان است. سهم شخصی من در تعریف محصول، منطق عملکرد، مدیریت مسیر توسعه و فعالیت‌های فنی و تولیدی مشخص است؛ نه ادعای طراحی یا ساخت تمام اجزا به تنهایی.':'The final products are the collective work of the company and its specialists. My personal contribution covers product definition, behavior, development management and the described engineering and production tasks, not sole authorship of every component.'}</p>
+</section>
+<section>
+ <h2>{fa?'ارزش این تجربه برای کسب‌وکارهای دیگر':'How this experience transfers to other businesses'}</h2>
+ <p>{fa?'شناخت نیاز واقعی مشتری، تعریف نیازمندی، مقایسه راهکارها، انتخاب و هماهنگی متخصصان، آزمون خروجی، استانداردسازی و انتقال کار به تیم اجرایی، قابلیت‌هایی هستند که در بسیاری از پروژه‌های کسب‌وکار قابل استفاده‌اند. هدف معرفی این تجربه، صرفاً ارائه خدمات طراحی ترازو نیست.':'Understanding customer needs, defining requirements, comparing solutions, selecting and coordinating specialists, validating deliverables, standardizing work and transferring it to operating teams are capabilities that apply to many business projects. This experience is not presented solely as an offer to design scales.'}</p>
+ <ul><li><a href={path(lang,'services/client-side-advisory')}>{fa?'انتخاب پیمانکار و نمایندگی تخصصی کارفرما':'Supplier selection and client-side advisory'}</a></li><li><a href={path(lang,'services/product-electronics')}>{fa?'توسعه محصول و سیستم‌های الکترونیکی':'Product and electronics development'}</a></li><li><a href={path(lang,'services/operations')}>{fa?'مدیریت و بهبود عملیات':'Operations improvement'}</a></li><li><a href={path(lang,'services/software-integration')}>{fa?'راهکارهای نرم‌افزاری و یکپارچه‌سازی':'Software solutions and integration'}</a></li></ul>
+ <p><a href={path(lang,'projects/sadr-scales')}>{fa?'تجربه مکمل: توسعه نرم‌افزار مدیریت ترازوها Sadr Scales':'Complementary experience: Sadr Scales software'}</a></p>
+</section>

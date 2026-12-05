@@ -99,6 +99,12 @@ for(const languageRoot of ['', 'en/']) {
  const systemsService=await readFile(resolve(root,languageRoot,'services/digital-transformation/index.html'),'utf8');
  assert.ok(systemsService.includes('/'+languageRoot+'projects/sadr-payamgostar/'),'PayamGostar linked from systems service');
  await stat(resolve(root,languageRoot,'projects/electronics-firmware/index.html'));
- await stat(resolve(root,languageRoot,'projects/scale-product-design/index.html'));
+ const productPage=await readFile(resolve(root,languageRoot,'projects/scale-product-design/index.html'),'utf8');
+ assert.equal((productPage.match(/data-product-model=/g)||[]).length,5,'Five actual products');
+ for(const model of [{"file":"vista-70-plus","url":"https://sadrgroup.ir/product/70-vista-pl/"},{"file":"lsg-19","url":"https://sadrgroup.ir/product/lsg-19/"},{"file":"t-plus","url":"https://sadrgroup.ir/product/t-plus/"},{"file":"lsg-24d","url":"https://sadrgroup.ir/product/lsg-24-d/"},{"file":"kara-2000","url":"https://sadrgroup.ir/product/kara-2000/"}]) {
+  assert.ok(productPage.includes('/assets/projects/scale-product-design/'+model.file+'.webp'),'Product photo '+model.file);
+  assert.ok(productPage.includes(model.url),'Official source '+model.file);
+  await stat(resolve(root,'assets/projects/scale-product-design/'+model.file+'.webp'));
+ }
 }
 console.log(`Verified ${pages} pages and ${links} asset/navigation links, language pairs, WhatsApp messages, domain and legacy anchors.`);

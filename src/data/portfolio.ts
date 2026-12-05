@@ -10,9 +10,48 @@ export const categories = [
 type Copy={title:string;summary:string;context:string;role:string;scope:string[];result:string;status:string};
 export type Project={slug:string;category:string;tags:string[];fa:Copy;en:Copy;publicUrl?:string;linkedin?:boolean;image?:string;imageCaption?:{fa:string;en:string}};
 export const projects:Project[] = [
-  {slug:'scale-product-design',category:'hardware',tags:['Product Design','R&D','Manufacturing'],linkedin:true,
-    fa:{title:'طراحی و توسعهٔ محصول ترازو',summary:'توسعهٔ یک محصول فناوری‌محور در پیوند الکترونیک، نرم‌افزار تعبیه‌شده و نیاز واقعی فروشگاه.',context:'ترازو یک ابزار اندازه‌گیری صرف نیست؛ تجربهٔ کاربری، ارتباط با سیستم‌های فروش و قابلیت تولید و پشتیبانی، بخشی از مسئلهٔ محصول هستند.',role:'طراحی و توسعهٔ محصول در نقش مدیر تحقیق و توسعهٔ توزین صدر، همراه با توسعه و بهبود محصولات موجود.',scope:['شناخت نیاز مشتری و بررسی محصولات رقیب','پیوند طراحی الکترونیکی و برنامهٔ دستگاه با قابلیت‌های محصول','همکاری با تولید و توجه به شرایط استفاده و پشتیبانی'],result:'تجربهٔ عبور از نیاز کسب‌وکار به طراحی و توسعهٔ محصول فیزیکی و بهبود آن در بستر تولید.',status:'تجربهٔ طراحی و توسعهٔ محصول'},
-    en:{title:'Digital scale product design & development',summary:'A technology-led physical product connecting electronics, embedded software and real retail needs.',context:'A scale is more than a measurement device. User interaction, retail system connectivity, manufacturability and support are part of the product challenge.',role:'Product design and development as R&D Manager at Tozin Sadr, including improvement of existing products.',scope:['Customer needs and competitor product analysis','Connecting electronic design and device software to product capabilities','Working with production and considering operating and support conditions'],result:'Practical experience translating business needs into physical product design, development and improvement in a manufacturing context.',status:'Product design & development experience'}},
+  {
+  "slug": "scale-product-design",
+  "category": "hardware",
+  "tags": [
+    "Product Management",
+    "Project Management",
+    "R&D",
+    "Test Engineering",
+    "Manufacturing"
+  ],
+  "linkedin": true,
+  "fa": {
+    "title": "طراحی، توسعه و ساخت محصولات ترازو",
+    "summary": "مدیریت چرخه توسعه پنج نمونه محصول صنعتی توزین صدر، از تحقیقات بازار و تعریف نیاز تا طراحی، مهندسی، مکانیزاسیون آزمون و تولید انبوه.",
+    "context": "توسعه ترازوی فروشگاهی نیازمند شناخت دقیق نوع صنف، شیوه استفاده مشتری، قابلیت‌های محصولات رقیب، محدودیت‌های مهندسی و امکان تولید است. در توزین صدر، تعریف محصول را از نیاز واقعی بازار شروع کردم و مسیر توسعه را با همکاری تیم تحقیق و توسعه و متخصصان داخلی و بیرونی دنبال کردم.",
+    "role": "مدیریت محصول و پروژه، انجام مستقیم نیازسنجی و بنچمارک، تعریف قابلیت‌ها و منطق عملکرد نرم‌افزار، هماهنگی با طراح محصول، قالب‌ساز و تیم تحقیق و توسعه، طراحی برخی بردها و توسعه بخش‌هایی از فریمور و ابزارهای آزمون، طراحی ایستگاه و دستورالعمل تولید و آموزش کارکنان. طراحی و ساخت محصول حاصل کار مشترک متخصصان و تیم تولید است؛ مسئولیت هر بخش را متناسب با نقش واقعی‌ام بیان می‌کنم.",
+    "scope": [
+      "تحقیق بازار، شناخت اصناف و مستندسازی نیازمندی‌ها؛ بنچمارک سخت‌افزار و نرم‌افزار رقبا",
+      "تعریف امکانات و جریان عملکرد محصول؛ همکاری با طراح صنعتی و قالب‌ساز برای طراحی، ساخت و اصلاح نمونه‌ها",
+      "همکاری با تیم تحقیق و توسعه در توسعه الکترونیک و فریمور؛ طراحی مستقیم برخی PCBها و بخش‌های نرم‌افزاری",
+      "توسعه نرم‌افزارهای آزمون شبکه، کارتخوان و بارکدخوان و مکانیزاسیون آزمون‌های تولید",
+      "طراحی ایستگاه‌های تولید، تدوین دستورالعمل‌ها، آموزش کارکنان و انتقال به تولید انبوه"
+    ],
+    "result": "پنج مدل Vista 70 Plus، LSG 19، T Plus، LSG 24D و Kara 2000 نمونه‌هایی از محصولات واقعی توزین صدر هستند که این مسیر توسعه و تولید را طی کرده‌اند. فرایند آزمون عملکردهای یادشده با ابزارهای نرم‌افزاری مکانیزه شده و روش انجام تولید به کارکنان منتقل شده است.",
+    "status": "محصولات واقعی؛ توسعه و انتقال به تولید انبوه"
+  },
+  "en": {
+    "title": "Scale product design, development & manufacturing",
+    "summary": "Managing the development lifecycle of five Tozin Sadr industrial product examples, from market research and requirements to engineering, test automation and mass production.",
+    "context": "Retail scale development requires an understanding of customer segments, usage, competing products, engineering constraints and manufacturability. At Tozin Sadr, I began with actual market needs and worked through delivery with the R&D team and internal and external specialists.",
+    "role": "Product and project management, hands-on market research and benchmarking, defining capabilities and software behavior, coordination with product designers, mold makers and R&D, designing selected PCBs and implementing parts of firmware and test tools, production-station design, work instructions and staff training. Product development and manufacturing were collaborative efforts; my responsibilities are distinguished from the contributions of the wider team.",
+    "scope": [
+      "Market research, customer segments and documented requirements; competitor hardware and software benchmarking",
+      "Product capabilities and behavior; collaboration with industrial designers and mold makers on design, tooling and prototype iteration",
+      "Electronics and firmware development with R&D; hands-on design of selected PCBs and software components",
+      "Dedicated network, payment terminal and barcode reader test software and mechanized production testing",
+      "Production-station design, work instructions, operator training and transition to mass production"
+    ],
+    "result": "Vista 70 Plus, LSG 19, T Plus, LSG 24D and Kara 2000 are five actual Tozin Sadr products that went through this development and manufacturing lifecycle. The described functional tests were mechanized with software tools, and production methods were transferred to staff.",
+    "status": "Actual products; development and transition to mass production"
+  }
+},
   {slug:'electronics-firmware',category:'hardware',tags:['PCB','Microcontrollers','Embedded Software'],linkedin:true,
     fa:{title:'طراحی برد الکترونیکی و برنامه‌نویسی دستگاه',summary:'طراحی PCB و برنامه‌نویسی میکروکنترلر برای محصولات توزین صدر.',context:'قابلیت‌های محصول باید در سخت‌افزار و برنامهٔ دستگاه به رفتاری قابل استفاده و قابل پشتیبانی تبدیل شوند.',role:'طراحی بردهای مدار چاپی و برنامه‌نویسی میکروکنترلر در فعالیت‌های تحقیق و توسعه.',scope:['طراحی و توسعهٔ برد الکترونیکی محصول','برنامه‌نویسی میکروکنترلر و نرم‌افزار تعبیه‌شده','بهبود قابلیت‌های محصولات و هماهنگی ارتباط دستگاه با نرم‌افزار'],result:'تجربهٔ مهندسی در هر دو سمت سخت‌افزار و نرم‌افزار دستگاه؛ مبنایی برای حل مسئله در سطح کل محصول.',status:'تجربهٔ مهندسی محصول'},
     en:{title:'PCB design & embedded programming',summary:'Printed circuit board design and microcontroller programming for Tozin Sadr products.',context:'Product capabilities need to become usable, supportable behavior in both the electronic hardware and device software.',role:'PCB design and microcontroller programming within the R&D function.',scope:['Product electronic board design and development','Microcontroller and embedded software programming','Product capability improvements and coordination with application software'],result:'Hands-on experience on both sides of the hardware/software boundary, supporting problem-solving across the complete product.',status:'Product engineering experience'}},

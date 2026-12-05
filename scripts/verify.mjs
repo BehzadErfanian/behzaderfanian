@@ -62,6 +62,11 @@ for(const languageRoot of ['', 'en/']) {
   assert.ok(catalog.includes('/'+languageRoot+route),'Area linked from catalog '+id);
   assert.ok(homePage.includes('/'+languageRoot+route),'Area linked from home '+id);
   assert.match(areaPage,/https:\/\/wa\.me\//,'Area consulting CTA');
+  if(id==='operations'){
+   for(const term of (languageRoot?['Assembly sequence and bill of materials','Work scheduling and production instructions','Process and form design, test follow-up','Training and knowledge transfer']:['تعریف روند مونتاژ و ساختار محصول','زمان‌بندی کار و دستورالعمل‌های تولید','طراحی فرایند، فرم‌ها و پیگیری آزمون','آموزش و انتقال روش کار'])){
+    assert.ok(areaPage.includes(term),'Manufacturing experience: '+term);
+   }
+  }
   for(const match of areaPage.matchAll(/data-area-project="([^"]+)"/g)){
    const projectSlug=match[1];seen.push(projectSlug);
    assert.ok(areaPage.includes('/'+languageRoot+'projects/'+projectSlug+'/'),'Original project linked '+projectSlug);

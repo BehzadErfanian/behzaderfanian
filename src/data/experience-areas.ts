@@ -180,17 +180,58 @@ export const experienceAreas = [
     "mark": "OPERATIONS",
     "fa": {
       "title": "مدیریت تولید و عملیات",
-      "summary": "مدیریت جریان کار، تولید، انبار، تأمین، کیفیت، هزینه و سیستم‌های پشتیبان عملیات.",
-      "intro": "در مسئولیت‌های اجرایی توزین صدر، مدیریت و هماهنگی واحدهای عملیاتی، برنامه‌ریزی و پیگیری عملکرد در کنار توسعه سیستم‌های پشتیبان کسب‌وکار قرار داشته‌اند. تجربه نرم‌افزارهای تولید و بهای تمام‌شده نیز در همین زمینه معرفی می‌شود.",
-      "value": "برای مدیر یک مجموعه تولیدی، این نگاه می‌تواند به شناخت گلوگاه‌ها، اولویت‌بندی بهبودها، روشن کردن جریان مواد و اطلاعات و تعریف نیازهای گزارش‌گیری و نرم‌افزار کمک کند."
+      "summary": "طراحی و استانداردسازی فرایندهای تولید، برنامه‌ریزی کار، مونتاژ، آزمون و آموزش کارکنان.",
+      "intro": "در توزین صدر، بخشی از مسئولیت من در مدیریت تولید و عملیات، طراحی و سامان‌دهی روش انجام کار بوده است؛ از تعریف ترتیب مونتاژ و ساختار مواد محصول تا برنامه‌ریزی فعالیت‌ها، دستورالعمل‌ها، فرم‌ها، آزمون و آموزش کارکنان. در کنار این تجربه عملیاتی، ابزارهای نرم‌افزاری پشتیبان تولید و بهای تمام‌شده نیز معرفی شده‌اند.",
+      "value": "این تجربه برای کسب‌وکارهای تولیدی در تعریف روش کار، استانداردسازی عملیات، شفاف‌سازی مراحل تولید، طراحی ابزارهای ثبت و پیگیری و آموزش تیم اجرایی قابل استفاده است."
     },
     "en": {
       "title": "Manufacturing & operations",
-      "summary": "Workflow, production, warehousing, procurement, quality, costing and supporting systems.",
-      "intro": "Executive responsibilities at Tozin Sadr have combined coordination of operational functions, planning and performance follow-up with work on business support systems. Production and costing software experience is presented in that context.",
-      "value": "For manufacturing owners, this perspective can support bottleneck diagnosis, improvement priorities, material and information flow, and clearer reporting and software requirements."
+      "summary": "Production process design and standardization, work scheduling, assembly, testing and staff training.",
+      "intro": "At Tozin Sadr, part of my production and operations responsibilities has involved designing and organizing how work is performed, from assembly sequences and product material structures to work scheduling, instructions, forms, testing and staff training. Production and costing software are presented alongside this practical operational experience.",
+      "value": "For manufacturing businesses, this experience supports work-method definition, process standardization, clearer production stages, practical recording and follow-up tools, and operator training."
     },
-    "notes": [],
+    "notes": [
+      {
+        "fa": {
+          "title": "تعریف روند مونتاژ و ساختار محصول (BOM)",
+          "text": "تعریف مراحل و ترتیب مونتاژ محصولات و فهرست مواد و قطعات موردنیاز (Bill of Materials)، برای مشخص شدن اجزای محصول و مسیر انجام کار در تولید."
+        },
+        "en": {
+          "title": "Assembly sequence and bill of materials (BOM)",
+          "text": "Defining product assembly stages and sequences and the required material and component lists (BOM), making product structure and production steps explicit."
+        }
+      },
+      {
+        "fa": {
+          "title": "زمان‌بندی کار و دستورالعمل‌های تولید",
+          "text": "زمان‌بندی فعالیت‌های تولید، تدوین دستورالعمل انجام کار و مشخص کردن روش اجرای مراحل مونتاژ و آزمون، به‌منظور ایجاد روشی مشخص و قابل تکرار."
+        },
+        "en": {
+          "title": "Work scheduling and production instructions",
+          "text": "Scheduling production activities, preparing work instructions and defining how assembly and testing steps are performed, with the aim of making work consistent and repeatable."
+        }
+      },
+      {
+        "fa": {
+          "title": "طراحی فرایند، فرم‌ها و پیگیری آزمون",
+          "text": "طراحی فرایندها و فرم‌های موردنیاز تولید، تعریف روند انجام و پیگیری آزمون‌های محصول و ثبت اطلاعات مرتبط با مراحل کار. این فعالیت‌ها در فرایندهای تولید اجرا شده‌اند."
+        },
+        "en": {
+          "title": "Process and form design, test follow-up",
+          "text": "Designing production workflows and forms, defining product testing and follow-up procedures, and recording information associated with work stages. These activities have been implemented in production processes."
+        }
+      },
+      {
+        "fa": {
+          "title": "آموزش و انتقال روش کار",
+          "text": "آموزش کارکنان برای اجرای دستورالعمل‌ها، انجام مراحل مونتاژ و آزمون مطابق روش تعریف‌شده و انتقال دانش اجرایی به تیم تولید."
+        },
+        "en": {
+          "title": "Training and knowledge transfer",
+          "text": "Training production staff to follow work instructions and perform assembly and testing according to the defined methods, transferring operational know-how to the team."
+        }
+      }
+    ],
     "groups": [
       {
         "fa": "سیستم‌های پشتیبان عملیات",

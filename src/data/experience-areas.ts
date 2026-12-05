@@ -78,7 +78,8 @@ export const experienceAreas = [
         "fa": "نمونه عملی استقرار سیستم",
         "en": "Practical system implementation",
         "slugs": [
-          "navakhodro-crm"
+          "navakhodro-crm",
+          "sadr-payamgostar"
         ]
       }
     ],

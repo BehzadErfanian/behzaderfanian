@@ -102,6 +102,46 @@ export const projects:Project[] = [
       "status": "Operational deployment; 2.5+ years of use as of December 2026"
     }
   },
+  {
+  "slug": "sadr-payamgostar",
+  "category": "business",
+  "tags": [
+    "BPM",
+    "PayamGostar CRM",
+    "Sepidar Integration",
+    "Product Traceability"
+  ],
+  "fa": {
+    "title": "توزین صدر؛ سیستم‌سازی بین‌واحدی در بستر CRM پیام‌گستر",
+    "summary": "تحلیل و طراحی فرایندهای سازمانی، سفارشی‌سازی فرم‌ها و گردش کار پیام‌گستر، ردیابی محصولات و یکپارچه‌سازی با سپیدار.",
+    "context": "نیاز یک شرکت تولیدی صرفاً مدیریت فروش نیست؛ اطلاعات مشتری، نماینده، محصول، گارانتی، خدمات و عملیات داخلی باید در طول چرخه کار قابل پیگیری باشند. در توزین صدر، امکانات موجود پیام‌گستر برای پاسخ‌گویی به همین نیازهای بین‌واحدی متناسب‌سازی شدند.",
+    "role": "منطق کسب‌وکار، دسته‌بندی‌ها، قواعد، فرم‌ها و گردش کار را براساس نیاز واقعی توزین صدر تحلیل، طراحی و در بستر امکانات موجود پیام‌گستر سفارشی‌سازی و پیاده‌سازی کردم. پیام‌گستر و ابزارهای طراحی و یکپارچه‌سازی آن محصول توسعه‌یافته توسط شرکت سازنده‌اند؛ نقش من توسعه نرم‌افزار CRM یا موتور گردش کار از ابتدا نبود.",
+    "scope": [
+      "فروش و شبکه نمایندگان: دسته‌بندی لیدها و نمایندگان، فرصت فروش، قیمت‌گذاری چندسطحی و گردش تأیید پیش‌فاکتور",
+      "یکپارچه‌سازی با سپیدار: انتقال خودکار مشتریان، پیش‌فاکتورهای تأییدشده و اطلاعات مالی مرتبط با خدمات پس از فروش",
+      "شناسنامه محصول و ردیابی بر مبنای شماره سریال: ورود به انبار، حواله ارسال، دریافت‌کننده، گارانتی و سوابق خدمات",
+      "مدیریت خدمات پس از فروش و نظرسنجی‌های چندمرحله‌ای فروش و خدمات",
+      "سفارشی‌سازی فرم‌ها و گردش کار مالی، اداری، منابع انسانی، تولید، خرید و انبار"
+    ],
+    "result": "فرایندهای شرح‌داده‌شده در حال استفاده‌اند و اطلاعات و درخواست‌های مرتبط در بستر مشترک ثبت و پیگیری می‌شوند. در این فرایندها، اتکا به فایل‌های پراکنده اکسل و پیام‌های خارج از سیستم جای خود را به گردش کار و سوابق متمرکز داده است. انتقال خودکار اطلاعات به سپیدار نیز نیاز به ثبت مجدد همان اطلاعات را در مسیرهای تعریف‌شده برطرف می‌کند.",
+    "status": "در بهره‌برداری عملیاتی"
+  },
+  "en": {
+    "title": "Tozin Sadr — cross-functional business systems on PayamGostar CRM",
+    "summary": "Business process analysis and design, customized PayamGostar forms and workflows, product traceability and integration with Sepidar accounting.",
+    "context": "A manufacturer needs more than sales management: customer, dealer, product, warranty, service and internal operations information must remain traceable across the work lifecycle. At Tozin Sadr, existing PayamGostar capabilities were adapted to those cross-functional needs.",
+    "role": "I analyzed and designed the business logic, classifications, rules, forms and workflows around Tozin Sadr’s needs, and configured and implemented them using existing PayamGostar capabilities. PayamGostar and its design and integration tools are products of their vendor; I did not develop the CRM or workflow engine from scratch.",
+    "scope": [
+      "Sales and dealer network: lead and dealer classification, sales opportunities, tiered pricing and quotation approval workflows",
+      "Sepidar integration: automatic transfer of customer records, approved quotations and after-sales financial information",
+      "Serial-number-based product history and traceability: warehouse entry, dispatch document, recipient, warranty and service history",
+      "After-sales service management and multi-stage sales and service surveys",
+      "Customized forms and workflows across finance, administration, HR, production, purchasing and warehousing"
+    ],
+    "result": "The described processes are in operational use, with associated information and requests recorded and tracked in a common environment. Within these processes, centralized workflows and records have replaced reliance on scattered spreadsheets and off-system messages. Automatic transfers to Sepidar also remove the need to re-enter the same information in the defined workflows.",
+    "status": "In operational use"
+  }
+},
   {slug:'navakhodro-marketing',category:'data',tags:['Digital Marketing','SEO','Campaigns'],linkedin:true,
     fa:{title:'نواخودرو؛ مدیریت دیجیتال مارکتینگ',summary:'هدایت وب‌سایت، SEO، تبلیغات آنلاین و تحلیل عملکرد بازاریابی.',context:'حضور دیجیتال یک کسب‌وکار خودرویی باید میان وب‌سایت، کمپین و شبکه‌های اجتماعی هماهنگ باشد و با شاخص‌های روشن بررسی شود.',role:'مدیر دیجیتال مارکتینگ نواخودرو شمال، اوت ۲۰۲۴ تا فوریهٔ ۲۰۲۶.',scope:['هدایت توسعه و بهینه‌سازی وب‌سایت','برنامه‌ریزی و بهینه‌سازی تبلیغات و SEO','هماهنگی شبکه‌های اجتماعی و تحلیل KPIها'],result:'تجربهٔ مدیریت اجرای بازاریابی و اتصال تصمیم‌های کمپین به داده و عملکرد.',status:'سابقهٔ حرفه‌ای؛ ۲۰۲۴–۲۰۲۶'},
     en:{title:'Navakhodro — digital marketing leadership',summary:'Leading website development, SEO, online advertising and marketing performance analysis.',context:'Automotive digital marketing needs coordinated websites, campaigns and social channels, examined through clear performance measures.',role:'Digital Marketing Manager at Navakhodro Shomal, August 2024 to February 2026.',scope:['Website development and optimization','Online campaign planning, optimization and SEO','Social media coordination and KPI analysis'],result:'Practical leadership of marketing execution, connecting campaign decisions with data and performance.',status:'Professional engagement; 2024–2026'}},

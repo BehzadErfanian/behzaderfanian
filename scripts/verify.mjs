@@ -26,7 +26,7 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
  if(canonical){const expected='https://behzaderfanian.ir'+(english?'/en/':'/');assert.ok(canonical.startsWith(expected));const alternate=html.match(new RegExp(`hreflang="${english?'fa':'en'}" href="([^"]+)"`))?.[1];assert.ok(alternate);const counterpart=resolve(root,new URL(alternate).pathname.replace(/^\//,''),'index.html');await stat(counterpart);}
 }
-assert.equal(pages,101,'100 bilingual pages plus 404');
+assert.equal(pages,103,'102 bilingual pages plus 404');
 assert.equal((await readFile(resolve(root,'CNAME'),'utf8')).trim(),'behzaderfanian.ir');
 await stat(resolve(root,'.nojekyll'));
 await stat(resolve(root,'sitemap-index.xml'));
@@ -54,7 +54,7 @@ for(const languageRoot of ['', 'en/']) {
  assert.equal((homePage.match(/class="portfolio-card"/g)||[]).length,3,'Three featured cases on home');
  assert.equal((catalog.match(/data-experience-area=/g)||[]).length,7,'Seven experience areas');
  assert.equal((homePage.match(/data-experience-area=/g)||[]).length,7,'Seven experience areas on home');
- const expectedProjects=["scale-product-design","electronics-firmware","sadr-scales","sadr-pos-scale-sdk","sadr-pos-scale","sadr-scales-integration","sadr-costing","sadr-production","sadr-retail-platform","sadr-scale-simulator","sadr-pos-integration-lab","sadr-scale-file-lab","pos-protocol-lab","sadr-license-manager","sadr-scale-manager","sadr-rfid-checkout","navexa","navakhodro-crm","navakhodro-marketing","pikapak-analytics","business-analytics-okr","technical-training"];
+ const expectedProjects=["scale-product-design","electronics-firmware","sadr-scales","sadr-pos-scale-sdk","sadr-pos-scale","sadr-scales-integration","sadr-costing","sadr-production","sadr-retail-platform","sadr-scale-simulator","sadr-pos-integration-lab","sadr-scale-file-lab","pos-protocol-lab","sadr-license-manager","sadr-scale-manager","sadr-rfid-checkout","navexa","navakhodro-crm","sadr-payamgostar","navakhodro-marketing","pikapak-analytics","business-analytics-okr","technical-training"];
  const seen=[];
  for(const id of ["consulting-experience","business-systems","product-engineering","software-technology","operations","data-marketing","training-enablement"]){
   const route='projects/areas/'+id+'/';
@@ -69,7 +69,7 @@ for(const languageRoot of ['', 'en/']) {
    assert.ok(detail.includes('/'+languageRoot+route),'Original project linked back to area '+projectSlug);
   }
  }
- assert.deepEqual(seen.sort(),expectedProjects.sort(),'All 22 original projects assigned exactly once');
+ assert.deepEqual(seen.sort(),expectedProjects.sort(),'All 23 projects assigned exactly once');
  for(const featured of ['scale-product-design','sadr-scales','navakhodro-crm']){
   const href='/'+languageRoot+'projects/'+featured+'/';
   assert.ok(homePage.includes(href),'Featured project linked on home: '+featured);
@@ -87,6 +87,17 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(crm,/۱۵۰|150/,'CRM organization size');
  for(const image of ['lead-registration','follow-up-dashboard','sales-workflow']){assert.match(crm,new RegExp(image+'\\.webp'));await stat(resolve(root,'assets/projects/navakhodro-crm/'+image+'.webp'));}
  assert.match(experience,/navakhodro-crm/,'CRM linked from career');
+ assert.match(experience,/sadr-payamgostar/,'PayamGostar linked from career');
+ const payam=await readFile(resolve(root,languageRoot,'projects/sadr-payamgostar/index.html'),'utf8');
+ assert.match(payam,/پیام‌گستر|PayamGostar/);
+ assert.match(payam,/سپیدار|Sepidar/);
+ assert.match(payam,/نقش من توسعه نرم‌افزار CRM یا موتور گردش کار از ابتدا نبود|I did not develop the CRM or workflow engine from scratch/,'Vendor platform attribution');
+ for(const image of ['organizational-forms','workflow-designer','financial-sync','after-sales-form']){
+  assert.ok(payam.includes('/assets/projects/sadr-payamgostar/'+image+'.webp'),'PayamGostar gallery '+image);
+  await stat(resolve(root,'assets/projects/sadr-payamgostar/'+image+'.webp'));
+ }
+ const systemsService=await readFile(resolve(root,languageRoot,'services/digital-transformation/index.html'),'utf8');
+ assert.ok(systemsService.includes('/'+languageRoot+'projects/sadr-payamgostar/'),'PayamGostar linked from systems service');
  await stat(resolve(root,languageRoot,'projects/electronics-firmware/index.html'));
  await stat(resolve(root,languageRoot,'projects/scale-product-design/index.html'));
 }

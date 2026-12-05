@@ -68,3 +68,16 @@ SadrCosting and SadrProduction public case descriptions are based on their repos
 ## Software and technology portfolio
 
 Phase 6 public descriptions were expanded from repository README and relevant status/model/architecture documents. Keep source implementation, historical test evidence, published preview, stable releases and actual production acceptance distinct. Public SDK and integration links are retained; do not publish private repository links, security internals, protocol layouts, access information or infrastructure addresses. Navexa main documentation is historical and inconsistent across milestones, so the public description makes no claim about current deployment versions. Existing project routes and the featured Sadr Scales case are unchanged.
+
+## Final acceptance checklist (initial public portfolio)
+
+1. `npm run check` then `npm run release`; confirm 103 pages, 102 canonical URLs in sitemap, bilingual alternatives, unique titles/descriptions, structured data and noindex 404. The legacy sitemap URL and Google verification meta stay unchanged.
+2. Preview locally on desktop and mobile (320, 375, 768 and 1280 px recommended), check keyboard navigation, menu, RTL/LTR, all three featured cases and the seven experience areas. Review actual public photos and redacted screenshots. Check the consulting CTA and WhatsApp draft without sending it.
+3. Commit source and generated output on the approved branch, merge into main and push; do not edit generated HTML, change DNS or add workflows.
+4. Confirm Pages deployment and HTTPS on both language home pages; check sitemap.xml and 404. Measure Lighthouse/Core Web Vitals on the deployed site; investigate real issues rather than claiming an unmeasured score.
+5. In the owner's existing Search Console property, check verification, submit or recheck https://behzaderfanian.ir/sitemap.xml, inspect representative FA/EN URLs and monitor indexing. Verification metadata is present but property status and indexed coverage are not established from source. No Analytics SDK or tracking is added without a separate owner decision; WhatsApp remains the sole contact flow.
+6. Mark the initial release accepted only after these checks. Keep future content and optimization in ROADMAP rather than creating speculative projects.
+
+### WhatsApp inquiry form
+
+The bilingual inquiry form uses browser-only editable controls and a submit-time message builder. Its sole submitted field is the prepared `text` to the existing WhatsApp number. No account, backend, persistence, analytics or automatic chat send. Without JavaScript the disabled form has a separate working direct WhatsApp link. Acceptance: type Persian/English, multiline text and special characters; continue to WhatsApp and check the draft, without sending it. Check keyboard navigation and mobile. Review privacy wording; WhatsApp receives the prepared text when the user chooses to continue, even before they send a chat message.

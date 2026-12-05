@@ -709,8 +709,44 @@ export const projects:Project[] = [
   "result": "A body of practical work turning data into analysis, dashboards and decisions, and applying AI to automate activities. It is not presented as one client case or a claim of quantified impact or fully autonomous agents.",
   "status": "Analytical and solution-development experience"
 }},
-  {slug:'technical-training',category:'training',tags:['Technical Training','Knowledge Transfer','Product Support'],linkedin:true,
-    fa:{title:'آموزش فنی نمایندگان و انتقال دانش محصول',summary:'آموزش نمایندگان شرکت و پیوند دانش مهندسی با استفاده و پشتیبانی محصول.',context:'کیفیت محصول به توانایی تیم و شبکهٔ نمایندگان در استفاده، تنظیم و پشتیبانی آن هم وابسته است.',role:'تدریس دوره‌های آموزشی نمایندگان شرکت؛ نمونه‌های سال‌های ۲۰۱۴ و ۲۰۱۵ در سوابق لینکدین ثبت شده‌اند.',scope:['آموزش فنی محصول و ارتباط با نمایندگان','تبدیل دانش مهندسی به محتوای قابل استفاده','توجه به نیازهای بهره‌برداری و پشتیبانی'],result:'تجربهٔ انتقال دانش در کنار طراحی محصول و توسعهٔ نرم‌افزار.',status:'تجربهٔ آموزش فنی'},
-    en:{title:'Technical training & product knowledge transfer',summary:'Training company representatives, connecting engineering knowledge to product use and support.',context:'Product quality also depends on the ability of teams and representatives to use, configure and support it.',role:'Teaching company representative courses, with 2014 and 2015 examples recorded in the LinkedIn experience media.',scope:['Product-focused technical training','Turning engineering knowledge into usable guidance','Attention to operating and support needs'],result:'Knowledge-transfer experience alongside product design and software development.',status:'Technical training experience'}},
+  {
+  "slug": "technical-training",
+  "category": "training",
+  "tags": [
+    "Technical Training",
+    "Knowledge Transfer",
+    "Production Training",
+    "CRM Enablement"
+  ],
+  "linkedin": true,
+  "fa": {
+    "title": "آموزش فنی، سازمانی و انتقال دانش",
+    "summary": "تجربه آموزش نمایندگان، کارکنان تولید و کاربران سیستم‌های سازمانی در کنار توسعه محصول و استقرار فرایند.",
+    "context": "توسعه محصول یا استقرار سیستم با تحویل ابزار پایان نمی‌یابد. تیم اجرایی باید قابلیت‌ها، مسئولیت‌ها و روش انجام کار را بشناسد تا بتواند از راهکار استفاده کند.",
+    "role": "آموزش فنی محصول به کارکنان و نمایندگان توزین صدر، آموزش روش مونتاژ و آزمون به کارکنان تولید، و آموزش کاربران در مسیر استقرار CRM ایده‌آل نواخودرو. نمونه دوره‌های نمایندگان در سال‌های ۲۰۱۴ و ۲۰۱۵ در سوابق حرفه‌ای ثبت شده‌اند.",
+    "scope": [
+      "آموزش قابلیت‌های محصول و نحوه استفاده و پشتیبانی به واحدها و نمایندگان",
+      "آموزش کارکنان تولید براساس روند مونتاژ، دستورالعمل کار و آزمون",
+      "توضیح فرایندها و نقش‌ها به کاربران CRM و همراهی با اصلاح تدریجی سیستم",
+      "انتقال دانش مهندسی و سازمانی متناسب با نیاز واقعی مخاطبان"
+    ],
+    "result": "آموزش بخشی از انتقال راهکار به تیم اجرایی بوده است؛ از محصولات تولیدی تا فرایندهای سازمانی. این تجربه پشتوانه طراحی آموزش کاربردی متناسب با مسئله کسب‌وکار است.",
+    "status": "تجربه آموزش فنی و سازمانی"
+  },
+  "en": {
+    "title": "Technical and organizational training & knowledge transfer",
+    "summary": "Training representatives, production staff and business-system users alongside product development and process deployment.",
+    "context": "Product development and system rollout do not end with tool delivery. Operating teams need to understand capabilities, responsibilities and work methods to use a solution.",
+    "role": "Technical product training for Tozin Sadr staff and representatives, assembly and test training for production staff, and user training during the Navakhodro Ideal CRM rollout. Representative training examples from 2014 and 2015 are recorded in the professional profile.",
+    "scope": [
+      "Product capabilities, operation and support training for teams and representatives",
+      "Training production staff in assembly sequences, work instructions and testing",
+      "Explaining workflows and responsibilities to CRM users and supporting iterative improvements",
+      "Transferring engineering and organizational knowledge suited to participants’ actual needs"
+    ],
+    "result": "Training has formed part of handing solutions over to operating teams, from manufactured products to organizational processes. It underpins practical learning designed around business needs.",
+    "status": "Technical and organizational training experience"
+  }
+},
 ];
 export const projectSource=(p:Project)=>p.publicUrl||(p.linkedin?linkedin:undefined);

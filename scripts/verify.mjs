@@ -1,18 +1,46 @@
 import assert from 'node:assert/strict';
+import {buildConsultingMessage} from '../src/data/consulting-message.mjs';
+for(const [template,values] of [['سلام\nنام من:\nکسب‌وکار / سازمان:\nخلاصهٔ مسئله:\nزمان مناسب برای ارتباط:',['علی','شرکت & همکاران','خط اول\nخط دوم + ۱۰۰٪','شنبه']],['Hello\nMy name:\nBusiness / organization:\nThe challenge:\nA suitable time to connect:',[' Jane ','A & B','Line 1\nLine 2 + 100%','']]]){
+ const filled=buildConsultingMessage(template,values);
+ for(const value of values.filter(v=>v.trim())) assert.ok(filled.includes(value.trim()));
+ const url=new URL('https://wa.me/989126154385');url.searchParams.set('text',filled);assert.equal(url.searchParams.get('text'),filled);
+ assert.equal(buildConsultingMessage(template,['','','','']),template,'Empty inquiry retains default template');
+}
 import {readFile,readdir,stat} from 'node:fs/promises';
-import {resolve,dirname} from 'node:path';
+import {resolve,dirname,relative,sep} from 'node:path';
 const root=resolve('dist');
 const files=[];
 async function walk(dir){for(const e of await readdir(dir,{withFileTypes:true})){const f=resolve(dir,e.name);if(e.isDirectory())await walk(f);else files.push(f);}}
 await walk(root);
 let pages=0,links=0;
+const canonicalUrls=new Set(),titles=new Set(),descriptions=new Set();
+const siteOrigin='https://behzaderfanian.ir';
 for(const file of files.filter(f=>f.endsWith('.html'))){
  const html=await readFile(file,'utf8'); pages++;
  const is404=file===resolve(root,'404.html'); const english=file.includes(`${resolve(root,'en')}`);
  assert.match(html,new RegExp(`<html[^>]*lang="${english?'en':'fa'}"`),file+' language');
  assert.match(html,new RegExp(`dir="${english?'ltr':'rtl'}"`),file+' direction');
  assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1,file+' h1');
- if(!is404){assert.match(html,/rel="canonical"/);assert.match(html,/hreflang="fa"/);assert.match(html,/hreflang="en"/);}
+ if(is404){assert.match(html,/name="robots" content="noindex,follow"/);assert.doesNotMatch(html,/rel="canonical"/);}
+ else {
+  const route='/'+relative(root,file).split(sep).join('/').replace(/index\.html$/,'');
+  const expected=siteOrigin+route;
+  const faRoute=english?route.replace(/^\/en\//,'/'):route;
+  const enRoute='/en'+faRoute;
+  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
+  assert.equal(canonical,expected,file+' self canonical');
+  for(const [language,url] of [['fa',siteOrigin+faRoute],['en',siteOrigin+enRoute],['x-default',siteOrigin+faRoute]]){
+   assert.equal(html.match(new RegExp('rel="alternate" hreflang="'+language+'" href="([^"]+)"'))?.[1],url,file+' '+language+' alternate');
+  }
+  const title=html.match(/<title>([^<]+)<\/title>/)?.[1],description=html.match(/name="description" content="([^"]+)"/)?.[1];
+  assert.ok(title?.trim(),file+' title');assert.ok(description?.trim(),file+' description');
+  assert.ok(!titles.has(title),file+' duplicate title');titles.add(title);
+  assert.ok(!descriptions.has(description),file+' duplicate description');descriptions.add(description);
+  assert.equal(html.match(/property="og:url" content="([^"]+)"/)?.[1],expected,file+' OG URL');
+  const rawSchema=html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
+  assert.ok(rawSchema,file+' structured data');const schema=JSON.parse(rawSchema);assert.equal(schema.url,expected);assert.equal(schema.inLanguage,english?'en':'fa');
+  assert.ok(!canonicalUrls.has(canonical),file+' duplicate canonical');canonicalUrls.add(canonical);
+ }
  assert.doesNotMatch(html,/fonts\.googleapis|googletagmanager|google-analytics|localhost|TODO|Lorem ipsum/);
  for(const m of html.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)){
   const url=m[1].replaceAll('&amp;','&');
@@ -29,7 +57,13 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
 assert.equal(pages,103,'102 bilingual pages plus 404');
 assert.equal((await readFile(resolve(root,'CNAME'),'utf8')).trim(),'behzaderfanian.ir');
 await stat(resolve(root,'.nojekyll'));
-await stat(resolve(root,'sitemap-index.xml'));
+const sitemapIndex=await readFile(resolve(root,'sitemap-index.xml'),'utf8');
+ assert.match(sitemapIndex,/https:\/\/behzaderfanian\.ir\/sitemap-0\.xml/);
+ const sitemap=await readFile(resolve(root,'sitemap-0.xml'),'utf8');
+ const sitemapUrls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+ assert.deepEqual(sitemapUrls.sort(),[...canonicalUrls].sort(),'Sitemap exactly matches indexable canonical pages');
+ assert.equal(await readFile(resolve(root,'sitemap.xml'),'utf8'),sitemap,'Legacy sitemap preserved');
+ assert.match(await readFile(resolve(root,'robots.txt'),'utf8'),/Sitemap: https:\/\/behzaderfanian\.ir\/sitemap\.xml/);
 const home=await readFile(resolve(root,'index.html'),'utf8');
 for(const anchor of ['home','about','expertise','work','contact']) assert.ok(home.includes(`id="${anchor}"`),'Legacy anchor '+anchor);
 for(const languageRoot of ['', 'en/']) {
@@ -43,6 +77,19 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(advisory,/https:\/\/wa\.me\//,'Advisory WhatsApp CTA');
  const consulting=await readFile(resolve(root,languageRoot,'consulting/index.html'),'utf8');
  assert.match(consulting,/services\/client-side-advisory\//,'Consulting link to advisory');
+ assert.match(consulting,/<section[^>]*class="consulting-intro-grid"[^>]*aria-labelledby="consulting-title"/,'Full-width consulting introduction');
+ assert.match(consulting,/<h1[^>]*id="consulting-title"/);
+ assert.match(consulting,/<img[^>]*class="consulting-intro-portrait"[^>]*src="\/assets\/consulting-portrait\.webp"/,'Dedicated consulting portrait layout');
+ assert.match(consulting,/<form[^>]*id="consulting-message-form"[^>]*action="https:\/\/wa\.me\/989126154385"[^>]*method="get"[^>]*target="_blank"/,'WhatsApp-only form destination');
+ for(const id of ['consulting-name','consulting-business','consulting-challenge','consulting-time']){
+  assert.match(consulting,new RegExp('<label[^>]*for="'+id+'"'));
+  assert.match(consulting,new RegExp('<(?:input|textarea)[^>]*id="'+id+'"[^>]*data-consulting-field'));
+ }
+ assert.match(consulting,/<textarea[^>]*id="consulting-challenge"/);
+ const formMarkup=consulting.match(/<form[^>]*id="consulting-message-form"[^>]*>[\s\S]*?<\/form>/)?.[0]||'';
+ assert.deepEqual([...formMarkup.matchAll(/<(?:input|textarea|button|select)\b[^>]*\bname="([^"]+)"/g)].map(m=>m[1]),['text'],'Only message text submitted');
+ assert.match(consulting,/<button[^>]*type="submit"[^>]*data-whatsapp="consulting"/);
+
  const learning=await readFile(resolve(root,languageRoot,'learning/index.html'),'utf8');
  assert.equal((learning.match(/class="course-card"/g)||[]).length,20,'All 20 courses must be present');
  assert.equal((learning.match(/Listed as ongoing|در پروفایل: در حال تحصیل/g)||[]).length,1,'Only AI remains listed as ongoing');
@@ -141,6 +188,14 @@ for(const languageRoot of ['', 'en/']) {
   const page=await readFile(resolve(root,languageRoot,'services/'+slug+'/index.html'),'utf8');
   assert.ok(page.includes('/'+languageRoot+'projects/areas/data-marketing/'),'Service link to data experience '+slug);
  }
+ const management=await readFile(resolve(root,languageRoot,'projects/areas/business-systems/index.html'),'utf8');
+ assert.match(management,/ساختار سازمانی|Organizational structure/i);
+ assert.match(management,/مدیریت پیمانکاران|Contractor management/i);
+ const trainingArea=await readFile(resolve(root,languageRoot,'projects/areas/training-enablement/index.html'),'utf8');
+ assert.match(trainingArea,/آموزش کارکنان تولید|Production staff training/i);
+ assert.match(trainingArea,/آموزش کاربران سیستم‌های سازمانی|Business-system user training/i);
+ const trainingService=await readFile(resolve(root,languageRoot,'services/training/index.html'),'utf8');
+ assert.ok(trainingService.includes('/'+languageRoot+'projects/areas/training-enablement/'));
  const productPage=await readFile(resolve(root,languageRoot,'projects/scale-product-design/index.html'),'utf8');
  assert.equal((productPage.match(/data-product-model=/g)||[]).length,5,'Five actual products');
  for(const model of [{"file":"vista-70-plus","url":"https://sadrgroup.ir/product/70-vista-pl/"},{"file":"lsg-19","url":"https://sadrgroup.ir/product/lsg-19/"},{"file":"t-plus","url":"https://sadrgroup.ir/product/t-plus/"},{"file":"lsg-24d","url":"https://sadrgroup.ir/product/lsg-24-d/"},{"file":"kara-2000","url":"https://sadrgroup.ir/product/kara-2000/"}]) {

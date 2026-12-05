@@ -67,12 +67,105 @@ export const projects:Project[] = [
   {slug:'sadr-scales-integration',category:'software',tags:['POS / ERP','C# SDK','SQL'],publicUrl:'https://github.com/BehzadErfanian/SadrScales-Integration',
     fa:{title:'Sadr Scales Integration؛ اتصال POS و ERP',summary:'SDK و مستندات عمومی اتصال نرم‌افزارهای POS، ERP و حسابداری به Sadr Scales.',context:'یکپارچه‌سازی به قراردادی روشن برای تبادل کالا و فروش و تعیین مسئولیت هر سیستم نیاز دارد.',role:'ارائه و نگهداری مجموعهٔ یکپارچه‌سازی، همراه با توزین صدر؛ مطابق معرفی عمومی مخزن.',scope:['SDK، قرارداد SQL و راهنمای شروع','نمونهٔ C#، نمونه‌های SQL و مستندات سازگاری','تفکیک ارتباط نرم‌افزار سازمانی از پروتکل اختصاصی دستگاه'],result:'مسیر مستند برای توسعه‌دهنده و مرز روشن میان نرم‌افزار فروشگاهی، Sadr Scales و ارتباط دستگاه.',status:'پروژهٔ عمومی'},
     en:{title:'Sadr Scales Integration — POS & ERP connectivity',summary:'Public SDK and documentation connecting POS, ERP and accounting software to Sadr Scales.',context:'Integration needs a clear catalog and sales contract, with explicit responsibility for each system.',role:'Providing and maintaining the integration toolkit with Tozin Sadr, as attributed in the public repository.',scope:['SDK, SQL contract and getting-started guide','C# sample, SQL recipes and compatibility documentation','Separating enterprise integration from proprietary device communication'],result:'A documented developer path and clear boundaries between business applications, Sadr Scales and device connectivity.',status:'Public project'}},
-  {slug:'sadr-costing',category:'business',tags:['Costing','BOM','Business Systems'],
-    fa:{title:'SadrCosting؛ بهای تمام‌شده و قیمت‌گذاری',summary:'سیستم داخلی تحلیل هزینهٔ محصولات و قیمت‌گذاری قطعات خدماتی.',context:'ساختار چندسطحی محصول، تغییر قیمت مواد و نیاز به بازنگری قیمت‌ها، محاسبهٔ هزینه را به مسئله‌ای داده‌محور تبدیل می‌کند.',role:'توسعهٔ ابزار نرم‌افزاری با پیوند منطق هزینه، ساختار محصول و نیاز مدیریتی.',scope:['محاسبهٔ هزینه بر پایهٔ BOM و داده‌های مرجع','پیگیری تغییر قیمت و بازنگری اطلاعات هزینه','گزارش مدیریتی و خروجی‌های مناسب استفادهٔ سازمانی'],result:'ساختاری برای مرور هزینه و پشتیبانی از تصمیم قیمت‌گذاری، با توجه به نیاز مدیر و کاربر مالی.',status:'ابزار داخلی سازمانی'},
-    en:{title:'SadrCosting — product costing & pricing',summary:'An internal system for product cost analysis and service-parts pricing.',context:'Multi-level product structures, changing material prices and periodic price reviews create a data-intensive costing problem.',role:'Developing software that connects cost logic, product structure and management needs.',scope:['Cost calculations based on BOM and reference data','Price changes and cost information review','Management reporting and practical business exports'],result:'A structured basis for cost review and pricing decisions, designed around management and finance users.',status:'Internal business tool'}},
-  {slug:'sadr-production',category:'business',tags:['Production Planning','BOM','Materials'],
-    fa:{title:'SadrProduction؛ برنامه‌ریزی مواد و تولید',summary:'سامانهٔ برنامهٔ تولید، نیاز مواد و شناسایی کسری قطعات.',context:'تبدیل تعداد محصول برنامه‌ریزی‌شده به نیاز واقعی قطعه و کسری مواد، به اتصال فرمول تولید، موجودی و اطلاعات خرید نیاز دارد.',role:'طراحی و توسعهٔ سامانه با اتکا به شناخت عملیات و برنامه‌ریزی تولید.',scope:['برنامهٔ تولید و انتخاب فرمول محصول','محاسبهٔ نیاز مواد و کسری بر پایهٔ BOM و موجودی','ثبت سابقهٔ محاسبات و طراحی مسیر توسعهٔ کنترل تولید'],result:'هستهٔ برنامه‌ریزی مواد در کد پیاده‌سازی شده است؛ اعتبارسنجی در محیط واقعی و مراحل بعدی توسعه، جدا از این معرفی هستند.',status:'MVP؛ در انتظار اعتبارسنجی عملیاتی'},
-    en:{title:'SadrProduction — materials & production planning',summary:'Production plans, material requirements and component shortage analysis.',context:'Translating planned product quantities into component demand requires production formulas, stock and purchase information.',role:'Designing and developing the system around practical knowledge of production operations and planning.',scope:['Production plans and product-formula selection','BOM- and stock-based material demand and shortages','Historical calculation snapshots and a staged production-control roadmap'],result:'The material-planning core is implemented in code; real-environment validation and later phases remain separate development work.',status:'MVP; operational validation pending'}},
+  {
+  "slug": "sadr-costing",
+  "category": "business",
+  "tags": [
+    "Custom Software",
+    "C# / .NET",
+    "SQL Server",
+    "Sepidar Integration",
+    "Product Costing",
+    "BOM"
+  ],
+  "fa": {
+    "title": "SadrCosting؛ محاسبه بهای تمام‌شده و قیمت‌گذاری",
+    "summary": "نرم‌افزار اختصاصی توزین صدر برای محاسبه بهای تمام‌شده محصولات، مدیریت مبانی قیمت، قیمت‌گذاری قطعات خدماتی و گزارش‌های مدیریتی، متصل به سپیدار.",
+    "context": "تغییر قیمت مواد اولیه، نرخ ارز و ساختار چندسطحی محصولات، بازنگری بهای تمام‌شده و قیمت فروش را دشوار می‌کند. نیاز شرکت، محاسباتی متناسب با قواعد هزینه و قیمت‌گذاری خودش بود که اطلاعات کالا، فرمول ساخت و خریدهای ثبت‌شده در سپیدار را بدون ورود مجدد داده به کار گیرد. این برنامه مکمل سیستم مالی است، نه جایگزین آن.",
+    "role": "تحلیل نیازهای مالی و تولید، طراحی قواعد محاسباتی و توسعه نرم‌افزار اختصاصی با C# و .NET، WinForms و SQL Server؛ اتصال مستقیم فقط‌خواندنی به داده‌های سپیدار و نگهداری اطلاعات تکمیلی در پایگاه داده مستقل برنامه.",
+    "scope": [
+      "مبانی قیمت مواد اولیه: خواندن کالاها، فرمول‌های تولید و آخرین قیمت و تاریخ خرید از سپیدار؛ ثبت استعلام ریالی یا دلاری، انتخاب مبنای قیمت و حفظ سابقه اصلاحات و منبع قیمت.",
+      "مدیریت قیمت و نرخ ارز: محاسبه ریالی اقلام دلاری با نرخ ارز انتخابی، بررسی قدمت قیمت ریالی، نمایش اقلام نیازمند بازنگری و هشدار برای اطلاعات ناقص.",
+      "محاسبه چندسطحی BOM: انتخاب نسخه فرمول ساخت، تفکیک اقلام خریدنی و نیمه‌ساخته، بازکردن بازگشتی ساختار محصول و احتساب هزینه مونتاژ نیمه‌ساخته‌ها.",
+      "بهای تمام‌شده و قیمت فروش: محاسبه هزینه مواد، سربار تولید، مالیات، سود و حداقل قیمت فروش بر اساس پارامترهای تعیین‌شده؛ نمایش وضعیت کامل بودن محاسبه بدون پنهان کردن هشدارها.",
+      "سابقه و تحلیل تغییر قیمت: ثبت تغییرات قیمت فروش مرجع و حداقل فروش، جلوگیری از ثبت رویدادهای تکراری و نمودار روند قیمت به تفکیک سال شمسی.",
+      "قیمت‌گذاری قطعات خدماتی: دسته‌بندی قطعات، تعیین حاشیه سود گروهی یا اختصاصی، قیمت نماینده و مصرف‌کننده و شناسایی محصولات مصرف‌کننده هر قطعه.",
+      "گزارش مدیریتی: خروجی Excel تفصیلی بهای تمام‌شده و گزارش قطعات خدماتی بدون اطلاعات هزینه داخلی؛ PDF مدیریتی شامل قیمت فعلی، حداقل فروش و شرایط فروش اعتباری.",
+      "دسترسی آنلاین و آفلاین: نقش‌های مدیر سیستم، ویرایشگر و مشاهده‌گر، گزارش‌گیری متناسب با سطح دسترسی و نسخه پشتیبان رمزنگاری‌شده برای مشاهده و گزارش‌گیری آفلاین بر مبنای داده ثبت‌شده."
+    ],
+    "result": "محاسبات اختصاصی مالی و تولیدی شرکت در یک ابزار متمرکز انجام می‌شوند و از داده‌های مرجع سپیدار استفاده می‌کنند، بدون تغییر اطلاعات مالی آن. نسخه عملیاتی پیشین نصب و تأیید شده و اصلاحات اخیر نیز در استفاده عملی بررسی شده‌اند. ساخت و اعتبارسنجی نهایی نصاب نسخه جدید در مستندات پروژه هنوز ثبت نشده است.",
+    "status": "ابزار داخلی عملیاتی؛ توسعه و بهبود مستمر"
+  },
+  "en": {
+    "title": "SadrCosting — product costing & pricing",
+    "summary": "A bespoke Tozin Sadr application for product costing, price-source management, service-parts pricing and management reporting, integrated with Sepidar.",
+    "context": "Changing material prices, exchange rates and multi-level product structures make cost and selling-price reviews difficult. The business needed calculations tailored to its own costing and pricing rules, reusing item, production formula and purchasing records from Sepidar without duplicate data entry. The application complements rather than replaces accounting software.",
+    "role": "Analyzing finance and manufacturing requirements, designing calculation rules and developing a custom C#/.NET WinForms and SQL Server application; direct read-only access to Sepidar data with supplementary records stored in an independent application database.",
+    "scope": [
+      "Material price sources: read items, production formulas and latest purchase prices/dates from Sepidar; record local-currency or USD quotations and retain price sources and correction history.",
+      "Price and currency management: convert USD prices using the selected exchange rate, assess the age of local-currency prices, flag review-required items and incomplete data.",
+      "Multi-level BOM costing: choose formula versions, distinguish purchased and semi-finished items, recursively expand product structures and include semi-finished assembly costs.",
+      "Product cost and selling prices: calculate material cost, production overhead, tax, margin and minimum selling price using defined parameters; expose calculation completeness and warnings.",
+      "Price history and trends: record changes to reference selling prices and minimum prices, avoid duplicate events, and display historical trends by Persian calendar year.",
+      "Service-parts pricing: categorize parts, define group or item-specific margins, calculate dealer and consumer prices and identify products using each part.",
+      "Management reporting: detailed Excel product costing and service-parts exports without internal cost information; management PDFs comparing current prices, minimum prices and credit-sale terms.",
+      "Online and offline access: administrator, editor and viewer roles; access-controlled reporting and encrypted offline snapshots for viewing and reporting against captured data."
+    ],
+    "result": "Company-specific finance and manufacturing calculations are brought into a common tool that reuses Sepidar reference data without modifying its accounting records. An earlier operational version was installed and accepted, and recent changes have been reviewed in practical use. Final installer build and validation for the newer version have not yet been recorded in the project documentation.",
+    "status": "Operational internal tool; ongoing improvement"
+  }
+},
+  {
+  "slug": "sadr-production",
+  "category": "business",
+  "tags": [
+    "Custom Software",
+    "C# / .NET",
+    "SQL Server",
+    "MRP",
+    "Procurement",
+    "Quality Management",
+    "Sepidar Integration"
+  ],
+  "fa": {
+    "title": "SadrProduction؛ برنامه‌ریزی تولید، تأمین و کنترل کیفیت",
+    "summary": "نرم‌افزار اختصاصی توزین صدر برای تبدیل برنامه تولید به نیاز مواد، مدیریت کسری، تأمین و خرید، کنترل کیفیت ورودی و پیگیری سفارش‌ها، با اتصال مستقیم به سپیدار.",
+    "context": "برنامه‌ریزی تولید به اطلاعات دقیق فرمول ساخت، موجودی و کسری قطعات نیاز دارد. علاوه بر این، تأمین مواد، استعلام و تأیید خرید، زمان تحویل، کنترل کیفیت و پیگیری اقلام مردود باید به نیاز اولیه تولید مرتبط بمانند. این نرم‌افزار برای پوشش نیازهای عملیاتی اختصاصی شرکت در کنار سپیدار طراحی شده است.",
+    "role": "تحلیل فرایندهای تولید، تأمین و کیفیت، طراحی منطق برنامه‌ریزی و گردش کار و توسعه نرم‌افزار اختصاصی C# و .NET با WinForms و SQL Server؛ خواندن مستقیم داده‌های مرجع سپیدار به صورت فقط‌خواندنی و ثبت اطلاعات عملیاتی در پایگاه داده مستقل.",
+    "scope": [
+      "برنامه‌ریزی تولید و MRP: ثبت دوره برنامه، محصولات و تعداد، انتخاب نسخه فرمول ساخت و انبارهای مبنا و محاسبه نیاز ناخالص مواد و کسری خالص.",
+      "محاسبات BOM: بازکردن ساختار چندسطحی، لحاظ مقدار خروجی فرمول، تجمیع قطعات مشترک و استفاده از موجودی نیمه‌ساخته پیش از محاسبه کسری اجزای آن؛ ثبت هشدار و سابقه هر محاسبه.",
+      "برنامه‌ریزی تأمین: تبدیل کسری‌ها و درخواست‌های خرید به تقاضای تأمین، بررسی نقطه سفارش و نیاز قطعات خدماتی، لحاظ سفارش‌های باز و ثبت تاریخ نیاز و اولویت.",
+      "مدیریت خرید و پیمانکاران: استعلام، مقایسه پیشنهادها، تأیید نیاز و شرایط نهایی خرید در دو مرحله، ثبت سفارش، پیگیری پرداخت و مستندات مالی، تاریخ تحویل و دریافت جزئی یا کامل.",
+      "مهندسی مواد اولیه و RFQ: تعریف مشخصات فنی و نسخه‌های تأییدشده مواد، بسته استعلام ویژه تأمین‌کننده، الزامات کیفیت، پیوست‌ها و مدیریت مغایرت پیشنهادها با مشخصات.",
+      "کنترل کیفیت تأمین: پیگیری نمونه، ارزیابی و کنترل کیفیت ورودی، ثبت عدم انطباق، قرنطینه، تعیین تکلیف اقلام مردود و بازگشت کسری به مسیر تأمین جبرانی.",
+      "پیگیری اولویت و ریسک تولید: انتقال تاریخ نیاز، فوریت و تعهد مشتری در گردش تأمین و جایگزینی قطعات مردود؛ حفظ سابقه ارتباط با تقاضای اولیه.",
+      "دانش کیفیت و تحلیل مدیریتی: ثبت عیوب تکرارشونده و اقدام اصلاحی، پیگیری تغییرات مهندسی و شاخص‌های کیفیت و موعد تحویل تأمین‌کنندگان؛ تصمیم نهایی خرید با مدیر است.",
+      "گزارش‌ها و سوابق: گزارش کسری مواد و آخرین خرید، خروجی Excel، داشبورد مدیریتی، کارتابل‌های نقش‌محور و تاریخچه برنامه‌ها، سفارش‌ها و دریافت‌ها."
+    ],
+    "result": "هسته برنامه‌ریزی مواد با داده واقعی شرکت اجرا و آزمایش شده است. ماژول‌های توسعه‌یافته تأمین، مهندسی مواد اولیه و کیفیت در سورس پیاده‌سازی شده‌اند؛ پذیرش یکپارچه نهایی در محیط شرکت هنوز در مستندات پروژه تأیید نشده است. زمان‌بندی ظرفیت و نفرساعت، دستور تولید و ثبت پیشرفت روزانه در مسیر توسعه آینده قرار دارند و به عنوان قابلیت عملیاتی فعلی معرفی نمی‌شوند.",
+    "status": "هسته برنامه‌ریزی آزموده‌شده؛ ماژول‌های تکمیلی در اعتبارسنجی"
+  },
+  "en": {
+    "title": "SadrProduction — production planning, procurement & quality control",
+    "summary": "A bespoke Tozin Sadr application connecting production plans to material requirements, shortages, procurement, incoming quality control and order follow-up through direct Sepidar integration.",
+    "context": "Production planning requires accurate formulas, inventory and component shortage information. Material sourcing, quotation and purchase approval, delivery dates, quality checks and rejected-item follow-up must remain linked to the original production demand. The application addresses company-specific operational needs alongside Sepidar.",
+    "role": "Analyzing manufacturing, procurement and quality processes, designing planning logic and workflows, and developing custom C#/.NET WinForms and SQL Server software; direct read-only access to Sepidar reference data and independent storage for operational records.",
+    "scope": [
+      "Production planning and MRP: define plan periods, products and quantities, select formula versions and warehouses, and calculate gross material requirements and net shortages.",
+      "BOM calculations: recursively expand multi-level structures, normalize formula output quantities, aggregate common parts and consume available intermediate stock before exploding its shortage; preserve warnings and calculation history.",
+      "Supply planning: convert shortages and purchase requests into supply demand, examine reorder points and service-parts needs, account for open orders, and capture required dates and priorities.",
+      "Purchasing and contractors: manage quotations and comparisons, two-stage demand and final purchase approval, orders, payment follow-up and financial evidence, delivery dates and partial or complete receipts.",
+      "Raw-material engineering and RFQs: define technical specifications and approved revisions, supplier-specific RFQ packages, quality requirements, attachments and quotation deviations.",
+      "Supply quality control: sample follow-up and evaluation, incoming inspections, nonconformance records, quarantine, rejected-material disposition and replacement demand.",
+      "Production priorities and risk: carry required dates, urgency and customer commitments through sourcing and replacement workflows; maintain traceability to original demand.",
+      "Quality knowledge and management analytics: record recurring defects and corrective actions, track engineering changes and supplier quality and delivery indicators; final purchasing decisions remain with management.",
+      "Reporting and history: shortage and latest purchase reports, Excel exports, management dashboards, role-based worklists and historical plans, orders and receipts."
+    ],
+    "result": "The material-planning core has been exercised with actual company data. Expanded procurement, raw-material engineering and quality modules are implemented in source; final integrated acceptance in the company environment is not yet confirmed in the project documentation. Capacity and labor-hour scheduling, production orders and daily execution tracking remain future development, not claimed as current operational features.",
+    "status": "Planning core exercised; expanded modules undergoing validation"
+  }
+},
   {slug:'sadr-retail-platform',category:'business',tags:['Touch-first','WPF','Retail Product'],
     fa:{title:'Sadr Retail Platform؛ ترازوی لمسی و فروش',summary:'توسعهٔ تجربهٔ فروش لمسی در پیوند ترازو، کالا، سبد خرید و رسید.',context:'یک محصول فروشگاهی باید تجربهٔ سریع کاربر، منطق فروش و ارتباط تجهیزات را در یک مسیر منسجم جمع کند.',role:'طراحی و توسعهٔ محصول نرم‌افزاری فروشگاهی با نگاه به سخت‌افزار ترازو و عملیات فروش.',scope:['رابط فروش لمسی و مدیریت کالا و سبدها','منطق فروش، فاکتور، گزارش و طراحی رسید','معماری ارتباط با برد توزین و تجهیزات جانبی'],result:'نمونهٔ توسعهٔ محصول در مرز UI، داده و سخت‌افزار؛ قابلیت‌های ثبت‌شده در سورس به معنی پذیرش عملیاتی همهٔ تجهیزات نیست.',status:'در حال توسعه و ارزیابی'},
     en:{title:'Sadr Retail Platform — touch scale & checkout',summary:'A touch-first retail experience connecting scales, catalog, shopping baskets and receipts.',context:'Retail products need to combine fast user interaction, sales logic and device connectivity in one coherent workflow.',role:'Designing and developing a retail software product around weighing hardware and store operations.',scope:['Touch sales UI, catalog and basket management','Sales, invoicing, reporting and receipt design','Architecture for scale-board and peripheral connectivity'],result:'Product work spanning UI, data and hardware. Features present in source are not a claim of full operational hardware acceptance.',status:'In development & evaluation'}},

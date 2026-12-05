@@ -6,35 +6,45 @@ export const experienceAreas = [
     "mark": "ADVISORY EXPERIENCE",
     "fa": {
       "title": "تجربیات مشاوره کسب‌وکار",
-      "summary": "سابقه مشاوره بازاریابی، دیجیتال مارکتینگ و تحلیل داده در کسب‌وکارهای چند صنعت.",
-      "intro": "در کنار مسئولیت‌های اجرایی و مدیریتی، در پروژه‌های مشاوره‌ای کسب‌وکارهایی از صنایع مختلف فعالیت کرده‌ام؛ از خودرو و فروش لوازم آرایشی تا حوزه ساختمان و فروش کاغذ و لیبل. دامنه کلی این همکاری‌ها مشاوره بازاریابی، دیجیتال مارکتینگ و تحلیل داده بوده است.",
+      "summary": "مشاوره تحول دیجیتال، بازاریابی، دیجیتال مارکتینگ و تحلیل داده در صنایع مختلف.",
+      "intro": "در کنار مسئولیت‌های اجرایی و مدیریتی، در پروژه‌های مشاوره کسب‌وکارهای مختلف فعالیت کرده‌ام؛ از خودرو و فروش قطعات یدکی تا فروش لوازم آرایشی، ساختمان و فروش کاغذ و لیبل. دامنه کلی همکاری‌ها شامل مشاوره تحول دیجیتال، بازاریابی، دیجیتال مارکتینگ و تحلیل داده بوده است.",
       "value": "تجربه مواجهه با کسب‌وکارهای متفاوت به من کمک می‌کند راهکار را براساس بازار، نوع مشتری، منابع و شرایط واقعی هر مجموعه بررسی کنم، نه یک نسخه یکسان برای همه."
     },
     "en": {
       "title": "Business consulting experience",
-      "summary": "Marketing advisory, digital marketing and data analysis experience across multiple industries.",
-      "intro": "Alongside my operational and management responsibilities, I have worked in consulting engagements across different industries, including automotive, cosmetics retail, construction, and paper and label sales. The overall scope of these engagements has included marketing advisory, digital marketing and data analysis.",
+      "summary": "Digital transformation, marketing, digital marketing and data analytics advisory across industries.",
+      "intro": "Alongside operational and management responsibilities, I have advised businesses across automotive and spare-parts retail, cosmetics retail, construction, and paper and label sales. The overall scope has included digital transformation, marketing, digital marketing and analytics.",
       "value": "Working with different businesses helps me assess solutions in light of each organization's market, customers, resources and operating conditions, rather than applying one standard answer to every business."
     },
     "notes": [
       {
         "fa": {
           "title": "صنایع و حوزه‌های همکاری",
-          "text": "خودرو؛ فروش لوازم آرایشی؛ ساختمان؛ فروش کاغذ و لیبل؛ و سایر کسب‌وکارها. این فهرست بیانگر حوزه‌های تجربه مشاوره‌ای است، نه تعداد مشتریان یا ادعای نتیجه کمی در هر صنعت."
+          "text": "خودرو و فروش قطعات یدکی خودرو؛ فروش لوازم آرایشی؛ ساختمان؛ فروش کاغذ و لیبل؛ و سایر کسب‌وکارها."
         },
         "en": {
           "title": "Industries and sectors",
-          "text": "Automotive; cosmetics retail; construction; paper and label sales; and other businesses. These are areas of consulting experience, not a count of clients or a claim of quantified results in each industry."
+          "text": "Automotive and automotive spare-parts sales; cosmetics retail; construction; paper and label sales; and other businesses."
         }
       },
       {
         "fa": {
           "title": "دامنه کلی فعالیت مشاوره‌ای",
-          "text": "مشاوره بازاریابی و دیجیتال مارکتینگ و تحلیل داده؛ جزئیات همکاری‌ها بر اساس مسئله، نقش و مستندات قابل انتشار تکمیل می‌شوند."
+          "text": "مشاوره تحول دیجیتال، بازاریابی، دیجیتال مارکتینگ و تحلیل داده؛ انتخاب راهکار متناسب با نیاز و شرایط واقعی کسب‌وکار."
         },
         "en": {
           "title": "Overall advisory scope",
-          "text": "Marketing and digital marketing advisory and data analysis; engagement details are described according to the challenge, role and evidence that can be shared."
+          "text": "Digital transformation, marketing, digital marketing and data analytics advisory; assessing solutions against each business's needs and operating context."
+        }
+      },
+      {
+        "fa": {
+          "title": "تحول دیجیتال در کسب‌وکارهای فروش و توزیع",
+          "text": "سابقه مشاوره تحول دیجیتال در کسب‌وکارهای فروش قطعات یدکی خودرو، فروش کاغذ و لیبل و سایر کسب‌وکارها. این تجربیات به‌عنوان همکاری مشاوره‌ای معرفی می‌شوند، نه ادعای اجرای کامل سیستم یا نتایج کمی برای هر مشتری."
+        },
+        "en": {
+          "title": "Digital transformation in sales and distribution businesses",
+          "text": "Digital transformation advisory experience in automotive spare-parts sales, paper and label sales and other businesses. These are consulting engagements, not claims of complete system implementation or quantified outcomes for each client."
         }
       }
     ],
@@ -274,17 +284,58 @@ export const experienceAreas = [
     "mark": "DATA & GROWTH",
     "fa": {
       "title": "داده، بازاریابی و رشد",
-      "summary": "تحلیل رفتار مشتری، مدیریت دیجیتال مارکتینگ، داشبورد و شاخص‌های عملکرد.",
-      "intro": "در نواخودرو، پیکاپک و پروژه‌های مستقل، تجربه مدیریت دیجیتال مارکتینگ، تحلیل مخاطب، تحلیل داده و تعریف شاخص‌های عملکرد را در پیوند با تصمیم‌های کسب‌وکار دنبال کرده‌ام.",
+      "summary": "تحلیل مشتری و وب‌سایت، مدیریت دیجیتال مارکتینگ، بهینه‌سازی کمپین، داشبورد و اتوماسیون هوشمند.",
+      "intro": "در تجربه‌های مدیریتی، تحلیلی و مشاوره‌ای خود، بازاریابی را از شناخت بازار و مخاطب تا اجرا، سنجش و بهبود عملکرد دنبال کرده‌ام. تحلیل داده، ساخت داشبورد و توسعه راهکارهای هوش مصنوعی نیز بخش مکمل این مسیر بوده‌اند. نمونه‌های نواخودرو و پیکاپک در کنار مجموعه تجربه‌های مستقل، کاربرد این توانمندی‌ها را در مدل‌های مختلف کسب‌وکار نشان می‌دهند.",
       "value": "تبدیل داده‌های پراکنده به پرسش، شاخص و اقدام؛ کمک به فهم عملکرد کانال‌های جذب، مشتریان، کمپین‌ها و گزارش‌های مدیریتی."
     },
     "en": {
       "title": "Data, marketing & growth",
-      "summary": "Customer analytics, digital marketing leadership, dashboards and performance metrics.",
-      "intro": "At Navakhodro, PikaPak and in independent engagements, digital marketing management, audience analysis, data analytics and performance measures have been connected to business decisions.",
+      "summary": "Consumer and website analytics, digital marketing management, campaign optimization, dashboards and intelligent automation.",
+      "intro": "Across management, analytics and consulting engagements, I have worked on marketing from market and audience understanding through execution, measurement and optimization. Data analysis, dashboard development and AI solutions complement this work. Navakhodro, PikaPak and independent engagements demonstrate these skills across business models.",
       "value": "Turn fragmented data into clear questions, metrics and actions, and help managers understand acquisition channels, customers, campaigns and management reporting."
     },
-    "notes": [],
+    "notes": [
+      {
+        "fa": {
+          "title": "تحلیل وب‌سایت، SEO و شناخت رقبا",
+          "text": "تحلیل عملکرد وب‌سایت‌ها با Google Analytics و ابزارهای گوگل، بررسی دلایل قوت و ضعف عملکرد سایت، شناخت رفتار کاربر، بررسی سئو و کلمات کلیدی کسب‌وکار و بنچمارک رقبا برای تعیین فرصت‌های بهبود."
+        },
+        "en": {
+          "title": "Website analytics, SEO and competitor benchmarking",
+          "text": "Analyzing website performance with Google Analytics and Google's tools, investigating strengths and weaknesses, understanding user behavior, researching SEO and business keywords, and benchmarking competitors to identify improvement opportunities."
+        }
+      },
+      {
+        "fa": {
+          "title": "مدیریت جامع دیجیتال مارکتینگ",
+          "text": "تجربه مدیریت و اجرای فعالیت‌های بازاریابی از تولید محتوا، طراحی، شبکه‌های اجتماعی و برگزاری نمایشگاه تا تبلیغات Google Ads و کمپین‌های کلیکی، همسان و ویدئویی در پلتفرم‌های تبلیغاتی داخلی؛ بررسی عملکرد و بهینه‌سازی کمپین‌ها با هدف بهبود نتایج."
+        },
+        "en": {
+          "title": "End-to-end digital marketing management",
+          "text": "Managing and executing marketing activities from content, design, social media and exhibitions to Google Ads and pay-per-click, native and video campaigns across domestic advertising platforms; measuring and optimizing campaign performance to improve outcomes."
+        }
+      },
+      {
+        "fa": {
+          "title": "تحلیل داده و داشبوردهای مدیریتی",
+          "text": "طراحی و ساخت داشبوردها و گزارش‌های متناسب با نیاز کسب‌وکار، تعریف شاخص و تحلیل اطلاعات برای تصمیم‌گیری. تجربه قبلی شامل Power BI و ابزارهای IBM بوده است؛ این ابزارها دیگر روش جاری توسعه داشبورد من نیستند."
+        },
+        "en": {
+          "title": "Data analytics and management dashboards",
+          "text": "Designing and building dashboards and reports tailored to business needs, defining indicators and analyzing information for decisions. Earlier experience includes Power BI and IBM tools; they are no longer my current dashboard development tools."
+        }
+      },
+      {
+        "fa": {
+          "title": "عامل‌های هوش مصنوعی و خودکارسازی",
+          "text": "توسعه عامل‌های هوش مصنوعی، ساخت ابزارها و داشبوردهای تحلیلی و خودکارسازی فعالیت‌ها و فرایندهای کسب‌وکار با توجه به نیاز عملیاتی."
+        },
+        "en": {
+          "title": "AI agents and workflow automation",
+          "text": "Developing AI agents, analytical tools and dashboards, and automating business activities and workflows according to operational needs."
+        }
+      }
+    ],
     "groups": [
       {
         "fa": "تجربیات بازاریابی و تحلیل",

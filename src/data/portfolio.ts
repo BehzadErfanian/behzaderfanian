@@ -615,14 +615,100 @@ export const projects:Project[] = [
   }
 },
   {slug:'navakhodro-marketing',category:'data',tags:['Digital Marketing','SEO','Campaigns'],linkedin:true,
-    fa:{title:'نواخودرو؛ مدیریت دیجیتال مارکتینگ',summary:'هدایت وب‌سایت، SEO، تبلیغات آنلاین و تحلیل عملکرد بازاریابی.',context:'حضور دیجیتال یک کسب‌وکار خودرویی باید میان وب‌سایت، کمپین و شبکه‌های اجتماعی هماهنگ باشد و با شاخص‌های روشن بررسی شود.',role:'مدیر دیجیتال مارکتینگ نواخودرو شمال، اوت ۲۰۲۴ تا فوریهٔ ۲۰۲۶.',scope:['هدایت توسعه و بهینه‌سازی وب‌سایت','برنامه‌ریزی و بهینه‌سازی تبلیغات و SEO','هماهنگی شبکه‌های اجتماعی و تحلیل KPIها'],result:'تجربهٔ مدیریت اجرای بازاریابی و اتصال تصمیم‌های کمپین به داده و عملکرد.',status:'سابقهٔ حرفه‌ای؛ ۲۰۲۴–۲۰۲۶'},
-    en:{title:'Navakhodro — digital marketing leadership',summary:'Leading website development, SEO, online advertising and marketing performance analysis.',context:'Automotive digital marketing needs coordinated websites, campaigns and social channels, examined through clear performance measures.',role:'Digital Marketing Manager at Navakhodro Shomal, August 2024 to February 2026.',scope:['Website development and optimization','Online campaign planning, optimization and SEO','Social media coordination and KPI analysis'],result:'Practical leadership of marketing execution, connecting campaign decisions with data and performance.',status:'Professional engagement; 2024–2026'}},
+    fa:{
+  "title": "نواخودرو؛ مدیریت دیجیتال مارکتینگ",
+  "summary": "مدیریت حضور دیجیتال، توسعه و بهینه‌سازی وب‌سایت، کمپین‌های تبلیغاتی و تحلیل عملکرد بازاریابی در کسب‌وکار خودرو.",
+  "context": "در بازاریابی خودرو، وب‌سایت، محتوای دیجیتال، تبلیغات، شبکه‌های اجتماعی و فرایند پیگیری مشتری باید در ارتباط با یکدیگر بررسی شوند. تحلیل عملکرد کانال‌ها به تصمیم‌گیری درباره اولویت فعالیت‌ها کمک می‌کند.",
+  "role": "مدیر دیجیتال مارکتینگ نواخودرو شمال، اوت ۲۰۲۴ تا فوریه ۲۰۲۶؛ هدایت فعالیت‌های دیجیتال و پیوند بازاریابی با فرایند فروش و CRM.",
+  "scope": [
+    "هدایت توسعه و بهینه‌سازی وب‌سایت و SEO",
+    "برنامه‌ریزی و ارزیابی کمپین‌های دیجیتال و فعالیت شبکه‌های اجتماعی",
+    "تحلیل عملکرد بازاریابی و شاخص‌ها برای تشخیص فرصت‌های بهبود",
+    "هماهنگی ثبت و پیگیری لیدها با فرایند فروش و CRM ایده‌آل"
+  ],
+  "result": "تجربه مدیریت اجرای بازاریابی در صنعت خودرو، همراه با تحلیل عملکرد و اتصال فعالیت‌های جذب مشتری به فرایند فروش. مطالعه موردی CRM نواخودرو مکمل این تجربه است.",
+  "status": "سابقه حرفه‌ای؛ ۲۰۲۴–۲۰۲۶"
+},
+    en:{
+  "title": "Navakhodro — digital marketing leadership",
+  "summary": "Managing digital presence, website development and optimization, campaigns and marketing performance analysis in automotive retail.",
+  "context": "Automotive marketing requires websites, content, advertising, social channels and customer follow-up to be considered together. Channel analysis informs activity priorities.",
+  "role": "Digital Marketing Manager at Navakhodro Shomal, August 2024 to February 2026; leading digital activities and connecting marketing with sales processes and CRM.",
+  "scope": [
+    "Leading website development, optimization and SEO",
+    "Planning and evaluating digital campaigns and social media activities",
+    "Analyzing marketing performance and indicators to identify improvements",
+    "Coordinating lead capture and follow-up with sales processes and Ideal CRM"
+  ],
+  "result": "Practical experience leading marketing in automotive retail, analyzing performance and connecting acquisition to sales processes. The Navakhodro CRM case study complements this experience.",
+  "status": "Professional engagement; 2024–2026"
+}},
   {slug:'pikapak-analytics',category:'data',tags:['Consumer Analytics','AI / ML','Strategy'],linkedin:true,
-    fa:{title:'پیکاپک؛ تحلیل مصرف‌کننده و استراتژی دیجیتال',summary:'تحلیل داده، پرسونای مشتری و استفاده از AI و یادگیری ماشین در شناخت مخاطب.',context:'در پلتفرم توزیع نمونهٔ محصول، شناخت رفتار و نیاز مصرف‌کننده به تصمیم‌های بازاریابی و تجربهٔ وب‌سایت متصل است.',role:'تحلیلگر ارشد داده و مشاور استراتژی دیجیتال در پیکاپک، اوت ۲۰۲۳ تا فوریهٔ ۲۰۲۴.',scope:['تحلیل داده و رفتار مصرف‌کننده','تحلیل و طراحی پرسونای مشتری و کاربردهای یادگیری ماشین','استراتژی وب‌سایت و شبکه‌های اجتماعی'],result:'تجربهٔ تبدیل تحلیل مخاطب به ورودی تصمیم‌های بازاریابی و استراتژی دیجیتال.',status:'سابقهٔ حرفه‌ای؛ ۲۰۲۳–۲۰۲۴'},
-    en:{title:'PikaPak — consumer analytics & digital strategy',summary:'Data analysis, customer personas and AI/ML applications for audience insight.',context:'A product-sampling platform connects consumer understanding with marketing decisions and the website experience.',role:'Senior Data Analyst and digital strategy consultant at PikaPak, August 2023 to February 2024.',scope:['Consumer data and behavior analysis','Customer personas and machine learning applications','Website and social media strategy'],result:'Experience translating audience analysis into input for marketing and digital strategy decisions.',status:'Professional engagement; 2023–2024'}},
-  {slug:'business-analytics-okr',category:'data',tags:['KPI / OKR','Power BI / Tableau','Python / R'],linkedin:true,
-    fa:{title:'تحلیل داده، داشبورد و چارچوب KPI / OKR',summary:'مجموعهٔ تجربه‌های اجرایی در تحلیل کسب‌وکار، سنجش عملکرد و مدل‌سازی داده.',context:'دادهٔ تولید، فروش و بازاریابی زمانی قابل استفاده می‌شود که به پرسش، شاخص و اقدام مشخص متصل باشد.',role:'تحلیلگر داده در پروژه‌های مستقل و مسئولیت‌های فناوری و تحلیل در صدر.',scope:['تحلیل دادهٔ کسب‌وکار و بازاریابی','تعریف شاخص و چارچوب OKR و داشبورد عملکرد','کار با Python، R، Power BI، Tableau و روش‌های یادگیری ماشین'],result:'تجربهٔ پروژه‌محور در پیوند تحلیل داده و تصمیم مدیریتی؛ این صفحه مجموعهٔ حوزه‌های کاری را معرفی می‌کند.',status:'مجموعهٔ تجربه‌های تحلیلی'},
-    en:{title:'Business analytics, dashboards & KPI / OKR',summary:'Practical work in business analysis, performance measurement and data modeling.',context:'Production, sales and marketing data becomes useful when tied to a clear question, metric and action.',role:'Data analyst in independent projects and technology/data responsibilities at Tozin Sadr.',scope:['Business and marketing data analysis','Performance metrics, OKR frameworks and dashboards','Python, R, Power BI, Tableau and machine learning methods'],result:'Project-based experience connecting analysis with management decisions. This page describes a body of work rather than one client engagement.',status:'A body of analytical work'}},
+    fa:{
+  "title": "پیکاپک؛ تحلیل داده در کسب‌وکار سمپلینگ",
+  "summary": "تحلیل داده‌های مصرف‌کنندگان، علایق ثبت‌شده و بازخورد نمونه محصولات برای پشتیبانی از تصمیم‌های کسب‌وکار.",
+  "context": "پیکاپک یک کسب‌وکار سمپلینگ محصول بود. برندها و کسب‌وکارها نمونه محصولات خود را در اختیار پلتفرم می‌گذاشتند؛ پیکاپک نمونه‌ها را به‌صورت رایگان برای کاربران ثبت‌نام‌شده ارسال می‌کرد و کاربران پس از استفاده، نظر خود را ثبت می‌کردند. ترکیب اطلاعات ثبت‌نام، علایق کاربران و بازخورد مصرف محصول، مجموعه بزرگی از داده‌های مصرف‌کننده ایجاد می‌کرد که برای تصمیم‌گیری در مراحل مختلف کسب‌وکار اهمیت داشت.",
+  "role": "تحلیلگر ارشد داده و مشاور استراتژی دیجیتال در پیکاپک، اوت ۲۰۲۳ تا فوریه ۲۰۲۴؛ تحلیل داده‌های کاربران و مصرف‌کنندگان و تبدیل یافته‌ها به ورودی تصمیم‌های کسب‌وکار و بازاریابی.",
+  "scope": [
+    "شناخت مدل کسب‌وکار سمپلینگ و ارتباط داده با مراحل ارائه نمونه و دریافت بازخورد",
+    "تحلیل اطلاعات کاربران، علایق اعلام‌شده و نظرات پس از استفاده از محصول",
+    "تحلیل الگوهای رفتار و ترجیحات مصرف‌کننده و شناخت گروه‌های مخاطب",
+    "تحلیل و طراحی پرسونای مشتری و بررسی کاربرد روش‌های یادگیری ماشین",
+    "استفاده از یافته‌های تحلیلی برای تصمیم‌گیری در مراحل مختلف سیستم و استراتژی دیجیتال",
+    "تحلیل و تدوین استراتژی وب‌سایت و شبکه‌های اجتماعی بر پایه شناخت مخاطب"
+  ],
+  "result": "این تجربه نمونه‌ای از پیوند مستقیم تحلیل داده با مدل کسب‌وکار است: داده صرفاً برای گزارش‌گیری جمع نمی‌شد، بلکه شناخت کاربران و بازخورد نمونه محصولات به تصمیم‌های مراحل مختلف پلتفرم جهت می‌داد. حجم عددی داده‌ها، الگوریتم‌های خاص و اثر کمی تأییدنشده ذکر نشده‌اند.",
+  "status": "سابقه حرفه‌ای؛ ۲۰۲۳–۲۰۲۴"
+},
+    en:{
+  "title": "PikaPak — analytics in a product-sampling business",
+  "summary": "Consumer analytics using declared interests, user information and product-sample feedback to support business decisions.",
+  "context": "PikaPak was a product-sampling business. Brands and businesses supplied product samples; PikaPak distributed samples free of charge to registered users, who provided feedback after using them. Registration information, declared interests and product feedback together generated a substantial body of consumer data relevant to decisions across the business.",
+  "role": "Senior Data Analyst and digital strategy consultant at PikaPak, August 2023 to February 2024; analyzing user and consumer data and turning findings into inputs for business and marketing decisions.",
+  "scope": [
+    "Understanding the sampling business model and how data connects sample distribution and feedback",
+    "Analyzing user information, declared interests and post-use product feedback",
+    "Identifying consumer behavior and preference patterns and understanding audience segments",
+    "Customer persona analysis and design, and exploration of machine learning applications",
+    "Using analytical findings to inform decisions across platform stages and digital strategy",
+    "Website and social media strategy informed by audience understanding"
+  ],
+  "result": "An example of analytics connected directly to a business model: data was not collected merely for reporting; user understanding and product feedback informed decisions across the platform. Unverified data volumes, specific algorithms and quantified impacts are not claimed.",
+  "status": "Professional engagement; 2023–2024"
+}},
+  {slug:'business-analytics-okr',category:'data',tags:['KPI / OKR','Dashboards','Python / R','AI Agents','Automation'],linkedin:true,
+    fa:{
+  "title": "تحلیل داده، داشبوردهای مدیریتی و اتوماسیون هوشمند",
+  "summary": "تجربه تحلیل داده کسب‌وکار، طراحی شاخص و داشبورد، توسعه عامل‌های هوش مصنوعی و خودکارسازی فرایندها.",
+  "context": "داده‌های فروش، تولید، بازاریابی و عملکرد سازمان باید به پرسش‌های مدیریتی و اقدام مشخص تبدیل شوند. داشبورد، تحلیل آماری و اتوماسیون زمانی ارزشمندند که متناسب با نیاز واقعی کسب‌وکار طراحی شوند.",
+  "role": "تحلیلگر و توسعه‌دهنده راهکارهای داده‌محور در پروژه‌های مستقل و مسئولیت‌های فناوری و تحلیل در توزین صدر؛ طراحی و ساخت داشبورد و ابزارهای تحلیلی و هوش مصنوعی متناسب با نیاز.",
+  "scope": [
+    "تحلیل داده‌های کسب‌وکار، بازاریابی و عملکرد با روش‌های آماری و ابزارهایی مانند Python و R",
+    "تعریف شاخص‌های عملکرد، چارچوب KPI و OKR و طراحی گزارش‌ها برای تصمیم‌گیری مدیریتی",
+    "ساخت داشبوردهای موردنیاز کسب‌وکارها؛ در تجربه‌های پیشین با Power BI و ابزارهای IBM",
+    "انتخاب روش و ابزار توسعه داشبورد براساس نیاز هر پروژه؛ Power BI و ابزارهای IBM دیگر ابزار جاری من نیستند",
+    "توسعه عامل‌های هوش مصنوعی (AI Agents) و راهکارهای تحلیل و خودکارسازی فعالیت‌های کسب‌وکار",
+    "ترکیب دانش تحلیل، طراحی فرایند و برنامه‌نویسی برای تبدیل نیاز گزارش‌گیری یا عملیات به راهکار کاربردی"
+  ],
+  "result": "مجموعه‌ای از تجربه‌های واقعی در تبدیل داده به تحلیل، داشبورد و تصمیم و استفاده از هوش مصنوعی برای خودکارسازی فعالیت‌ها. این معرفی به یک مشتری یا یک داشبورد مشخص محدود نیست و ادعای نتیجه عددی یا قابلیت خودمختاری کامل عامل‌ها ندارد.",
+  "status": "مجموعه تجربه‌های تحلیلی و توسعه راهکار"
+},
+    en:{
+  "title": "Business analytics, management dashboards & intelligent automation",
+  "summary": "Business data analysis, metrics and dashboards, AI agent development and workflow automation.",
+  "context": "Sales, production, marketing and organizational data need to inform management questions and actions. Dashboards, statistical analysis and automation are valuable when tailored to real business needs.",
+  "role": "Data analyst and developer of data-driven solutions across independent projects and technology/data responsibilities at Tozin Sadr; designing and building analytical dashboards, tools and AI solutions.",
+  "scope": [
+    "Business, marketing and performance analysis using statistical methods and tools such as Python and R",
+    "Defining performance measures, KPI and OKR frameworks, and reports for management decisions",
+    "Building dashboards requested by businesses; earlier experience included Power BI and IBM tools",
+    "Selecting dashboard development methods and tools to suit each project; Power BI and IBM tools are no longer my current tools",
+    "Developing AI agents and solutions for analytics and business workflow automation",
+    "Combining analysis, process design and programming to turn reporting and operational requirements into practical solutions"
+  ],
+  "result": "A body of practical work turning data into analysis, dashboards and decisions, and applying AI to automate activities. It is not presented as one client case or a claim of quantified impact or fully autonomous agents.",
+  "status": "Analytical and solution-development experience"
+}},
   {slug:'technical-training',category:'training',tags:['Technical Training','Knowledge Transfer','Product Support'],linkedin:true,
     fa:{title:'آموزش فنی نمایندگان و انتقال دانش محصول',summary:'آموزش نمایندگان شرکت و پیوند دانش مهندسی با استفاده و پشتیبانی محصول.',context:'کیفیت محصول به توانایی تیم و شبکهٔ نمایندگان در استفاده، تنظیم و پشتیبانی آن هم وابسته است.',role:'تدریس دوره‌های آموزشی نمایندگان شرکت؛ نمونه‌های سال‌های ۲۰۱۴ و ۲۰۱۵ در سوابق لینکدین ثبت شده‌اند.',scope:['آموزش فنی محصول و ارتباط با نمایندگان','تبدیل دانش مهندسی به محتوای قابل استفاده','توجه به نیازهای بهره‌برداری و پشتیبانی'],result:'تجربهٔ انتقال دانش در کنار طراحی محصول و توسعهٔ نرم‌افزار.',status:'تجربهٔ آموزش فنی'},
     en:{title:'Technical training & product knowledge transfer',summary:'Training company representatives, connecting engineering knowledge to product use and support.',context:'Product quality also depends on the ability of teams and representatives to use, configure and support it.',role:'Teaching company representative courses, with 2014 and 2015 examples recorded in the LinkedIn experience media.',scope:['Product-focused technical training','Turning engineering knowledge into usable guidance','Attention to operating and support needs'],result:'Knowledge-transfer experience alongside product design and software development.',status:'Technical training experience'}},

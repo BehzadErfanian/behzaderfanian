@@ -104,6 +104,18 @@ for(const languageRoot of ['', 'en/']) {
  const systemsService=await readFile(resolve(root,languageRoot,'services/digital-transformation/index.html'),'utf8');
  assert.ok(systemsService.includes('/'+languageRoot+'projects/sadr-payamgostar/'),'PayamGostar linked from systems service');
  await stat(resolve(root,languageRoot,'projects/electronics-firmware/index.html'));
+ const costingPage=await readFile(resolve(root,languageRoot,'projects/sadr-costing/index.html'),'utf8');
+ const productionPage=await readFile(resolve(root,languageRoot,'projects/sadr-production/index.html'),'utf8');
+ for(const page of [costingPage,productionPage]){
+  assert.match(page,/C#\s*(?:و|\/)?\s*\.NET/,'Bespoke .NET application');
+  assert.match(page,/فقط‌خواندنی|read-only/i,'Sepidar read-only boundary');
+  assert.match(page,/BOM/,'Multi-level material structure');
+ }
+ assert.match(costingPage,/قطعات خدماتی|service-parts/i);
+ assert.match(costingPage,/آفلاین|offline/i);
+ assert.match(productionPage,/کنترل کیفیت|quality control/i);
+ assert.match(productionPage,/RFQ/);
+ assert.match(productionPage,/آینده|future development/i,'Do not claim future production execution as delivered');
  const productPage=await readFile(resolve(root,languageRoot,'projects/scale-product-design/index.html'),'utf8');
  assert.equal((productPage.match(/data-product-model=/g)||[]).length,5,'Five actual products');
  for(const model of [{"file":"vista-70-plus","url":"https://sadrgroup.ir/product/70-vista-pl/"},{"file":"lsg-19","url":"https://sadrgroup.ir/product/lsg-19/"},{"file":"t-plus","url":"https://sadrgroup.ir/product/t-plus/"},{"file":"lsg-24d","url":"https://sadrgroup.ir/product/lsg-24-d/"},{"file":"kara-2000","url":"https://sadrgroup.ir/product/kara-2000/"}]) {

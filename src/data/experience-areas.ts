@@ -181,13 +181,13 @@ export const experienceAreas = [
     "fa": {
       "title": "مدیریت تولید و عملیات",
       "summary": "طراحی و استانداردسازی فرایندهای تولید، برنامه‌ریزی کار، مونتاژ، آزمون و آموزش کارکنان.",
-      "intro": "در توزین صدر، بخشی از مسئولیت من در مدیریت تولید و عملیات، طراحی و سامان‌دهی روش انجام کار بوده است؛ از تعریف ترتیب مونتاژ و ساختار مواد محصول تا برنامه‌ریزی فعالیت‌ها، دستورالعمل‌ها، فرم‌ها، آزمون و آموزش کارکنان. در کنار این تجربه عملیاتی، ابزارهای نرم‌افزاری پشتیبان تولید و بهای تمام‌شده نیز معرفی شده‌اند.",
+      "intro": "در توزین صدر، بخشی از مسئولیت من در مدیریت تولید و عملیات، طراحی و سامان‌دهی روش انجام کار بوده است؛ از تعریف ترتیب مونتاژ و ساختار مواد محصول تا برنامه‌ریزی فعالیت‌ها، دستورالعمل‌ها، فرم‌ها، آزمون و آموزش کارکنان. در کنار این تجربه عملیاتی، ابزارهای نرم‌افزاری پشتیبان تولید و بهای تمام‌شده نیز معرفی شده‌اند. این دو نرم‌افزار برای پوشش نیازهای خاص شرکت توسعه داده شده‌اند؛ هر دو از اطلاعات سپیدار به‌صورت مستقیم و فقط‌خواندنی استفاده می‌کنند و منطق و داده‌های تکمیلی را در پایگاه داده مستقل خود نگه می‌دارند.",
       "value": "این تجربه برای کسب‌وکارهای تولیدی در تعریف روش کار، استانداردسازی عملیات، شفاف‌سازی مراحل تولید، طراحی ابزارهای ثبت و پیگیری و آموزش تیم اجرایی قابل استفاده است."
     },
     "en": {
       "title": "Manufacturing & operations",
       "summary": "Production process design and standardization, work scheduling, assembly, testing and staff training.",
-      "intro": "At Tozin Sadr, part of my production and operations responsibilities has involved designing and organizing how work is performed, from assembly sequences and product material structures to work scheduling, instructions, forms, testing and staff training. Production and costing software are presented alongside this practical operational experience.",
+      "intro": "At Tozin Sadr, part of my production and operations responsibilities has involved designing and organizing how work is performed, from assembly sequences and product material structures to work scheduling, instructions, forms, testing and staff training. Production and costing software are presented alongside this practical operational experience. Both applications were developed for company-specific needs, with direct read-only access to Sepidar data and separate databases for their own business logic and supplementary records.",
       "value": "For manufacturing businesses, this experience supports work-method definition, process standardization, clearer production stages, practical recording and follow-up tools, and operator training."
     },
     "notes": [
@@ -234,8 +234,8 @@ export const experienceAreas = [
     ],
     "groups": [
       {
-        "fa": "سیستم‌های پشتیبان عملیات",
-        "en": "Operations support systems",
+        "fa": "نرم‌افزارهای اختصاصی پشتیبان تولید و عملیات",
+        "en": "Bespoke manufacturing and operations software",
         "slugs": [
           "sadr-costing",
           "sadr-production"

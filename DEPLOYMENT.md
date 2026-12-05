@@ -60,3 +60,7 @@ The owner described operational use of existing PayamGostar CRM capabilities, cu
 ## Scale product gallery
 
 The five public official product photographs only are allowed, under `public/assets/projects/scale-product-design/`. Run `node scripts/fetch-product-gallery.mjs` explicitly on the owner's computer before the local release. Review every resulting photo and source link; the script does not run during build or CI. If any source is unavailable, obtain the actual official photo in the browser and place the reviewed square 800×800 WebP at the expected path. No internal CAD, mold, prototype, electronics design or production records may be uploaded for this case. Product development roles are owner-reported, official product pages support the public product descriptions only. No quantitative impact is asserted.
+
+## Bespoke operations applications
+
+SadrCosting and SadrProduction public case descriptions are based on their repository README, project status and architecture documentation and project files, plus owner-reported business context. Both directly read Sepidar reference data and maintain independent application databases. Their current main project files target net8.0-windows; the site intentionally uses version-neutral C#/.NET terminology. Do not publish private repository links, actual financial data, schema details or internal documentation. Distinguish operationally exercised features from implemented modules awaiting company acceptance and future roadmap features.

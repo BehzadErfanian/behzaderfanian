@@ -127,6 +127,20 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(retailPage,/SQLite/);assert.match(retailPage,/Android/);
  const posLab=await readFile(resolve(root,languageRoot,'projects/sadr-pos-integration-lab/index.html'),'utf8');
  assert.match(posLab,/5\.2\.1/);
+ const pika=await readFile(resolve(root,languageRoot,'projects/pikapak-analytics/index.html'),'utf8');
+ assert.match(pika,/سمپلینگ|product-sampling/i);
+ assert.match(pika,/رایگان|free of charge/i);
+ assert.match(pika,/علایق|interests/i);
+ const dataArea=await readFile(resolve(root,languageRoot,'projects/areas/data-marketing/index.html'),'utf8');
+ for(const term of ['Google Analytics','Google Ads','Power BI','IBM']) assert.ok(dataArea.includes(term),'Marketing experience '+term);
+ assert.match(dataArea,/عامل‌های هوش مصنوعی|AI agents/i);
+ const analytics=await readFile(resolve(root,languageRoot,'projects/business-analytics-okr/index.html'),'utf8');
+ assert.match(analytics,/ابزار جاری من نیستند|no longer my current tools/i);
+ assert.match(consultingArea,/قطعات یدکی خودرو|automotive spare-parts/i);
+ for(const slug of ['data-driven-marketing','data-bi','ai-automation']){
+  const page=await readFile(resolve(root,languageRoot,'services/'+slug+'/index.html'),'utf8');
+  assert.ok(page.includes('/'+languageRoot+'projects/areas/data-marketing/'),'Service link to data experience '+slug);
+ }
  const productPage=await readFile(resolve(root,languageRoot,'projects/scale-product-design/index.html'),'utf8');
  assert.equal((productPage.match(/data-product-model=/g)||[]).length,5,'Five actual products');
  for(const model of [{"file":"vista-70-plus","url":"https://sadrgroup.ir/product/70-vista-pl/"},{"file":"lsg-19","url":"https://sadrgroup.ir/product/lsg-19/"},{"file":"t-plus","url":"https://sadrgroup.ir/product/t-plus/"},{"file":"lsg-24d","url":"https://sadrgroup.ir/product/lsg-24-d/"},{"file":"kara-2000","url":"https://sadrgroup.ir/product/kara-2000/"}]) {

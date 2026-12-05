@@ -1,0 +1,119 @@
+---
+import {path,type Lang} from '../data/site';
+const {lang}=Astro.props as {lang:Lang};
+const fa=lang==='fa';
+const sections=[
+  {
+    "fa": {
+      "h": "نرم‌افزار موجود، منطق اختصاصی کسب‌وکار",
+      "p": "پیام‌گستر امکانات طراحی فرم، تعریف فرایند و گردش کار و یکپارچه‌سازی را فراهم می‌کند. کار من این بود که براساس شیوه واقعی فعالیت شرکت، تعیین کنم چه اطلاعاتی ثبت شود، چه قواعدی اجرا شود، چه کسی درخواست را بررسی کند و در هر مرحله چه خروجی و سابقه‌ای لازم است؛ سپس این منطق را با ابزارهای موجود سفارشی‌سازی و پیاده‌سازی کردم."
+    },
+    "en": {
+      "h": "Existing software, business-specific logic",
+      "p": "PayamGostar provides form design, process and workflow definition, and integration capabilities. My work was to determine what information should be captured, which business rules should apply, who should review requests and which outputs and records each stage required, then implement that logic through the existing configuration tools."
+    }
+  },
+  {
+    "fa": {
+      "h": "فروش، نمایندگان و قیمت‌گذاری چندسطحی",
+      "p": "کارکنان فروش لیدها را براساس صنف، کاربرد محصول و نیاز دسته‌بندی می‌کنند؛ نمایندگان نیز براساس استان و توانمندی دسته‌بندی شده‌اند. برای مشتریان و نمایندگان فرصت فروش یا پیش‌فاکتور ثبت می‌شود و قیمت براساس سطح تعریف‌شده از فهرست قیمت چندسطحی انتخاب می‌شود. پیش‌فاکتور پس از تأیید فروش، مالی و مدیریت، به‌صورت خودکار به سپیدار منتقل می‌شود."
+    },
+    "en": {
+      "h": "Sales, dealers and tiered pricing",
+      "p": "Sales staff classify leads by industry, use case and need; dealers are classified by province and capability. Opportunities and quotations can be created for customers and dealers, with pricing selected automatically from the multi-tier price list according to the assigned level. Quotations are transferred automatically to Sepidar after sales, finance and management approvals."
+    }
+  },
+  {
+    "fa": {
+      "h": "شناسنامه دیجیتال و ردیابی محصول",
+      "p": "سوابق هر محصول با شماره سریال دنبال می‌شود: زمان ورود به انبار، حواله ارسال و دریافت‌کننده، فعال‌سازی گارانتی از طریق پیامک و مدت اعتبار آن، خدمات انجام‌شده و اطلاعات خدمات تکمیلی مانند اتصال کارتخوان بانکی. این اطلاعات در شناسنامه محصول باقی می‌مانند تا در مراجعات بعدی قابل پیگیری باشند. هیچ رمز یا اطلاعات بانکی واقعی در مستندات عمومی نمایش داده نمی‌شود."
+    },
+    "en": {
+      "h": "Digital product record and traceability",
+      "p": "Each product is traced by serial number: warehouse entry, dispatch document and recipient, SMS warranty activation and validity period, service history, and additional services such as payment terminal connectivity. These records remain associated with the product for later follow-up. No actual passwords or banking information are included in the public documentation."
+    }
+  },
+  {
+    "fa": {
+      "h": "خدمات پس از فروش و صدای مشتری",
+      "p": "درخواست‌های خدمات به شماره سریال، مشتری و نماینده مرتبط‌اند تا گارانتی، خرابی‌ها، اقدامات و سوابق قابل پیگیری باشند. اطلاعات مالی مرتبط با خدمات طبق گردش تعریف‌شده به سپیدار منتقل می‌شوند. نظرسنجی‌های چندلایه فروش و خدمات نیز برای ثبت ساختاریافته بازخورد مشتریان طراحی شده‌اند."
+    },
+    "en": {
+      "h": "After-sales service and customer feedback",
+      "p": "Service requests are associated with the serial number, customer and dealer, allowing warranty, reported faults, actions and history to be followed. Related financial information is transferred to Sepidar through the defined workflow. Multi-stage sales and service surveys capture structured customer feedback."
+    }
+  },
+  {
+    "fa": {
+      "h": "فرایندهای بین‌واحدی",
+      "p": "علاوه بر فرایندهای مرتبط با مشتری و محصول، درخواست تولید، دستورالعمل و گزارش تولید، گزارش انبار، سفارش خرید، اطلاعات پیمانکاران و تأمین‌کنندگان، درخواست مرخصی، شرح وظایف، نامه‌های سازمانی، اعلام وضعیت چک، واریزی و پیگیری پرداخت‌ها در قالب فرم و گردش کار سازمانی سامان‌دهی شده‌اند."
+    },
+    "en": {
+      "h": "Cross-functional workflows",
+      "p": "Beyond customer and product workflows, organizational forms and processes cover production requests, work instructions and reports, warehouse reporting, purchase orders, contractor and supplier records, leave requests, role descriptions, internal correspondence, cheque status, deposits and payment follow-up."
+    }
+  },
+  {
+    "fa": {
+      "h": "یکپارچه‌سازی پیام‌گستر و سپیدار",
+      "p": "در گردش‌های تعریف‌شده، مشتریان، پیش‌فاکتورهای تأییدشده و اطلاعات مالی خدمات پس از فروش به‌صورت خودکار از پیام‌گستر به سپیدار منتقل می‌شوند. این تجربه بیانگر استفاده و تنظیم قابلیت‌های ارتباطی موجود برای فرایندهای واقعی سازمان است؛ نه ادعای توسعه ماژول اتصال از صفر یا همگام‌سازی همه موجودیت‌های مالی."
+    },
+    "en": {
+      "h": "PayamGostar and Sepidar integration",
+      "p": "Within the configured workflows, customers, approved quotations and after-sales financial information are transferred automatically from PayamGostar to Sepidar. This describes use and configuration of available integration capabilities around business processes, not development of the connector from scratch or synchronization of every financial entity."
+    }
+  },
+  {
+    "fa": {
+      "h": "نتیجه عملیاتی و ارزش برای کسب‌وکار",
+      "p": "اطلاعات و درخواست‌های فرایندهای تحت پوشش به‌جای گردش در فایل‌های اکسل یا پیام‌های پراکنده، در یک بستر مشترک ثبت و پیگیری می‌شوند. ساختار تأیید، سوابق محصول و ارتباط با مالی قابل پیگیری است. این تجربه نشان می‌دهد سیستم‌سازی لزوماً به خرید یا توسعه یک نرم‌افزار جدید نیاز ندارد؛ استفاده درست از امکانات موجود می‌تواند نیاز واقعی سازمان را برطرف کند."
+    },
+    "en": {
+      "h": "Operational outcome and business value",
+      "p": "Information and requests in the covered processes are recorded and followed up in a common system rather than circulated through spreadsheets or scattered messages. Approvals, product history and financial links can be traced. The experience shows that systemization does not always require new software: configuring existing capabilities around actual needs can address the business problem."
+    }
+  }
+];
+const gallery=[
+  {
+    "file": "organizational-forms",
+    "width": 331,
+    "height": 794,
+    "fa": "فهرست فرم‌های سازمانی در پیام‌گستر؛ نمونه‌ای از گستردگی فرایندهای بین‌واحدی",
+    "en": "PayamGostar organizational form menu — examples of cross-functional workflows"
+  },
+  {
+    "file": "workflow-designer",
+    "width": 1916,
+    "height": 1028,
+    "fa": "محیط واقعی طراحی گردش کار با ابزار فرایندساز پیام‌گستر",
+    "en": "Actual workflow configuration in PayamGostar’s process designer"
+  },
+  {
+    "file": "financial-sync",
+    "width": 985,
+    "height": 653,
+    "fa": "نمای داشبورد همگام‌سازی مالی؛ شمارنده‌های عملیاتی پوشانده و لاگ‌ها حذف شده‌اند",
+    "en": "Financial synchronization dashboard — operational counts masked and logs cropped out"
+  },
+  {
+    "file": "after-sales-form",
+    "width": 1877,
+    "height": 1021,
+    "fa": "فرم واقعی خدمات پس از فروش و اطلاعات محصول و گارانتی؛ مقادیر داخلی پوشانده شده‌اند",
+    "en": "Actual after-sales, product and warranty form — internal field values masked"
+  }
+];
+const flow=fa?['ثبت و دسته‌بندی لید','فرصت و سطح قیمت','پیش‌فاکتور','تأیید فروش، مالی و مدیریت','انتقال به سپیدار']:['Lead classification','Opportunity & price level','Quotation','Sales, finance & management approval','Transfer to Sepidar'];
+---
+{sections.map((section,index)=><section><h2>{section[lang].h}</h2><p>{section[lang].p}</p>{index===1 && <div class="product-path" aria-label={fa?'مسیر مفهومی فروش':'Conceptual sales workflow'}>{flow.map(step=><span>{step}</span>)}</div>}</section>)}
+<section>
+ <h2>{fa?'گالری سیستم واقعی':'Actual system gallery'}</h2>
+ <p>{fa?'چهار تصویر واقعی از محیط پیام‌گستر در توزین صدر. اطلاعات داخلی در تصاویر مرتبط پوشانده یا برش داده شده‌اند. برای مشاهده جزئیات، روی تصویر کلیک کنید.':'Four actual PayamGostar screenshots from Tozin Sadr. Internal information in relevant images has been masked or cropped. Select an image to view its details.'}</p>
+ {gallery.map(shot=>{const src='/assets/projects/sadr-payamgostar/'+shot.file+'.webp';return <figure class="project-evidence"><a href={src}><img src={src} alt={shot[lang]} width={shot.width} height={shot.height} loading="lazy" decoding="async"/></a><figcaption>{shot[lang]}</figcaption></figure>})}
+</section>
+<section>
+ <h2>{fa?'خدمات مشاوره مرتبط':'Related consulting services'}</h2>
+ <ul><li><a href={path(lang,'services/digital-transformation')}>{fa?'عارضه‌یابی و سیستم‌سازی سازمانی':'Business diagnosis and process design'}</a></li><li><a href={path(lang,'services/software-integration')}>{fa?'راهکارهای نرم‌افزاری و یکپارچه‌سازی':'Software solutions and integration'}</a></li><li><a href={path(lang,'services/operations')}>{fa?'مدیریت و بهبود عملیات':'Operations and process improvement'}</a></li></ul>
+ <p><a href={path(lang,'projects/navakhodro-crm')}>{fa?'تجربه مکمل: سیستم‌سازی فروش و بازاریابی نواخودرو در CRM ایده‌آل':'Complementary experience: sales and marketing systems in Ideal CRM at Navakhodro'}</a></p>
+</section>

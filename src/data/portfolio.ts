@@ -59,14 +59,100 @@ export const projects:Project[] = [
     fa:{title:'Sadr Scales؛ مدیریت شبکهٔ ترازو',summary:'نرم‌افزار مرکزی برای ارتباط، مدیریت کالا و دریافت فروش از ترازوهای شبکه‌ای.',context:'فروشگاه باید بتواند اطلاعات و تنظیمات ترازوها را هماهنگ نگه دارد و دادهٔ فروش را به سیستم مدیریتی خود برساند.',role:'در همکاری با تیم توزین صدر، مدیریت محصول و پروژه، تحلیل نیازمندی‌ها، طراحی، مشارکت مستقیم در توسعه و هدایت فنی را بر عهده داشتم.',scope:['مدیریت متمرکز چند ترازو و انتقال اطلاعات کالا','دریافت و پیگیری اطلاعات فروش و گزارش‌های عملیاتی','ارتباط شبکه‌ای، یکپارچه‌سازی و توجه به نصب و پشتیبانی'],result:'یک محصول نرم‌افزاری در کنار سخت‌افزار توزین که پیوند دستگاه، داده و عملیات فروشگاه را پوشش می‌دهد.',status:'محصول نرم‌افزاری'},
     en:{title:'Sadr Scales — networked scale management',summary:'Centralized software for scale communication, catalog management and sales collection.',context:'Retail operations need consistent scale data and settings, with sales information reaching their management systems.',role:'Working with the Tozin Sadr team, I managed the product and project, analyzed requirements, designed and directly contributed to development, and provided technical direction.',scope:['Central multi-scale management and catalog transfer','Sales collection, follow-up and operational reporting','Network connectivity, integration, installation and support considerations'],result:'A software product alongside weighing hardware, connecting devices, data and store operations.',status:'Software product'}},
   {slug:'sadr-pos-scale-sdk',category:'software',tags:['SDK','Windows / Web','Device Runtime'],publicUrl:'https://github.com/BehzadErfanian/SadrPosScaleSDK',image:'/assets/sdk-floating-display.png',imageCaption:{fa:'تصویر واقعی نمایشگر وزن در راهنمای عمومی SDK نسخهٔ ۰٫۱٫۵؛ ظاهر نسخه‌های جدید ممکن است متفاوت باشد.',en:'Actual weight display from the public SDK 0.1.5 guide; newer versions may look different.'},
-    fa:{title:'SADR POS Scale SDK و Runtime توسعه‌دهندگان',summary:'ابزار اتصال نرم‌افزارهای ویندوزی و وب به ترازو، همراه با مستندات و نمونه‌ها.',context:'توسعه‌دهندهٔ نرم‌افزار فروش نباید برای دریافت وزن و کار با ترازو، ارتباط دستگاه را از ابتدا پیاده‌سازی کند.',role:'توسعهٔ مسیر SDK و ابزارهای ارتباط دستگاه در مجموعهٔ محصولات صدر.',scope:['رابط ارتباطی قابل استفاده در نرم‌افزارهای دیگر','Runtime توسعه‌دهندگان، نمایشگر وزن و نمونه‌های ویندوزی و وب','مستندات نصب، سازگاری، نسخه‌بندی و راهنمای توسعه'],result:'یک مسیر عمومی و مستند برای ارزیابی و توسعهٔ اتصال ترازو. وضعیت نسخه‌ها و محدودیت استفاده در مخزن عمومی مشخص می‌شود.',status:'SDK عمومی؛ Runtime در مرحلهٔ Preview'},
-    en:{title:'SADR POS Scale SDK & developer runtime',summary:'Tools connecting Windows and web applications to scales, with documentation and samples.',context:'Retail application developers should not need to implement device communication from scratch to read weight and work with a scale.',role:'Developing the SDK and device-connectivity tooling within the Sadr product ecosystem.',scope:['A reusable interface for application integration','Developer runtime, weight display, Windows and web examples','Installation, compatibility, versioning and developer guidance'],result:'A public, documented path for integration development and evaluation. Current release status and usage limits are defined in the repository.',status:'Public SDK; runtime preview'}},
+    fa:{
+  "title": "SADR POS Scale SDK و Runtime توسعه‌دهندگان",
+  "summary": "بسته عمومی توسعه‌دهندگان برای اتصال برنامه‌های ویندوزی و وب به ترازوهای صدر، بدون پیاده‌سازی مجدد پروتکل دستگاه.",
+  "context": "تفاوت مدل‌ها و ارتباط سریال نباید برای هر توسعه‌دهنده نرم‌افزار فروش به مسئله‌ای مستقل تبدیل شود.",
+  "role": "طراحی و توسعه مسیر یکپارچه‌سازی، قراردادهای SDK و API محلی، نمونه‌ها، مستندات و بسته‌بندی Runtime در مجموعه محصولات صدر.",
+  "scope": [
+    "کتابخانه DLL و بسته NuGet برای برنامه‌های .NET قدیمی و جدید و نمونه‌های WinForms، WPF/Console و VB.NET",
+    "API محلی HTTP برای برنامه‌های وب و سایر زبان‌ها، همراه با نمونه JavaScript و نمونه آزمایشی Delphi",
+    "Runtime چندمدلی مستقل مبتنی بر .NET 10 با مالکیت انحصاری ارتباط سریال و امکان استفاده چند برنامه از وزن",
+    "دریافت وزن تازه و معتبر، نمایشگر شناور و فرمان‌های صفر و پارسنگ در مدل‌های پشتیبانی‌کننده",
+    "مستندات فارسی و انگلیسی نصب، مرجع API، مدل‌ها، محدودیت‌ها، عیب‌یابی و شرایط ارزیابی",
+    "جداسازی نسخه SDK ثابت از نصاب Runtime؛ کنترل صحت فایل‌های انتشار"
+  ],
+  "result": "Runtime چندمدلی 0.2.9 در ۱ دسامبر ۲۰۲۶ برای ارزیابی فنی منتشر شده است و SDK 0.1.5 جداگانه ارائه می‌شود. قابلیت فرمان‌ها و تشخیص علامت وزن به مدل و فریمور وابسته است؛ مستند رسمی مرجع محدودیت‌هاست. این Preview مجوز استقرار عملیاتی نیست.",
+  "status": "SDK عمومی؛ Runtime Preview برای ارزیابی"
+},
+    en:{
+  "title": "SADR POS Scale SDK & developer runtime",
+  "summary": "Public developer toolkit connecting Windows and web applications to Sadr scales without implementing device protocols.",
+  "context": "Model differences and serial communication should not become a separate engineering problem for every retail application developer.",
+  "role": "Developing the integration surface, SDK and local API contracts, samples, documentation and runtime packaging within the Sadr product ecosystem.",
+  "scope": [
+    "DLL and NuGet for legacy and modern .NET applications; WinForms, WPF/Console and VB.NET integration paths",
+    "Local HTTP API for web and other languages, with JavaScript and experimental Delphi samples",
+    "Independent .NET 10 multi-model runtime with exclusive serial ownership and shared weight access",
+    "Fresh valid measurements, floating weight display and zero/tare commands on supported models",
+    "Persian and English installation, API, model limitations, troubleshooting and evaluation guides",
+    "Separately versioned SDK and runtime installer, with published file integrity checks"
+  ],
+  "result": "Multi-model runtime 0.2.9 was published for technical evaluation on December 1, 2026; SDK 0.1.5 is distributed separately. Commands and signed-weight behavior depend on model and firmware; consult official limitations. This preview does not authorize production deployment.",
+  "status": "Public SDK; evaluation runtime preview"
+}},
   {slug:'sadr-pos-scale',category:'software',tags:['.NET','WPF','Serial Connectivity'],
-    fa:{title:'ابزار ویندوزی اتصال و تنظیم POS Scale',summary:'نرم‌افزار ارتباط و کنترل دستگاه، همراه با کتابخانهٔ ارتباطی قابل استفادهٔ مجدد.',context:'کاربر و تیم فنی به ابزار روشن برای مشاهدهٔ وزن، بررسی ارتباط و اجرای تنظیمات دستگاه نیاز دارند.',role:'توسعهٔ نرم‌افزار ارتباط سخت‌افزار و رابط کاربری ویندوز.',scope:['اتصال و قطع ارتباط و مشاهدهٔ وزن زنده','فرمان‌های روزمرهٔ دستگاه و ابزارهای تنظیم','تفکیک کتابخانهٔ ارتباط از برنامهٔ کاربر'],result:'نمونه‌ای از تبدیل ارتباط سطح دستگاه به یک ابزار کاربردی و قابل نگهداری برای ویندوز.',status:'پروژهٔ توسعهٔ نرم‌افزار دستگاه'},
-    en:{title:'Windows POS Scale connectivity utility',summary:'A device communication and configuration application with a reusable connectivity library.',context:'Users and technical teams need clear tools to view weight, inspect connectivity and configure devices.',role:'Developing device communication software and a Windows user interface.',scope:['Connect/disconnect and live weight display','Everyday device commands and configuration tooling','Separating the communication library from the user application'],result:'Turning device-level communication into a practical, maintainable Windows tool.',status:'Device software development project'}},
+    fa:{
+  "title": "SadrPosScale؛ نرم‌افزار ارتباط با ترازو و Runtime ویندوز",
+  "summary": "نرم‌افزار C# و .NET 10 برای دریافت وزن زنده و مدیریت ارتباط با مدل‌های مختلف ترازوهای صدر.",
+  "context": "نرم‌افزار فروشگاهی به یک مسیر مشترک برای دریافت وزن معتبر و ارتباط پایدار با دستگاه‌های متفاوت نیاز دارد، بدون اینکه مدیریت ارتباط در هر نرم‌افزار دوباره توسعه داده شود.",
+  "role": "طراحی و توسعه کتابخانه ارتباطی، برنامه WPF و معماری Runtime مستقل ویندوز، همراه با آزمون رفتار دستگاه‌های واقعی.",
+  "scope": [
+    "تفکیک لایه ارتباط دستگاه از رابط کاربری و برنامه‌های مصرف‌کننده وزن",
+    "پشتیبانی چندمدلی و تبدیل داده‌های متفاوت دستگاه‌ها به خروجی مشترک وزن و وضعیت ارتباط",
+    "فرمان‌های روزمره متناسب با امکانات هر مدل؛ تشخیص وزن معتبر و پایداری",
+    "معماری سرویس مستقل، مدیریت پورت مشترک، نمایشگر وزن شناور و بازیابی سرویس پس از خطا",
+    "تفکیک ابزارهای فنی داخلی از قابلیت‌های عمومی توسعه‌دهندگان؛ آماده‌سازی بسته‌های نصب و آزمون سازگاری"
+  ],
+  "result": "نسل جدید Runtime در قالب SDK عمومی برای ارزیابی فنی ارائه شده است؛ آزمون‌های بلندمدت و پذیرش عملیاتی کامل همه مدل‌ها همچنان باید جداگانه انجام شوند.",
+  "status": "توسعه چندمدلی؛ ارزیابی فنی"
+},
+    en:{
+  "title": "SadrPosScale — device connectivity & Windows runtime",
+  "summary": "C# and .NET 10 software for live weight and connectivity across Sadr scale models.",
+  "context": "Retail applications need a consistent path to valid measurements and reliable communication across devices without reimplementing transport management.",
+  "role": "Designing and developing the connectivity library, WPF application and independent Windows runtime architecture, with physical device testing.",
+  "scope": [
+    "Separating device communication from user interfaces and weight-consuming applications",
+    "Multi-model adapters normalizing different device data into a shared measurement and connection state",
+    "Everyday commands according to model capabilities; valid-weight and stability detection",
+    "Independent service architecture, shared port ownership, floating weight display and service recovery",
+    "Separation of internal maintenance from public developer capabilities; installer preparation and compatibility testing"
+  ],
+  "result": "The new runtime is available for technical evaluation through the public SDK. Long-duration tests and full operational acceptance across models remain separate gates.",
+  "status": "Multi-model development; technical evaluation"
+}},
   {slug:'sadr-scales-integration',category:'software',tags:['POS / ERP','C# SDK','SQL'],publicUrl:'https://github.com/BehzadErfanian/SadrScales-Integration',
-    fa:{title:'Sadr Scales Integration؛ اتصال POS و ERP',summary:'SDK و مستندات عمومی اتصال نرم‌افزارهای POS، ERP و حسابداری به Sadr Scales.',context:'یکپارچه‌سازی به قراردادی روشن برای تبادل کالا و فروش و تعیین مسئولیت هر سیستم نیاز دارد.',role:'ارائه و نگهداری مجموعهٔ یکپارچه‌سازی، همراه با توزین صدر؛ مطابق معرفی عمومی مخزن.',scope:['SDK، قرارداد SQL و راهنمای شروع','نمونهٔ C#، نمونه‌های SQL و مستندات سازگاری','تفکیک ارتباط نرم‌افزار سازمانی از پروتکل اختصاصی دستگاه'],result:'مسیر مستند برای توسعه‌دهنده و مرز روشن میان نرم‌افزار فروشگاهی، Sadr Scales و ارتباط دستگاه.',status:'پروژهٔ عمومی'},
-    en:{title:'Sadr Scales Integration — POS & ERP connectivity',summary:'Public SDK and documentation connecting POS, ERP and accounting software to Sadr Scales.',context:'Integration needs a clear catalog and sales contract, with explicit responsibility for each system.',role:'Providing and maintaining the integration toolkit with Tozin Sadr, as attributed in the public repository.',scope:['SDK, SQL contract and getting-started guide','C# sample, SQL recipes and compatibility documentation','Separating enterprise integration from proprietary device communication'],result:'A documented developer path and clear boundaries between business applications, Sadr Scales and device connectivity.',status:'Public project'}},
+    fa:{
+  "title": "Sadr Scales Integration؛ یکپارچه‌سازی POS، ERP و حسابداری",
+  "summary": "SDK و قرارداد عمومی SQL برای تبادل کالا، اطلاعات ترازو و فروش میان نرم‌افزارهای فروشگاهی و Sadr Scales.",
+  "context": "نرم‌افزارهای حسابداری و فروش باید بتوانند اطلاعات را بدون نیاز به شناخت پروتکل اختصاصی ترازو مبادله کنند و پس از خطا از ثبت تکراری یا ازدست‌رفتن فروش جلوگیری کنند.",
+  "role": "توسعه و نگهداری مجموعه یکپارچه‌سازی به همراه توزین صدر، شامل SDK، قرارداد داده، نمونه اجرایی و مستندات توسعه‌دهندگان.",
+  "scope": [
+    "ثبت و تبادل فروشگاه، گروه کالا و کالا از طریق SDK یا قرارداد SQL مستند",
+    "دامنه توسعه‌یافته شامل وضعیت ترازو، تخصیص گروه، نگاشت کالا، کلید سریع و درخواست ارسال مجدد",
+    "خواندن افزایشی فروش، جست‌وجوی فاکتور، گزارش‌ها و تأیید صریح دریافت پس از ثبت موفق در مقصد",
+    "طراحی سازوکار بازیابی و پردازش تکرارپذیر بدون تأیید خودکار در زمان خواندن فاکتور",
+    "SDK مبتنی بر netstandard2.0 و نمونه C# و SQL برای محیط‌های قدیمی و جدید .NET"
+  ],
+  "result": "ریپوی عمومی نسخه پایدار 1.0.0 و دامنه تکمیلی Vendor-Ready 1.1.0 را مستند می‌کند. پوشش قابلیت‌ها و سازگاری نسخه‌ها باید مطابق قرارداد عمومی و نسخه قابل انتشار بررسی شود؛ همه قابلیت‌های توسعه‌ای به معنی انتشار پایدار نیستند.",
+  "status": "SDK و مستندات عمومی"
+},
+    en:{
+  "title": "Sadr Scales Integration — POS, ERP & accounting connectivity",
+  "summary": "Public SDK and documented SQL contract for catalog, scale and sales exchange with Sadr Scales.",
+  "context": "Accounting and retail applications need data exchange without proprietary scale protocols, including recovery without duplicate or lost sales.",
+  "role": "Developing and maintaining the integration toolkit with Tozin Sadr, including SDK, data contracts, executable samples and developer documentation.",
+  "scope": [
+    "Store, item-group and item exchange through the SDK or documented SQL",
+    "Expanded scope covering scale status, assignments, item mappings, hotkeys and resend requests",
+    "Incremental sales feed, invoice lookup, reporting and explicit acknowledgment after successful destination persistence",
+    "Recoverable, repeatable processing without automatic acknowledgment on invoice lookup",
+    "netstandard2.0 SDK with C# and SQL examples for legacy and modern .NET"
+  ],
+  "result": "The public repository documents stable 1.0.0 and the expanded Vendor-Ready 1.1.0 scope. Check the published contract and compatible versions; implemented expansion is not automatically a stable release.",
+  "status": "Public SDK & documentation"
+}},
   {
   "slug": "sadr-costing",
   "category": "business",
@@ -167,32 +253,286 @@ export const projects:Project[] = [
   }
 },
   {slug:'sadr-retail-platform',category:'business',tags:['Touch-first','WPF','Retail Product'],
-    fa:{title:'Sadr Retail Platform؛ ترازوی لمسی و فروش',summary:'توسعهٔ تجربهٔ فروش لمسی در پیوند ترازو، کالا، سبد خرید و رسید.',context:'یک محصول فروشگاهی باید تجربهٔ سریع کاربر، منطق فروش و ارتباط تجهیزات را در یک مسیر منسجم جمع کند.',role:'طراحی و توسعهٔ محصول نرم‌افزاری فروشگاهی با نگاه به سخت‌افزار ترازو و عملیات فروش.',scope:['رابط فروش لمسی و مدیریت کالا و سبدها','منطق فروش، فاکتور، گزارش و طراحی رسید','معماری ارتباط با برد توزین و تجهیزات جانبی'],result:'نمونهٔ توسعهٔ محصول در مرز UI، داده و سخت‌افزار؛ قابلیت‌های ثبت‌شده در سورس به معنی پذیرش عملیاتی همهٔ تجهیزات نیست.',status:'در حال توسعه و ارزیابی'},
-    en:{title:'Sadr Retail Platform — touch scale & checkout',summary:'A touch-first retail experience connecting scales, catalog, shopping baskets and receipts.',context:'Retail products need to combine fast user interaction, sales logic and device connectivity in one coherent workflow.',role:'Designing and developing a retail software product around weighing hardware and store operations.',scope:['Touch sales UI, catalog and basket management','Sales, invoicing, reporting and receipt design','Architecture for scale-board and peripheral connectivity'],result:'Product work spanning UI, data and hardware. Features present in source are not a claim of full operational hardware acceptance.',status:'In development & evaluation'}},
+    fa:{
+  "title": "Sadr Retail Platform؛ پلتفرم فروش و ترازوی لمسی",
+  "summary": "توسعه پلتفرم فروش لمسی مبتنی بر .NET 10، WPF و SQLite با منطق فروش، توزین، چاپ و مدیریت کالا.",
+  "context": "یک ترازوی لمسی فروشگاهی باید تجربه کاربری سریع، تجهیزات جانبی، ثبت صحیح فروش و داده‌های محلی را در یک محصول منسجم ترکیب کند.",
+  "role": "تعریف نیازمندی‌ها و طراحی معماری و منطق محصول، توسعه نرم‌افزار فروشگاهی و ارتباط با تجهیزات.",
+  "scope": [
+    "رابط فروش Touch-first، کلیدهای سریع تصویری، کالا و گروه، تغییر قیمت و کاتالوگ قابل انتقال",
+    "فروش وزنی، تعدادی و دستی؛ سبدهای مشتری، پارسنگ و قطعه‌شمار",
+    "ثبت فاکتور، مرجوعی، اصلاحات قابل ردیابی، کاربران و شیفت‌ها، خرید و موجودی اختیاری و گزارش‌های فروش",
+    "طراح رسید و لیبل، قالب‌های چاپ و داده‌های هویت فروشگاه",
+    "ارتباط برد توزین و توسعه مدیریت پرداخت نقدی و ترکیبی؛ تفکیک نتیجه معتبر بانکی از ارسال مبلغ",
+    "پایه همگام‌سازی کالا و فروش با Sadr Scales در سمت Retail، با صف محلی و بازیابی خطا"
+  ],
+  "result": "بخش‌های یادشده در سورس توسعه یافته‌اند و مسیر ارتباط برد وزن در مستندات آزمون شده است. پذیرش نهایی ویندوز، چاپگر، تراکنش واقعی کارتخوان و یکپارچه‌سازی کامل با سرور مرکزی هنوز برای همه امکانات تأیید نشده است. نسخه Android فعلاً هدف معماری است، نه محصول منتشرشده.",
+  "status": "در حال توسعه و اعتبارسنجی"
+},
+    en:{
+  "title": "Sadr Retail Platform — touch scale & checkout",
+  "summary": "A .NET 10, WPF and SQLite touch-first retail platform covering sales, weighing, printing and catalog management.",
+  "context": "A touch retail scale must combine fast interaction, peripheral hardware, reliable sales records and local data into one product.",
+  "role": "Defining product requirements, architecture and business logic, and developing the retail application and device connectivity.",
+  "scope": [
+    "Touch-first sales, visual hotkeys, catalog and groups, price editing and portable catalog data",
+    "Weighted, quantity and manual sales; customer baskets, tare and piece counting",
+    "Invoices, returns, auditable corrections, users and shifts, optional purchasing/inventory and sales reports",
+    "Receipt and label designer, print templates and store identity",
+    "Weighing-board connectivity and cash/mixed-payment development; distinguishing bank confirmation from amount transmission",
+    "Retail-side foundation for Sadr Scales catalog/sales synchronization, local queuing and recovery"
+  ],
+  "result": "These features are developed in source; weighing-board connectivity has documented testing. Final Windows, printer, actual payment-terminal and full central-server integration acceptance is not established for all features. Android remains an architectural target, not a released product.",
+  "status": "In development & validation"
+}},
   {slug:'sadr-scale-simulator',category:'labs',tags:['Simulation','Digital Twin','QA'],
-    fa:{title:'شبیه‌ساز ترازو و آزمایش بار فروش',summary:'ابزار مهندسی برای بازسازی رفتار ترازو و بررسی سناریوهای ارتباط و فروش.',context:'همهٔ سناریوهای قطع ارتباط، حجم فروش و بازیابی را نمی‌توان به‌آسانی با دستگاه فیزیکی تکرار کرد.',role:'توسعهٔ ابزارهای شبیه‌سازی و ارزیابی ارتباط نرم‌افزار و دستگاه.',scope:['بازسازی رفتار مدل‌های دستگاه در محیط آزمایش','سناریوهای فروش، ارتباط و قطع و وصل','گزارش و ابزارهای بررسی بار و تطبیق نتایج'],result:'امکان بررسی تکرارپذیر سناریوهای مهندسی؛ پذیرش نهایی تغییرات جدید به آزمون محیط واقعی وابسته است.',status:'ابزار داخلی؛ توسعه و اعتبارسنجی'},
-    en:{title:'Scale simulator & sales-load laboratory',summary:'Engineering tooling to reproduce scale behavior and examine sales and connectivity scenarios.',context:'Connection failures, sales volume and recovery conditions are not always easy to reproduce with physical devices.',role:'Developing simulation and evaluation tools for device/application communication.',scope:['Modeling device-family behavior in a lab','Sales, connection and interruption scenarios','Load analysis, reporting and result comparison'],result:'More repeatable engineering investigation; new changes still require real-environment acceptance.',status:'Internal tool; development & validation'}},
+    fa:{
+  "title": "SadrScaleSimulator؛ شبیه‌ساز ترازو و آزمایش بار فروش",
+  "summary": "ابزار مهندسی شبیه‌سازی ترازوهای PLUS، T-PLUS و LSG برای آزمون فروش، همگام‌سازی و بازیابی در مقیاس چند دستگاه.",
+  "context": "تست حجم زیاد فروش، قطع ارتباط و سناریوهای پیچیده با مجموعه‌ای از دستگاه‌های واقعی دشوار و زمان‌بر است.",
+  "role": "طراحی و توسعه شبیه‌سازها، موتور سناریو و ابزارهای تحلیل نتایج برای آزمون نرم‌افزار مدیریت ترازو.",
+  "scope": [
+    "شبیه‌سازی رفتار خانواده‌های ترازو، داده کالا، کلیدهای سریع و ارتباط با نرم‌افزار مرکزی",
+    "تولید فروش آزمایشی آنلاین و آفلاین، تخفیف، مالیات، مرجوعی و فروش دستی",
+    "صف پایدار فروش و آزمون قطع ارتباط، راه‌اندازی مجدد و بازیابی",
+    "آزمون بار چندترازو، گزارش تفکیکی فاکتور و ترازو، مقایسه جمع‌های مالی و خروجی CSV",
+    "سناریوهای خودکار قابل تکرار و آزمایشگاه یکپارچه برای بررسی سازگاری نسخه‌های نرم‌افزار"
+  ],
+  "result": "نسخه عمومی اولیه برای Sadr Scales 5.5 منتشر شده و توسعه بعدی سناریوهای پیچیده‌تر را پوشش می‌دهد. آخرین ابزار یکپارچه تست بار در مستندات هنوز نیازمند Build و آزمون واقعی است؛ انتشار و قبولی هر نسخه مستقل بررسی می‌شود.",
+  "status": "شبیه‌ساز مهندسی؛ توسعه و اعتبارسنجی"
+},
+    en:{
+  "title": "SadrScaleSimulator — scale simulation & sales-load testing",
+  "summary": "Engineering simulation of PLUS, T-PLUS and LSG scales for multi-device sales, synchronization and recovery testing.",
+  "context": "High sales volumes, disconnections and complex scenarios are difficult and time-consuming to reproduce on physical devices.",
+  "role": "Designing and developing simulators, scenario engines and analysis tools for scale-management testing.",
+  "scope": [
+    "Model-family behavior, catalog, hotkeys and central software communication",
+    "Online/offline synthetic sales, discounts, tax, returns and manual sales",
+    "Durable sales queues, disconnection, restart and recovery scenarios",
+    "Multi-scale load tests, invoice/scale reports, financial-total reconciliation and CSV export",
+    "Repeatable automated scenarios and integration labs for version compatibility"
+  ],
+  "result": "An initial public release targets Sadr Scales 5.5, with subsequent development covering more complex scenarios. The latest unified load tool still requires build and real-environment verification according to documentation; release acceptance is version-specific.",
+  "status": "Engineering simulator; development & validation"
+}},
   {slug:'sadr-pos-integration-lab',category:'labs',tags:['Integration Testing','POS','Recovery'],
-    fa:{title:'آزمایشگاه یکپارچه‌سازی POS',summary:'شبیه‌سازی سمت نرم‌افزار فروشگاهی برای بررسی تبادل کالا و فروش.',context:'صحت ارتباط فقط با برقرارشدن اتصال اثبات نمی‌شود؛ ذخیرهٔ مقصد، تکرار و بازیابی بعد از خطا هم اهمیت دارند.',role:'توسعهٔ شبیه‌ساز POS و آزمایشگاه بررسی قرارداد یکپارچه‌سازی.',scope:['تبادل و بررسی دادهٔ کالا','خواندن و ذخیرهٔ فروش و کنترل تکرار','سناریوهای راه‌اندازی مجدد و بازیابی'],result:'ابزار عملی برای بررسی رفتار نرم‌افزار مقصد و ارزیابی مسیر یکپارچه‌سازی.',status:'آزمایشگاه داخلی یکپارچه‌سازی'},
-    en:{title:'POS integration laboratory',summary:'A retail application simulator for catalog and sales integration scenarios.',context:'Connectivity alone does not establish correctness. Destination storage, duplicates and recovery after failures matter too.',role:'Developing a POS simulator and integration-contract laboratory.',scope:['Catalog exchange and validation','Sales reads, destination storage and duplicate handling','Restart and recovery scenarios'],result:'A practical way to examine destination application behavior and evaluate integration flows.',status:'Internal integration laboratory'}},
+    fa:{
+  "title": "Sadr POS Simulator؛ آزمایشگاه یکپارچه‌سازی نرم‌افزار فروشگاهی",
+  "summary": "شبیه‌ساز مقصد POS برای آزمون قرارداد SDK، تبادل کالا و ثبت قابل بازیابی فروش در نرم‌افزار مقصد.",
+  "context": "ثبت درست فروش فقط به دریافت داده بستگی ندارد؛ ذخیره مقصد، تأیید دریافت و بازیابی بعد از خطا باید در کنار یکدیگر بررسی شوند.",
+  "role": "توسعه شبیه‌ساز نرم‌افزار فروشگاهی و آزمایشگاه پذیرش قرارداد یکپارچه‌سازی.",
+  "scope": [
+    "ورود کالا از Excel، ویرایش و ارسال داده آزمایشی به Sadr Scales",
+    "بررسی قرارداد SDK، کالا، فروشگاه، وضعیت ترازو، نگاشت و کلیدهای سریع",
+    "آزمون جریان فروش افزایشی، فاکتور، ثبت مقصد و تأیید پس از Commit",
+    "آزمون راه‌اندازی مجدد، ثبت تکراری، تکرار دریافت و بازیابی در نقاط خطا",
+    "آزمایش مسیر یکپارچه بدون دستگاه فیزیکی با شبیه‌سازهای LSG و T-PLUS"
+  ],
+  "result": "مستندات پروژه ۳۰ سناریوی پذیرش و آزمون‌های P0/P1 موفق را برای قرارداد مبنای 5.2.1 گزارش می‌کنند. این نتیجه به نسخه‌های بعدی تعمیم داده نمی‌شود و نیازمند آزمون سازگاری جداگانه است.",
+  "status": "آزمایشگاه داخلی؛ پذیرش مبنای مستند"
+},
+    en:{
+  "title": "Sadr POS Simulator — POS integration laboratory",
+  "summary": "Destination POS simulator for SDK contracts, catalog exchange and recoverable sales persistence.",
+  "context": "Correct sales integration depends on destination persistence, acknowledgment and recovery as well as data retrieval.",
+  "role": "Developing a retail software simulator and integration-contract acceptance laboratory.",
+  "scope": [
+    "Excel catalog import, editing and sending test data to Sadr Scales",
+    "SDK contract checks, catalog, stores, scale status, mappings and hotkeys",
+    "Incremental sales, invoice lookup, destination persistence and post-commit acknowledgment",
+    "Restart, duplicate processing, replay and failure-point recovery tests",
+    "Hardware-free integration path through LSG and T-PLUS simulators"
+  ],
+  "result": "Project documentation reports 30 acceptance scenarios and passing P0/P1 gates for the 5.2.1 contract baseline. This evidence does not automatically establish compatibility with later versions.",
+  "status": "Internal lab; documented baseline acceptance"
+}},
   {slug:'sadr-scale-file-lab',category:'labs',tags:['Data Validation','Engineering Tools','Reports'],
-    fa:{title:'آزمایشگاه فایل و دادهٔ ترازو',summary:'ابزار ساخت دادهٔ آزمایشی، بازرسی فایل و تطبیق گزارش‌های دستگاه.',context:'بررسی رفتار ثبت دادهٔ دستگاه به ابزار قابل تکرار برای تولید نمونه و مقایسهٔ خروجی‌ها نیاز دارد.',role:'توسعهٔ ابزار مهندسی بازرسی و اعتبارسنجی داده‌های ترازو.',scope:['تولید مجموعه‌دادهٔ آزمایشی','بازرسی و تطبیق بین فایل‌ها و گزارش‌ها','خروجی گزارش برای پیگیری اختلاف‌ها'],result:'کمک به شناخت و بررسی سازگاری دادهٔ دستگاه بدون انتشار جزئیات داخلی فرمت‌ها.',status:'ابزار مهندسی داخلی'},
-    en:{title:'Scale file & data laboratory',summary:'Test-data generation, file inspection and device report comparison.',context:'Device data behavior requires repeatable ways to generate examples and compare outputs.',role:'Developing engineering tools for inspection and validation of scale data.',scope:['Synthetic test-dataset generation','Cross-file and report consistency checks','Reporting for discrepancy investigation'],result:'Supporting device-data consistency analysis while keeping internal format details private.',status:'Internal engineering tool'}},
+    fa:{
+  "title": "SadrScaleFileLab؛ آزمایشگاه داده و اعتبارسنجی فایل ترازو",
+  "summary": "ابزار تحقیق و توسعه برای تولید داده آزمایشی، بازرسی و تطبیق سوابق فروش و صف ارسال ترازو.",
+  "context": "بررسی صحت ثبت داده و گزارش‌های دستگاه به ابزار تکرارپذیر برای ایجاد نمونه و مقایسه چند منبع نیاز دارد.",
+  "role": "توسعه ابزار مهندسی تولید داده، بازرسی فایل، گزارش‌گیری و اعتبارسنجی رفتار داده دستگاه.",
+  "scope": [
+    "تولید مجموعه‌داده مصنوعی با سناریوهای مختلف فروش و کاربران",
+    "بازرسی فایل‌های دستگاه و اعتبارسنجی ساختار و سازگاری نسخه‌ها",
+    "تطبیق چندجانبه داده فروش، فاکتور و صف ارسال",
+    "بررسی مالیات، تخفیف، مرجوعی، موجودی و گزارش‌های مرتبط",
+    "خروجی CSV و گزارش اختلاف‌ها برای عیب‌یابی و آزمون تکرارپذیر"
+  ],
+  "result": "قابلیت‌های تولید داده و اعتبارسنجی در سورس پیاده‌سازی شده‌اند؛ آزمون نهایی روی ترازو شرط پذیرش نامزد انتشار است. جزئیات فرمت و داده واقعی دستگاه محرمانه‌اند.",
+  "status": "آزمایشگاه مهندسی داخلی"
+},
+    en:{
+  "title": "SadrScaleFileLab — scale data & file validation",
+  "summary": "R&D tool for synthetic data generation, inspection and cross-validation of sales and device queues.",
+  "context": "Reliable device records and reports require repeatable test datasets and comparisons across data sources.",
+  "role": "Developing engineering tools for data generation, file inspection, reporting and device-data validation.",
+  "scope": [
+    "Synthetic datasets covering varied sales and users",
+    "Device-file inspection and format/version consistency validation",
+    "Cross-validation of sales, invoices and delivery-queue records",
+    "Checks for tax, discounts, returns, inventory and associated reports",
+    "CSV exports and discrepancy reporting for repeatable diagnosis"
+  ],
+  "result": "Generation and validation capabilities are implemented in source; final physical scale testing remains a release-candidate gate. Internal formats and actual device data are private.",
+  "status": "Internal engineering laboratory"
+}},
   {slug:'pos-protocol-lab',category:'labs',tags:['Serial Communication','Device Testing','R&D'],
-    fa:{title:'آزمایشگاه ارتباط ترازو و کارتخوان',summary:'ابزار تحقیق و توسعه برای بررسی تبادل مبلغ میان تجهیزات فروشگاهی.',context:'آزمایش ارتباط تجهیزات به مشاهده‌پذیری، ثبت رویداد و تفکیک ارتباط فنی از نتیجهٔ واقعی تراکنش نیاز دارد.',role:'توسعهٔ ابزار داخلی بررسی ارتباط و سناریوهای آزمایش دستگاه.',scope:['دریافت و نمایش اطلاعات آزمایشی ارتباط','ابزار ارسال و مشاهدهٔ رویدادها در محیط تحقیق و توسعه','کمک به بررسی سازگاری تجهیزات'],result:'ابزاری برای عیب‌یابی و بررسی ارتباط؛ برقراری ارتباط به‌تنهایی به معنی تأیید پرداخت بانکی نیست.',status:'آزمایشگاه داخلی تحقیق و توسعه'},
-    en:{title:'Scale & payment-terminal connectivity lab',summary:'R&D tooling to examine amount exchange between retail devices.',context:'Device tests need observability and event logging, while keeping technical connectivity distinct from an actual transaction outcome.',role:'Developing internal connectivity investigation and device-testing tools.',scope:['Receiving and displaying test communication data','Sending and observing events in an R&D environment','Supporting equipment compatibility investigation'],result:'A diagnostic tool for communication analysis. A working connection is not itself evidence of an approved bank payment.',status:'Internal R&D laboratory'}},
+    fa:{
+  "title": "POS Protocol Lab؛ آزمایشگاه ارتباط تجهیزات پرداخت",
+  "summary": "ابزار ویندوزی داخلی برای آزمون ارتباط ترازو با کارتخوان بانکی و بررسی سازگاری در تحقیق و توسعه و تولید.",
+  "context": "آزمون انتقال مبلغ بین تجهیزات فروشگاهی باید از نتیجه واقعی تراکنش بانکی متمایز باشد و امکان مشاهده و عیب‌یابی ارتباط وجود داشته باشد.",
+  "role": "طراحی و توسعه ابزار آزمایش ارتباط سریال و بررسی رفتار دستگاه‌ها برای تیم تحقیق و توسعه و تولید.",
+  "scope": [
+    "دریافت مبلغ آزمایشی از ترازو و نمایش نتیجه تفسیر داده",
+    "ارسال مبلغ آزمایشی به کارتخوان و مشاهده وضعیت ارتباط",
+    "پروفایل‌های ارتباطی چند شرکت ارائه‌دهنده خدمات پرداخت؛ ۱۰ پروفایل در مستندات پروژه",
+    "ثبت رویداد و مشاهده داده‌های آزمایش برای تشخیص ناسازگاری",
+    "اعتبارسنجی نمونه‌های مرجع و تفکیک آزمون ارتباط از تأیید موفقیت بانکی"
+  ],
+  "result": "ابزار داخلی کمک به آزمون و عیب‌یابی سازگاری است. موفقیت ارسال مبلغ اثبات پرداخت نیست؛ نتیجه واقعی تراکنش به پاسخ معتبر دستگاه و آزمون سخت‌افزار وابسته است. اطلاعات اختصاصی پروتکل‌ها منتشر نمی‌شوند.",
+  "status": "آزمایشگاه داخلی تحقیق و توسعه"
+},
+    en:{
+  "title": "POS Protocol Lab — payment-device connectivity laboratory",
+  "summary": "Internal Windows tooling for scale-to-payment-terminal connectivity and compatibility testing in R&D and manufacturing.",
+  "context": "Amount exchange must be distinguished from actual bank transaction outcomes, with observable diagnostics for communication.",
+  "role": "Designing and developing serial connectivity test tooling for R&D and manufacturing teams.",
+  "scope": [
+    "Receiving a test amount from a scale and displaying decoded values",
+    "Sending a test amount to a terminal and observing connectivity",
+    "Profiles for multiple payment service providers; ten documented profiles",
+    "Event logging and test-data observation for compatibility diagnosis",
+    "Reference-vector validation and distinction between connectivity tests and confirmed bank success"
+  ],
+  "result": "An internal diagnostic and compatibility-testing tool. Sending an amount does not prove payment; actual outcomes require valid device responses and physical testing. Proprietary protocol details are withheld.",
+  "status": "Internal R&D laboratory"
+}},
   {slug:'sadr-license-manager',category:'software',tags:['Software Licensing','Client SDK','Product Lifecycle'],
-    fa:{title:'مدیریت لایسنس و چرخهٔ نرم‌افزار',summary:'ابزار داخلی مدیریت مجوز استفاده و اتصال قابلیت‌های لایسنس به محصول.',context:'توزیع و پشتیبانی نرم‌افزار تجاری، علاوه بر قابلیت محصول، به مدیریت چرخهٔ مجوز و مشتری نیاز دارد.',role:'توسعهٔ ابزار مدیریت لایسنس و مؤلفهٔ سمت نرم‌افزار.',scope:['مدیریت مجوزها و وضعیت استفاده','مؤلفهٔ کلاینت برای اتصال به محصول','پشتیبانی از فرایند مدیریت مشتری و ابزارهای فنی'],result:'نگاه به نرم‌افزار به‌عنوان محصولی با چرخهٔ توزیع، استفاده و پشتیبانی.',status:'ابزار داخلی محصول'},
-    en:{title:'Software licensing & product lifecycle',summary:'Internal tooling to manage software entitlements and integrate licensing into the product.',context:'Commercial software needs a distribution and support lifecycle alongside its feature set.',role:'Developing license-management tooling and a product-side client component.',scope:['Entitlement and usage-state management','A client component integrated with the application','Supporting customer and technical management workflows'],result:'Treating software as a product with a lifecycle of distribution, use and support.',status:'Internal product tool'}},
+    fa:{
+  "title": "SadrLicenseManager؛ مدیریت مجوز نرم‌افزار و مشتریان",
+  "summary": "ابزار داخلی مدیریت مشتری، صدور مجوز امضاشده و کتابخانه یکپارچه‌سازی مجوز با محصولات نرم‌افزاری صدر.",
+  "context": "محصول نرم‌افزاری علاوه بر قابلیت فنی به مدیریت چرخه استفاده، مجوز، مشتری و دسترسی پشتیبانی نیاز دارد.",
+  "role": "طراحی و توسعه ابزار مدیریت مجوز و مؤلفه کلاینت قابل استفاده در نرم‌افزارهای صدر.",
+  "scope": [
+    "مدیریت مشتری و صدور مجوزهای امضاشده",
+    "ارزیابی وضعیت مجوز، تاریخ اعتبار، نوع مجوز و ظرفیت تعریف‌شده",
+    "SDK کلاینت مبتنی بر netstandard2.0 و راهنمای ادغام با Sadr Scales",
+    "کنترل دسترسی ابزارهای پشتیبانی و حفظ وضعیت مجوز در راه‌اندازی مجدد",
+    "آزمون‌های یکپارچه برای چرخه مجوز و رفتار هنگام خطا"
+  ],
+  "result": "نمونه توسعه زیرساخت چرخه عمر محصول نرم‌افزاری؛ قابلیت‌های MVP داخلی مستند شده‌اند. جزئیات مکانیزم‌های دسترسی و امنیت منتشر نمی‌شوند.",
+  "status": "ابزار داخلی؛ MVP"
+},
+    en:{
+  "title": "SadrLicenseManager — licensing & customer lifecycle",
+  "summary": "Internal customer management, signed entitlement issuance and a reusable licensing client for Sadr software.",
+  "context": "Software products need a customer, entitlement and support-access lifecycle alongside functional capabilities.",
+  "role": "Designing and developing licensing management and reusable client components.",
+  "scope": [
+    "Customer management and signed license issuance",
+    "Evaluation of validity period, license type, status and defined capacity",
+    "netstandard2.0 client SDK and Sadr Scales integration guide",
+    "Support-access control and persistence of entitlement state across restart",
+    "Integration checks for licensing lifecycle and failure behavior"
+  ],
+  "result": "An example of product-lifecycle infrastructure with documented internal MVP capabilities. Private access-control and security mechanisms are not published.",
+  "status": "Internal tool; MVP"
+}},
   {slug:'sadr-scale-manager',category:'software',tags:['Service Architecture','.NET','Multi-client'],
-    fa:{title:'نسل جدید مدیریت ترازو؛ SadrScaleManager',summary:'معماری سرویس‌محور برای جداسازی ارتباط دستگاه از رابط‌های کاربری.',context:'گسترش از یک برنامهٔ دسکتاپ به چند کلاینت، به مرزبندی روشن میان منطق دستگاه و رابط کاربر نیاز دارد.',role:'طراحی و توسعهٔ پایهٔ نسل جدید مدیریت دستگاه.',scope:['سرویس ارتباط و هماهنگی دستگاه','کلاینت دسکتاپ و قرارداد مشترک ارتباط','طراحی مسیر توسعهٔ API و کلاینت‌های بعدی'],result:'زیرساخت اولیه برای توسعهٔ نسل بعدی؛ امکانات آینده به‌عنوان قابلیت عملیاتی فعلی معرفی نمی‌شوند.',status:'نسل جدید؛ در حال توسعه'},
-    en:{title:'SadrScaleManager — next-generation device management',summary:'A service-based architecture separating device communication from user interfaces.',context:'Moving beyond one desktop application requires explicit boundaries between device operations and multiple clients.',role:'Designing and developing the foundation of next-generation device management.',scope:['Device communication and coordination service','Desktop client and shared contracts','A path toward APIs and additional clients'],result:'An initial foundation for the next generation, with future capabilities kept distinct from current operational features.',status:'Next generation; in development'}},
+    fa:{
+  "title": "SadrScaleManager؛ معماری سرویس‌محور نسل بعدی",
+  "summary": "پایه معماری .NET 10 برای تفکیک مدیریت ارتباط ترازو از کلاینت دسکتاپ و حفظ سازگاری با سیستم‌های موجود.",
+  "context": "گسترش نرم‌افزار مدیریت ترازو به چند کلاینت، نیازمند جداسازی منطق ارتباط دستگاه از نمایش و مدیریت کاربر است؛ یکپارچه‌سازی‌های موجود نباید بی‌دلیل شکسته شوند.",
+  "role": "طراحی معماری و توسعه زیرساخت اولیه سرویس، کلاینت و قراردادهای مشترک.",
+  "scope": [
+    "سرویس مستقل مالک ارتباط دستگاه و API برای کلاینت‌ها",
+    "کلاینت WinForms و قرارداد مشترک سرویس و رابط کاربر",
+    "پایه احراز هویت نشست دستگاه و نمایش وضعیت اولیه در کلاینت",
+    "طراحی با اولویت سازگاری قرارداد SQL و رفتار نسخه عملیاتی Sadr Scales",
+    "مسیر توسعه چندکلاینتی، وب و موبایل به‌عنوان هدف معماری"
+  ],
+  "result": "زیرساخت و برش اولیه نشست PLUS در سورس پیاده‌سازی شده است؛ پذیرش سخت‌افزار و تکمیل وضعیت آنلاین و قابلیت‌های نسل عملیاتی باقی مانده‌اند. جایگزین عملیاتی Sadr Scales معرفی نمی‌شود.",
+  "status": "پایه نسل جدید؛ در توسعه"
+},
+    en:{
+  "title": "SadrScaleManager — next-generation service architecture",
+  "summary": "A .NET 10 foundation separating scale communication from desktop clients while preserving existing integrations.",
+  "context": "Multi-client scale management requires separating device operations from presentation while avoiding unnecessary breaks in existing integrations.",
+  "role": "Designing the architecture and developing the initial service, client and shared contracts.",
+  "scope": [
+    "Independent device-communication service and client API",
+    "WinForms desktop client and shared service/client contracts",
+    "Initial device-session authentication and client status display",
+    "Compatibility-first design around existing SQL contracts and Sadr Scales behavior",
+    "Multi-client, web and mobile expansion as architectural goals"
+  ],
+  "result": "The foundation and initial PLUS session slice are implemented in source. Physical acceptance, complete online state and operational parity remain pending; it is not presented as a deployed Sadr Scales replacement.",
+  "status": "Next-generation foundation; in development"
+}},
   {slug:'sadr-rfid-checkout',category:'business',tags:['RFID','Retail Workflow','System Integration'],
-    fa:{title:'RFID Checkout؛ اتصال کارت به فرایند صندوق',summary:'ابزار واسط RFID برای هماهنگی فروش ترازو و کار صندوق فروشگاهی.',context:'بهبود گردش کار صندوق می‌تواند بدون جایگزینی کامل نرم‌افزار حسابداری، به یک ابزار ارتباطی کوچک و هدفمند نیاز داشته باشد.',role:'توسعهٔ برنامهٔ واسط میان کارتخوان RFID، اطلاعات فروش و فرایند صندوق.',scope:['خواندن کارت و نمایش فروش مرتبط','انتقال اطلاعات مورد نیاز به نرم‌افزار صندوق','حفظ نقش کاربر در تأیید نهایی عملیات'],result:'نمونه‌ای از حل مسئلهٔ عملیاتی با یک ابزار نرم‌افزاری متصل به سخت‌افزار.',status:'ابزار داخلی؛ نیازمند پذیرش محیط واقعی'},
-    en:{title:'RFID Checkout — connecting cards to checkout',summary:'An RFID bridge supporting the workflow between scale sales and retail checkout.',context:'Improving checkout can require a small, focused bridge rather than replacing an existing accounting application.',role:'Developing an application between the RFID reader, sales information and cashier workflow.',scope:['Card reading and related-sales display','Passing the needed information to checkout software','Keeping final confirmation under operator control'],result:'A focused operational solution connecting software and physical equipment.',status:'Internal tool; real-environment acceptance required'}},
+    fa:{
+  "title": "Sadr RFID Checkout؛ ارتباط کارت RFID و صندوق فروشگاهی",
+  "summary": "برنامه واسط ویندوز برای تجمیع فاکتورهای مرتبط با کارت و انتقال بارکد فروش به نرم‌افزار حسابداری موجود.",
+  "context": "فروشگاه دارای چند ترازو می‌تواند برای تحویل خریدهای مشتری به صندوق مرکزی از کارت استفاده کند، بدون جایگزینی نرم‌افزار حسابداری.",
+  "role": "طراحی گردش کار و توسعه ابزار WinForms با .NET Framework 4.8 و SQL Server برای ارتباط کارت، فروش ترازو و صندوق.",
+  "scope": [
+    "خواندن کارت RFID از رابط سریال و نمایش فاکتورهای تسویه‌نشده مرتبط از ترازوهای مختلف",
+    "انتقال بارکد فاکتورها به نرم‌افزار صندوق از طریق ورودی کاربر، Clipboard یا نمایش بارکد",
+    "حفظ جلسه کارت و بازیابی وضعیت هنگام بازگشت به برنامه",
+    "ثبت وضعیت تسویه تنها پس از تأیید صندوقدار از ثبت نهایی در حسابداری؛ انتقال بارکد به معنی پرداخت نیست",
+    "نصاب ویندوز و تنظیم ارتباط با دیتابیس Sadr Scales و Reader"
+  ],
+  "result": "نمونه ابزار اختصاصی برای یکپارچه‌سازی فرایند صندوق بدون بازنویسی سیستم حسابداری. پذیرش Reader، فریمور و نرم‌افزار حسابداری واقعی پیش از توزیع لازم است.",
+  "status": "ابزار داخلی؛ پذیرش محیط واقعی لازم"
+},
+    en:{
+  "title": "Sadr RFID Checkout — RFID-assisted checkout",
+  "summary": "Windows bridge grouping card-associated invoices and transferring sales barcodes to existing accounting software.",
+  "context": "Multi-scale stores can use cards to bring a customer's purchases to central checkout without replacing accounting software.",
+  "role": "Designing the workflow and developing a WinForms .NET Framework 4.8 and SQL Server bridge between card, scale sales and checkout.",
+  "scope": [
+    "Serial RFID card reading and unsettled invoice display across scales",
+    "Invoice barcode transfer via user input, clipboard or displayed barcode",
+    "Preserving card sessions and restoring state when returning to the application",
+    "Settlement recorded only after cashier confirmation of final accounting entry; barcode transfer is not payment",
+    "Windows installer and Sadr Scales database/reader configuration"
+  ],
+  "result": "A bespoke integration tool for checkout without rewriting accounting software. Real reader, firmware and accounting acceptance is required before distribution.",
+  "status": "Internal tool; real-environment acceptance required"
+}},
   {slug:'navexa',category:'software',tags:['Networking','Linux','Platform Engineering'],
-    fa:{title:'Navexa؛ پلتفرم مدیریت دسترسی شبکه',summary:'پروژهٔ مستقل برای طراحی پلتفرم شبکه، مدیریت دستگاه و عملیات سرویس.',context:'یک سرویس شبکه به هماهنگی ارتباط، مدیریت دستگاه، مشاهدهٔ وضعیت و فرایند نگهداری نیاز دارد.',role:'طراحی و توسعهٔ پلتفرم و ابزارهای مدیریت و استقرار.',scope:['مدیریت کاربر و دستگاه و وضعیت سرویس','مؤلفه‌های شبکه و عملیات روی لینوکس','ابزارهای استقرار، نگهداری و بازیابی'],result:'تجربهٔ توسعهٔ پلتفرم در پیوند نرم‌افزار، شبکه و عملیات؛ پروژه در مرحلهٔ آزمایشی است.',status:'پروژهٔ مستقل؛ پیش‌آلفا'},
-    en:{title:'Navexa — network access management platform',summary:'An independent project in networking, device management and service operations.',context:'A network service brings together connectivity, device lifecycle, observability and maintainable operations.',role:'Designing and developing the platform and its management and deployment tooling.',scope:['User/device management and service visibility','Networking components and Linux operations','Deployment, maintenance and recovery tooling'],result:'Platform engineering across software, networking and operations, currently at an experimental stage.',status:'Independent project; pre-alpha'}},
+    fa:{
+  "title": "Navexa؛ پلتفرم مدیریت و پایش زیرساخت شبکه",
+  "summary": "پروژه مستقل توسعه سرویس‌های شبکه و مدیریت دستگاه، با معماری چندنقشی و ابزارهای استقرار و نگهداری لینوکس.",
+  "context": "نگهداری یک سرویس شبکه نیازمند هماهنگی میان مدیریت دسترسی، وضعیت سرویس‌ها، مشاهده‌پذیری و قابلیت بازیابی پس از خطاست.",
+  "role": "طراحی معماری، توسعه مؤلفه‌های نرم‌افزاری و ابزارهای استقرار، مدیریت و پایش سرویس.",
+  "scope": [
+    "معماری مدیریت مرکزی و Agent برای تفکیک مدیریت و اجرای سرویس",
+    "مدیریت چرخه کاربر و دستگاه و مشاهده وضعیت و مصرف",
+    "پایش سلامت، ثبت رویداد، مدیریت خطا و سازوکار بازیابی سرویس",
+    "بسته‌بندی و نصب لینوکس، به‌روزرسانی مدیریت‌شده و پشتیبان‌گیری رمزنگاری‌شده",
+    "تجربه طراحی زیرساخت با ASP.NET Core، SQLite و سرویس‌های لینوکس"
+  ],
+  "result": "پروژه در مرحله آزمایشی پیش‌آلفا است. مستندات شاخه اصلی مربوط به مقاطع متفاوت توسعه‌اند؛ نسخه جاری سرورها یا پذیرش کامل عملیاتی از آن‌ها استنتاج نشده است. جزئیات دسترسی، مسیرهای شبکه و اطلاعات زیرساخت خصوصی باقی می‌مانند.",
+  "status": "پروژه مستقل؛ پیش‌آلفا"
+},
+    en:{
+  "title": "Navexa — network infrastructure management & monitoring",
+  "summary": "Independent network-services and device-management project with a multi-role architecture and Linux deployment and maintenance tools.",
+  "context": "Operating a network service requires coordinating access lifecycle, service state, observability and recovery.",
+  "role": "Designing the platform architecture, software components and deployment, management and monitoring tooling.",
+  "scope": [
+    "Central management and agent architecture separating management from service execution",
+    "User and device lifecycle and service/usage visibility",
+    "Health monitoring, event logging, fault handling and service recovery",
+    "Linux packaging and installation, managed updates and encrypted backup",
+    "Infrastructure engineering with ASP.NET Core, SQLite and Linux services"
+  ],
+  "result": "The project is experimental/pre-alpha. Main-branch documentation reflects different development milestones; current server versions or complete operational acceptance are not inferred. Private access, routing and infrastructure details are withheld.",
+  "status": "Independent project; pre-alpha"
+}},
   {
     "slug": "navakhodro-crm",
     "category": "business",

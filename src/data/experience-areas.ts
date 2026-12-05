@@ -135,7 +135,28 @@ export const experienceAreas = [
       "intro": "Real-world software development spans device connectivity, business applications, developer documentation and reliability testing. Examples include products, internal tools, laboratories and work in development.",
       "value": "Support for assessing whether existing software is sufficient, defining requirements, deciding on customization or development, integrating systems and reviewing supplier deliverables with maintainability and testing in mind."
     },
-    "notes": [],
+    "notes": [
+      {
+        "fa": {
+          "title": "از نیاز کسب‌وکار تا یکپارچه‌سازی و نگهداری",
+          "text": "تجربه توسعه نرم‌افزار شامل تعریف نیاز، طراحی معماری و منطق، پیاده‌سازی، مستندات توسعه‌دهندگان، آزمون و آماده‌سازی نصب است. در این حوزه محصول عملیاتی، SDK ارزیابی، ابزار داخلی و پروژه در حال توسعه از یکدیگر تفکیک شده‌اند."
+        },
+        "en": {
+          "title": "From business requirements to integration and maintenance",
+          "text": "Software development experience covers requirements, architecture, business logic, implementation, developer documentation, validation and installation preparation. Operational products, evaluation SDKs, internal tools and work in development are distinguished."
+        }
+      },
+      {
+        "fa": {
+          "title": "مهندسی آزمون و قابلیت اطمینان",
+          "text": "آزمایشگاه‌های شبیه‌سازی دستگاه، نرم‌افزار مقصد، داده و تجهیزات پرداخت برای تکرارپذیری آزمون، بررسی سازگاری و عیب‌یابی توسعه داده شده‌اند. این ابزارها بخشی از فرایند مهندسی‌اند، نه ادعای عرضه مستقل همه آن‌ها به بازار."
+        },
+        "en": {
+          "title": "Test engineering and reliability",
+          "text": "Device, destination-application, data and payment-equipment laboratories support repeatable testing, compatibility checks and diagnosis. They form part of the engineering process, not a claim that every tool is independently marketed."
+        }
+      }
+    ],
     "groups": [
       {
         "fa": "محصولات نرم‌افزاری و یکپارچه‌سازی",

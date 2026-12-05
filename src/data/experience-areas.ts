@@ -62,24 +62,54 @@ export const experienceAreas = [
     "fa": {
       "title": "مدیریت و سیستم‌سازی سازمانی",
       "summary": "از شناخت مسئله و طراحی گردش کار تا استقرار CRM، مدیریت پیمانکاران و همراهی مدیران.",
-      "intro": "در نقش‌های مهندسی، فناوری و مدیریت عملیات، و در تجربه مدیریت بازاریابی نواخودرو، با طراحی سیستم‌های متناسب با نیاز واقعی سازمان سروکار داشته‌ام. مسئله فقط انتخاب ابزار نیست؛ نقش‌ها، فرایندها، آموزش و امکان اجرا باید با هم دیده شوند.",
+      "intro": "در توزین صدر، از مدیریت تحقیق و توسعه و سیستم‌ها و روش‌ها تا مدیریت اجرایی، با تحلیل و طراحی روش انجام کار، ساختار سازمانی و هماهنگی واحدهای تخصصی سروکار داشته‌ام. در نواخودرو نیز مدیریت بازاریابی و استقرار سیستم فروش و CRM در کنار مدیریت تیم و همکاری با پیمانکاران قرار داشت. ابزار، مسئولیت، فرایند و آموزش باید با یکدیگر هماهنگ باشند.",
       "value": "برای کسب‌وکار کوچک، این تجربه در شناخت مشکلات، شفاف کردن مسئولیت‌ها، طراحی فرایند و انتخاب راهکار یا پیمانکار متناسب با منابع سازمان کاربرد دارد."
     },
     "en": {
       "title": "Management & business systems",
       "summary": "From problem diagnosis and workflow design to CRM implementation, vendor management and owner advisory.",
-      "intro": "Across engineering, technology and operations roles, and in marketing management at Navakhodro, I have worked on business systems shaped around real organizational needs. The task goes beyond selecting tools: responsibilities, processes, training and delivery must fit together.",
+      "intro": "At Tozin Sadr, across R&D, systems and methods, and executive operations responsibilities, my work has included analyzing and designing work methods, organizational structure and coordination across specialist units. At Navakhodro, marketing management and sales/CRM implementation also involved team leadership and contractor coordination. Tools, responsibilities, workflows and training need to work together.",
       "value": "For small businesses, this experience supports problem diagnosis, clearer responsibilities, process design and the selection of solutions or contractors appropriate to available resources."
     },
     "notes": [
       {
         "fa": {
-          "title": "تجربه سمت کارفرما",
-          "text": "حدود ۱۲ تا ۱۳ سال همکاری با پیمانکاران، تأمین‌کنندگان و متخصصان در توزین صدر؛ از خرید و تأمین تا طراحی، فناوری، بازاریابی و جذب نیرو. این تجربه پشتوانه خدمت انتخاب پیمانکار و نمایندگی تخصصی کارفرماست."
+          "title": "ساختار سازمانی و تقسیم مسئولیت",
+          "text": "تجربه طراحی و بازنگری چارت سازمانی توزین صدر، مشخص کردن ارتباط مدیران و واحدهای تولید، انبار، کنترل کیفیت، تحقیق و توسعه، خدمات، اداری‌مالی و بازرگانی و تأمین؛ با توجه به نیاز و اندازه واقعی شرکت. طراحی ساختار را از ادعای اجرای قطعی همه تغییرات جدا می‌کنم."
         },
         "en": {
-          "title": "Client-side experience",
-          "text": "Roughly 12 to 13 years working with contractors, suppliers and specialists at Tozin Sadr, across procurement, design, technology, marketing and recruitment. This experience underpins client-side project advisory and supplier selection."
+          "title": "Organizational structure and responsibilities",
+          "text": "Experience designing and revising Tozin Sadr’s organizational chart, clarifying reporting relationships across production, warehousing, quality control, R&D, service, administration and finance, and procurement in light of the company’s actual needs and size. Designing a structure is distinct from claiming that every proposed change has been implemented."
+        }
+      },
+      {
+        "fa": {
+          "title": "سیستم‌ها و روش‌ها و فرایندهای بین‌واحدی",
+          "text": "در مسئولیت سیستم‌ها و روش‌ها، تحلیل و مستندسازی فرایندهای تولید، حسابداری، انبار، خدمات پس از فروش و کنترل کیفیت، تدوین دستورالعمل و نظارت بر اجرا بخشی از کارم بوده است. استقرار گردش کار در پیام‌گستر و CRM ایده‌آل نمونه‌های واقعی پیوند فرایند با ابزار نرم‌افزاری هستند."
+        },
+        "en": {
+          "title": "Systems and methods across business units",
+          "text": "In systems and methods responsibilities, my work included analyzing and documenting manufacturing, accounting, warehouse, after-sales and quality-control workflows, preparing instructions and overseeing execution. PayamGostar and Ideal CRM are actual examples of connecting processes with software."
+        }
+      },
+      {
+        "fa": {
+          "title": "هماهنگی تیم‌ها و پیگیری عملکرد",
+          "text": "تجربه مدیریت اجرایی واحدهای عملیاتی صدر و هدایت تیم وب‌سایت، شبکه‌های اجتماعی و تولید محتوا در نواخودرو؛ هماهنگی فعالیت‌ها، پیگیری برنامه‌ها و شاخص‌های عملکرد و همکاری میان بخش‌های تخصصی."
+        },
+        "en": {
+          "title": "Team coordination and performance follow-up",
+          "text": "Executive coordination of operational functions at Tozin Sadr and leadership of website, social media and content teams at Navakhodro; aligning activities, following up on plans and performance indicators, and coordinating specialist functions."
+        }
+      },
+      {
+        "fa": {
+          "title": "مدیریت پیمانکاران و تجربه سمت کارفرما",
+          "text": "حدود ۱۲ تا ۱۳ سال همکاری با تأمین‌کنندگان و متخصصان در توزین صدر، از خرید و تأمین تا طراحی محصول، قالب‌سازی، فناوری، بازاریابی و جذب نیرو؛ در نواخودرو نیز همکاری با پیمانکاران محتوا، گرافیک و تبلیغات. این تجربه پشتوانه خدمت انتخاب و ارزیابی پیمانکار، مذاکره، نظارت بر تحویل و نمایندگی تخصصی کارفرماست."
+        },
+        "en": {
+          "title": "Contractor management and client-side experience",
+          "text": "Roughly 12 to 13 years working with suppliers and specialists at Tozin Sadr across procurement, product design, tooling, technology, marketing and recruitment; also coordinating outsourced content, graphics and promotion at Navakhodro. This experience supports supplier assessment, negotiation, delivery review and client-side project advisory."
         }
       }
     ],
@@ -358,17 +388,48 @@ export const experienceAreas = [
     "mark": "TRAINING & ENABLEMENT",
     "fa": {
       "title": "آموزش و توانمندسازی",
-      "summary": "انتقال دانش فنی، آموزش کاربران و کمک به استفاده مستقل از سیستم‌ها.",
-      "intro": "آموزش نمایندگان و کاربران در کنار توسعه محصول و استقرار سیستم‌های سازمانی، بخشی از تجربه اجرایی من بوده است. در پروژه CRM نواخودرو، آموزش و اصلاح مستمر فرایندها بخشی از مسیر استقرار بود.",
+      "summary": "آموزش فنی نمایندگان، انتقال روش تولید به کارکنان و توانمندسازی کاربران سیستم‌های سازمانی.",
+      "intro": "آموزش در تجربه کاری من بخشی از طراحی، استقرار و بهره‌برداری راهکار است. از معرفی امکانات محصولات به واحدها و نمایندگان توزین صدر تا آموزش مونتاژ، آزمون و دستورالعمل‌های تولید و آموزش کاربران CRM نواخودرو، هدف انتقال دانش به تیمی است که باید کار را در عمل انجام دهد.",
       "value": "کمک به تیم‌ها برای استفاده از ابزارها، فهم مسئولیت‌ها و نگهداری فرایندها پس از تحویل؛ آموزش متناسب با مسئله واقعی و سطح مخاطبان."
     },
     "en": {
       "title": "Training & team enablement",
-      "summary": "Technical knowledge transfer, user training and independent use of business systems.",
-      "intro": "Training representatives and users alongside product development and business system deployment has been part of my delivery experience. At Navakhodro, training and iterative refinement were integral to CRM rollout.",
+      "summary": "Technical training for representatives, production knowledge transfer and business-system user enablement.",
+      "intro": "Training is part of solution design, deployment and operation in my work. From introducing product capabilities to Tozin Sadr teams and representatives to assembly, testing and production instructions, and training Navakhodro CRM users, the aim is to transfer knowledge to the people who perform the work.",
       "value": "Help teams use tools, understand responsibilities and maintain workflows after handover, with learning shaped around real problems and participants' starting points."
     },
-    "notes": [],
+    "notes": [
+      {
+        "fa": {
+          "title": "آموزش فنی و محصول به نمایندگان",
+          "text": "معرفی قابلیت‌ها و روش استفاده از محصولات و انتقال دانش فنی به کارکنان و نمایندگان فروش و خدمات؛ بخشی از تجربه تحقیق و توسعه در توزین صدر."
+        },
+        "en": {
+          "title": "Technical and product training for representatives",
+          "text": "Introducing product capabilities and operating methods, and transferring technical knowledge to staff and sales/service representatives as part of R&D work at Tozin Sadr."
+        }
+      },
+      {
+        "fa": {
+          "title": "آموزش کارکنان تولید",
+          "text": "آموزش مراحل مونتاژ، دستورالعمل‌های کار و روند آزمون محصول در کنار طراحی ایستگاه تولید و آماده‌سازی تولید انبوه؛ انتقال روش استاندارد انجام کار به کارکنان."
+        },
+        "en": {
+          "title": "Production staff training",
+          "text": "Training staff in assembly stages, work instructions and product testing alongside production-station design and mass-production preparation; transferring standardized working methods."
+        }
+      },
+      {
+        "fa": {
+          "title": "آموزش کاربران سیستم‌های سازمانی",
+          "text": "در پروژه CRM ایده‌آل نواخودرو، آموزش کاربران، توضیح گردش کار و مسئولیت‌ها و اصلاح تدریجی فرایندها براساس نیاز و بازخورد کاربران، بخشی از استقرار سیستم بود."
+        },
+        "en": {
+          "title": "Business-system user training",
+          "text": "In the Navakhodro Ideal CRM project, user training, explaining workflows and responsibilities, and iteratively refining processes based on user needs and feedback were part of implementation."
+        }
+      }
+    ],
     "groups": [
       {
         "fa": "نمونه‌های انتقال دانش",

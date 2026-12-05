@@ -64,3 +64,7 @@ The five public official product photographs only are allowed, under `public/ass
 ## Bespoke operations applications
 
 SadrCosting and SadrProduction public case descriptions are based on their repository README, project status and architecture documentation and project files, plus owner-reported business context. Both directly read Sepidar reference data and maintain independent application databases. Their current main project files target net8.0-windows; the site intentionally uses version-neutral C#/.NET terminology. Do not publish private repository links, actual financial data, schema details or internal documentation. Distinguish operationally exercised features from implemented modules awaiting company acceptance and future roadmap features.
+
+## Software and technology portfolio
+
+Phase 6 public descriptions were expanded from repository README and relevant status/model/architecture documents. Keep source implementation, historical test evidence, published preview, stable releases and actual production acceptance distinct. Public SDK and integration links are retained; do not publish private repository links, security internals, protocol layouts, access information or infrastructure addresses. Navexa main documentation is historical and inconsistent across milestones, so the public description makes no claim about current deployment versions. Existing project routes and the featured Sadr Scales case are unchanged.

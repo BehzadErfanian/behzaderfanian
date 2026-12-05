@@ -116,6 +116,17 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(productionPage,/کنترل کیفیت|quality control/i);
  assert.match(productionPage,/RFQ/);
  assert.match(productionPage,/آینده|future development/i,'Do not claim future production execution as delivered');
+ // Phase 6: all existing technology routes and documented capability/status boundaries.
+ for(const slug of ["sadr-pos-scale","sadr-pos-scale-sdk","sadr-scales-integration","sadr-retail-platform","sadr-rfid-checkout","sadr-scale-manager","sadr-license-manager","navexa","sadr-scale-simulator","sadr-pos-integration-lab","sadr-scale-file-lab","pos-protocol-lab"]){
+  const html=await readFile(resolve(root,languageRoot,'projects/'+slug+'/index.html'),'utf8');
+  assert.ok(html.includes('/'+languageRoot+'projects/areas/software-technology/'),'Technology area backlink '+slug);
+ }
+ const sdkPage=await readFile(resolve(root,languageRoot,'projects/sadr-pos-scale-sdk/index.html'),'utf8');
+ assert.match(sdkPage,/0\.2\.9/);assert.match(sdkPage,/0\.1\.5/);assert.match(sdkPage,/Preview/i);
+ const retailPage=await readFile(resolve(root,languageRoot,'projects/sadr-retail-platform/index.html'),'utf8');
+ assert.match(retailPage,/SQLite/);assert.match(retailPage,/Android/);
+ const posLab=await readFile(resolve(root,languageRoot,'projects/sadr-pos-integration-lab/index.html'),'utf8');
+ assert.match(posLab,/5\.2\.1/);
  const productPage=await readFile(resolve(root,languageRoot,'projects/scale-product-design/index.html'),'utf8');
  assert.equal((productPage.match(/data-product-model=/g)||[]).length,5,'Five actual products');
  for(const model of [{"file":"vista-70-plus","url":"https://sadrgroup.ir/product/70-vista-pl/"},{"file":"lsg-19","url":"https://sadrgroup.ir/product/lsg-19/"},{"file":"t-plus","url":"https://sadrgroup.ir/product/t-plus/"},{"file":"lsg-24d","url":"https://sadrgroup.ir/product/lsg-24-d/"},{"file":"kara-2000","url":"https://sadrgroup.ir/product/kara-2000/"}]) {

@@ -83,7 +83,8 @@ for(const languageRoot of ['', 'en/']) {
   assert.match(consulting,new RegExp('<(?:input|textarea)[^>]*id="'+id+'"[^>]*data-consulting-field'));
  }
  assert.match(consulting,/<textarea[^>]*id="consulting-challenge"/);
- assert.equal((consulting.match(/name="text"/g)||[]).length,1,'Only message text submitted');
+ const formMarkup=consulting.match(/<form[^>]*id="consulting-message-form"[^>]*>[\s\S]*?<\/form>/)?.[0]||'';
+ assert.deepEqual([...formMarkup.matchAll(/<(?:input|textarea|button|select)\b[^>]*\bname="([^"]+)"/g)].map(m=>m[1]),['text'],'Only message text submitted');
  assert.match(consulting,/<button[^>]*type="submit"[^>]*data-whatsapp="consulting"/);
 
  const learning=await readFile(resolve(root,languageRoot,'learning/index.html'),'utf8');

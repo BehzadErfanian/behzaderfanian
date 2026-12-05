@@ -56,3 +56,12 @@ html[lang=fa] .resume-credential {
 /* Final review: maintain a usable header on narrow devices and wrap long labels. */
 @media(max-width:760px){.mobile-menu summary{width:44px;min-height:44px;padding:10px;align-content:center}.header-actions{gap:12px}.mobile-menu nav{max-height:calc(100dvh - 80px);overflow-y:auto}.project-detail-grid>*{min-width:0}.prose,.project-role,.experience-area-card{overflow-wrap:anywhere}}
 @media(max-width:420px){.header-inner{padding:12px 14px;gap:10px}.site-header .personal-brand{width:125px}.header-actions{gap:9px}.header-cta{display:none}.language{padding-block:10px}}
+
+/* Consulting only: align both sides of the introduction with the existing page container. */
+.consulting-intro-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,52px);width:100%;margin:0}
+.consulting-intro-grid .consulting-intro-copy{max-width:none;min-width:0;margin:0}
+.consulting-intro-grid .lead{max-width:none;margin-bottom:0}
+.consulting-intro-grid h1{font-size:clamp(2.2rem,3.5vw,3.4rem);overflow-wrap:anywhere}
+.consulting-intro-portrait{display:block;width:100%;height:auto;min-width:0;border-radius:var(--radius)}
+@media(max-width:760px){.consulting-intro-grid{grid-template-columns:minmax(0,1fr);gap:24px}.consulting-intro-grid h1{font-size:2.2rem}}
+@media print{.consulting-intro-grid{grid-template-columns:minmax(0,1fr);gap:16px}.consulting-intro-portrait{max-width:400px}}

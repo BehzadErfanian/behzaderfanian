@@ -77,6 +77,9 @@ for(const languageRoot of ['', 'en/']) {
  assert.match(advisory,/https:\/\/wa\.me\//,'Advisory WhatsApp CTA');
  const consulting=await readFile(resolve(root,languageRoot,'consulting/index.html'),'utf8');
  assert.match(consulting,/services\/client-side-advisory\//,'Consulting link to advisory');
+ assert.match(consulting,/<section[^>]*class="consulting-intro-grid"[^>]*aria-labelledby="consulting-title"/,'Full-width consulting introduction');
+ assert.match(consulting,/<h1[^>]*id="consulting-title"/);
+ assert.match(consulting,/<img[^>]*class="consulting-intro-portrait"[^>]*src="\/assets\/consulting-portrait\.webp"/,'Dedicated consulting portrait layout');
  assert.match(consulting,/<form[^>]*id="consulting-message-form"[^>]*action="https:\/\/wa\.me\/989126154385"[^>]*method="get"[^>]*target="_blank"/,'WhatsApp-only form destination');
  for(const id of ['consulting-name','consulting-business','consulting-challenge','consulting-time']){
   assert.match(consulting,new RegExp('<label[^>]*for="'+id+'"'));
